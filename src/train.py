@@ -3,11 +3,12 @@ import torch
 import torch.nn.functional as F
 sys.path.insert(0, os.path.dirname(__file__))
 from model import Config, TinyGPT
+from names import split_names
 from vocab import Vocab, greedy
 
-PROMPTS = ['', 'sid', 'excel', 'pizza', 'taylor', 'elon', 'mom', 'abc', 'tiktok', 'chatgpt', 'banana',
-           'linkedin', 'monday', 'coffee', 'zz', 'q', 'brooklyn', 'tofu', 'grandma', 'wifi', 'netflix',
-           'spreadsheet', 'boston', 'x', 'kevin', 'lol', 'crypto', 'pickle', 'doge', 'yoga']
+# Letter stems. The samples show what the sheet will suggest. They are not training rows.
+PROMPTS = ['', 'amox', 'metf', 'ator', 'lisin', 'omep', 'sertr', 'gaba', 'losar', 'acet',
+           'ibu', 'para', 'levo', 'cipro', 'pred', 'warfa', 'fluox', 'simva', 'met', 'hydro']
 
 def main():
     ap = argparse.ArgumentParser()
@@ -28,12 +29,10 @@ def main():
     a = ap.parse_args()
     torch.set_num_threads(2); torch.manual_seed(a.seed); random.seed(a.seed)
     names = [w.strip() for w in open(a.corpus) if w.strip()]
-    names = [w for w in names if len(w) <= a.maxlen]
+    names = [w for w in names if len(w) <= a.maxlen and w.isalpha()]
     chars = sorted(set(''.join(names)))
     vocab = Vocab(chars)
-    random.shuffle(names)
-    nval = max(50, len(names) // 10)
-    val, tr = names[:nval], names[nval:]
+    tr, val, _test = split_names(names, a.seed)
     T = a.block or (a.maxlen + 1)
     def enc(ws):
         X = torch.zeros(len(ws), T, dtype=torch.long); Y = torch.full((len(ws), T), -100, dtype=torch.long)
@@ -69,8 +68,15 @@ def main():
     print(f'best val {vl:.3f} at step {best[2]} (train {tl:.3f})')
     os.makedirs(a.out, exist_ok=True)
     torch.save(m.state_dict(), f'{a.out}/model.pt')
-    json.dump(dict(config=c.to_dict(), best_step=best[2], chars=''.join(chars), val_loss=vl, train_loss=tl, args=vars(a),
-                   n_params=m.n_params()), open(f'{a.out}/meta.json', 'w'), indent=1)
+    note = 'Public drug names. Not a treatment recommendation.'
+    manifest_path = os.path.join(os.path.dirname(os.path.abspath(a.corpus)), 'manifest.json')
+    if os.path.exists(manifest_path):
+        man = json.load(open(manifest_path))
+        note = (f'{man["unique_names"]} public drug names from {man["source_records"]} source records. '
+                'Not a treatment recommendation.')
+    json.dump(dict(config=c.to_dict(), best_step=best[2], chars=''.join(chars), val_loss=vl, train_loss=tl,
+                   args=vars(a), n_params=m.n_params(), data_note=note, n_train=len(tr), n_val=len(val)),
+              open(f'{a.out}/meta.json', 'w'), indent=1)
     md = m.double()
     def fn(toks):
         with torch.no_grad():

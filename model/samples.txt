@@ -1,0 +1,20 @@
+''               -> carbomine
+'amox'           -> amoxin
+'metf'           -> metfera
+'ator'           -> atoracillin
+'lisin'          -> lisinal
+'omep'           -> omeprostat
+'sertr'          -> sertral
+'gaba'           -> gabamine
+'losar'          -> losartan  (real)
+'acet'           -> acetyltrisol
+'ibu'            -> ibutrol
+'para'           -> paracaine  (real)
+'levo'           -> levomethanol
+'cipro'          -> ciprofloxacin  (real)
+'pred'           -> prednisol
+'warfa'          -> warfandine
+'fluox'          -> fluoxide
+'simva'          -> simvarel
+'met'            -> methylpropan
+'hydro'          -> hydroxycholic

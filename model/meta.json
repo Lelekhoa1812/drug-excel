@@ -1,31 +1,34 @@
 {
  "config": {
   "vocab_size": 27,
-  "block_size": 15,
+  "block_size": 21,
   "n_layer": 2,
-  "n_head": 2,
-  "d_model": 32,
-  "d_mlp": 64
+  "n_head": 4,
+  "d_model": 64,
+  "d_mlp": 128
  },
- "best_step": 5500,
+ "best_step": 7250,
  "chars": "abcdefghijklmnopqrstuvwxyz",
- "val_loss": 1.7525660991668701,
- "train_loss": 1.4771714210510254,
+ "val_loss": 2.168269395828247,
+ "train_loss": 1.8701096773147583,
  "args": {
-  "corpus": "data/dinos.txt",
-  "out": "runs/f15-s2",
+  "corpus": "data/drugs.txt",
+  "out": "runs/drug64",
   "layers": 2,
-  "heads": 2,
-  "d": 32,
-  "mlp": 64,
-  "steps": 6000,
+  "heads": 4,
+  "d": 64,
+  "mlp": 128,
+  "steps": 8000,
   "lr": 0.003,
   "wd": 0.1,
   "bs": 128,
   "seed": 2,
-  "maxlen": 15,
-  "dropout": 0.2,
-  "block": 15
+  "maxlen": 20,
+  "dropout": 0.1,
+  "block": 21
  },
- "n_params": 19387
+ "n_params": 71899,
+ "data_note": "12022 public drug names from 1572542 source records. Not a treatment recommendation.",
+ "n_train": 9618,
+ "n_val": 1202
 }

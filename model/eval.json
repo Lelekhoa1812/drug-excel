@@ -1,0 +1,20 @@
+{
+ "task": "drug-name suggestion. Not a treatment recommendation.",
+ "seed": 2,
+ "maxlen": 20,
+ "block": 21,
+ "n_train": 9618,
+ "n_val": 1202,
+ "n_test": 1202,
+ "val_next_char_accuracy": 0.3264913966285265,
+ "test_next_char_accuracy": 0.32345765074939004,
+ "test_loss": 2.1752155765721053,
+ "test_exact_prefix4": 0.005982905982905983,
+ "test_prefix_n": 1170,
+ "test_empty_rate": 0.0,
+ "test_invalid_rate": 0.0,
+ "test_residue_hits": 0,
+ "train_table_exact_prefix4": 0.0,
+ "train_loss_recorded": 1.8701096773147583,
+ "val_loss_recorded": 2.168269395828247
+}
