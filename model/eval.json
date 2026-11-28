@@ -1,20 +1,130 @@
 {
- "task": "drug-name suggestion. Not a treatment recommendation.",
+ "task": "symptom text to a drug-name spelling. Not a diagnosis, a dose, or a treatment.",
  "seed": 2,
- "maxlen": 20,
- "block": 21,
- "n_train": 9618,
- "n_val": 1202,
- "n_test": 1202,
- "val_next_char_accuracy": 0.3264913966285265,
- "test_next_char_accuracy": 0.32345765074939004,
- "test_loss": 2.1752155765721053,
- "test_exact_prefix4": 0.005982905982905983,
- "test_prefix_n": 1170,
+ "block": 64,
+ "n_train": 4089,
+ "n_test": 511,
+ "test_next_char_accuracy": 0.5373480023161552,
+ "test_loss": 2.9655848961507796,
+ "test_hit_at_1": 0.9765166340508806,
+ "test_majority_match": 0.6712328767123288,
  "test_empty_rate": 0.0,
  "test_invalid_rate": 0.0,
  "test_residue_hits": 0,
- "train_table_exact_prefix4": 0.0,
- "train_loss_recorded": 1.8701096773147583,
- "val_loss_recorded": 2.168269395828247
+ "demo_n": 10,
+ "demo_top3_hit": 1.0,
+ "demos": [
+  {
+   "prompt": "i have a headache",
+   "phrase": "headache",
+   "text": "acetaminophen",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "phenylephrine"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "my head hurts",
+   "phrase": "headache",
+   "text": "acetaminophen",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "phenylephrine"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "i have a fever",
+   "phrase": "fever",
+   "text": "acetaminophen",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "phenylephrine"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "i have a cough",
+   "phrase": "cough",
+   "text": "dextromethorphan",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "guaifenesin"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "i am coughing",
+   "phrase": "cough",
+   "text": "dextromethorphan",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "guaifenesin"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "i have nausea",
+   "phrase": "nausea",
+   "text": "ondansetron",
+   "top3": [
+    "meclizine",
+    "ondansetron",
+    "promethazine"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "i have heartburn",
+   "phrase": "heartburn",
+   "text": "omeprazole",
+   "top3": [
+    "esomeprazole",
+    "famotidine",
+    "omeprazole"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "headache",
+   "phrase": "headache",
+   "text": "acetaminophen",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "phenylephrine"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "i have a sore throat",
+   "phrase": "sore throat",
+   "text": "acetaminophen",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "phenylephrine"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "my throat is sore",
+   "phrase": "sore throat",
+   "text": "acetaminophen",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "phenylephrine"
+   ],
+   "ok": true
+  }
+ ],
+ "train_loss_recorded": 0.1260864622876827,
+ "val_loss_recorded": 0.13614803819830779
 }

@@ -28,3 +28,21 @@ RxNorm prescribable strings with SAB=RXNORM are NLM normalised names. Courtesy o
 Only term types IN, PIN, and BN are kept. The RxNorm RRF file is not committed.
 EMA medicine names are included with this acknowledgement: Source: European Medicines Agency.
 Brand names remain trademarks of their owners.
+
+## Symptom pairs
+
+`pairs.tsv` is a keyword phrase, a generic name, and a count.
+The phrase is a symptom word or a short symptom pair such as "sore throat".
+It is not a copied indication sentence.
+The count is how many openFDA label records contained that keyword with that generic name.
+
+Source records read: 265,130 drug labels.
+Pairs kept: see `symptom_manifest.json`.
+
+Fields read: `indications_and_usage`, `purpose`, and `openfda.generic_name`.
+Dosing, warning, and administration fields are not read.
+The label sentence is not written to disk.
+openFDA drug labels are CC0 1.0. https://open.fda.gov/license/
+
+A name on the controlled-substance exclusion list in `src/symptoms.py` is not a training target.
+The pair file is not a diagnosis, a dose, or a treatment.

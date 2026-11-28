@@ -1,0 +1,5111 @@
+pain	acetaminophen	3072
+sunburn	octisalate	2858
+sunburn	zinc	2786
+aches	acetaminophen	2701
+headache	acetaminophen	2605
+pains	acetaminophen	2585
+sunburn	avobenzone	2405
+fever	acetaminophen	2264
+cold	acetaminophen	2253
+sunburn	octocrylene	2235
+sunburn	homosalate	2152
+common cold	acetaminophen	1926
+cough	dextromethorphan	1867
+cold	dextromethorphan	1828
+sore throat	acetaminophen	1363
+common cold	dextromethorphan	1343
+pain	lidocaine	1288
+flu	acetaminophen	1268
+congestion	phenylephrine	1225
+sunburn	octinoxate	1169
+nasal congestion	phenylephrine	1150
+pain	ibuprofen	1150
+toothache	acetaminophen	1135
+cold	phenylephrine	1133
+fever	dextromethorphan	1107
+fever	phenylephrine	1055
+cough	acetaminophen	1039
+headache	dextromethorphan	1007
+cold	guaifenesin	1004
+aches	dextromethorphan	1001
+pain	dextromethorphan	996
+sore throat	dextromethorphan	982
+pain	phenylephrine	980
+pains	dextromethorphan	970
+headache	phenylephrine	912
+cough	guaifenesin	911
+aches	phenylephrine	906
+cramps	acetaminophen	906
+flu	dextromethorphan	903
+common cold	phenylephrine	901
+aches	menthol	900
+pains	menthol	898
+aches	ibuprofen	893
+pains	phenylephrine	891
+pains	ibuprofen	890
+cough	phenylephrine	870
+congestion	acetaminophen	864
+arthritis	acetaminophen	842
+congestion	dextromethorphan	837
+arthritis	ibuprofen	834
+menstrual cramps	acetaminophen	831
+arthritis	menthol	802
+acne	salicylic	797
+nasal congestion	acetaminophen	797
+backache	acetaminophen	786
+nasal congestion	dextromethorphan	785
+fever	ibuprofen	779
+cold	ibuprofen	765
+common cold	ibuprofen	765
+backache	menthol	755
+pain	menthol	753
+headache	ibuprofen	752
+toothache	ibuprofen	732
+common cold	guaifenesin	702
+sore throat	phenylephrine	702
+pain	aspirin	677
+flu	phenylephrine	599
+congestion	guaifenesin	590
+nasal congestion	guaifenesin	579
+backache	ibuprofen	575
+cramps	ibuprofen	574
+menstrual cramps	ibuprofen	569
+runny nose	dextromethorphan	567
+aches	aspirin	552
+hypertension	hydrochlorothiazide	550
+pains	aspirin	540
+cough cold	dextromethorphan	537
+runny nose	acetaminophen	525
+aches pains headache	ibuprofen	513
+pain	benzocaine	480
+cold	menthol	476
+itching	lidocaine	473
+cough	menthol	468
+fever	diphenhydramine	468
+itching	diphenhydramine	468
+runny nose	diphenhydramine	465
+aches	camphor	455
+aches pains headache	acetaminophen	450
+fever	guaifenesin	445
+pains	camphor	444
+sore throat	menthol	441
+pain	naproxen	436
+allergies	diphenhydramine	418
+arthritis	naproxen	412
+cough cold	guaifenesin	411
+headache	guaifenesin	407
+burns	lidocaine	405
+itching	cetirizine	403
+aches	guaifenesin	402
+allergies	loratadine	400
+fever	loratadine	400
+pain	guaifenesin	400
+runny nose	loratadine	400
+fever allergies itching	loratadine	399
+itching	loratadine	399
+aches pains backache	menthol	397
+epilepsy	gabapentin	397
+pains	guaifenesin	397
+seizures	gabapentin	397
+diabetes	metformin	396
+runny nose	doxylamine	396
+seizures epilepsy	gabapentin	394
+allergies	cetirizine	390
+cold	doxylamine	390
+cough	doxylamine	390
+fever	cetirizine	390
+fever allergies itching	cetirizine	390
+runny nose	cetirizine	390
+fever	doxylamine	386
+itching	hydrocortisone	382
+runny nose	phenylephrine	375
+pain	diphenhydramine	373
+infection	isopropyl	370
+headache	aspirin	363
+burns	isopropyl	360
+headache	doxylamine	356
+pain	doxylamine	354
+aches	doxylamine	353
+itch	hydrocortisone	352
+sore throat	doxylamine	352
+fever allergies itching	diphenhydramine	348
+flu	doxylamine	347
+heartburn	omeprazole	342
+aches	methyl	340
+hypertension	metoprolol	335
+pains	doxylamine	335
+pains	methyl	334
+constipation	docusate	331
+sunburn	oxybenzone	331
+congestion	pseudoephedrine	330
+infection burns	isopropyl	329
+eczema	hydrocortisone	325
+arthritis	camphor	324
+common cold	doxylamine	324
+arthritis	methyl	323
+burns	polymyxin	320
+infection	polymyxin	320
+itching	phenylephrine	320
+cold flu congestion	acetaminophen	317
+cold flu congestion	phenylephrine	317
+dermatitis	hydrocortisone	316
+nasal congestion	pseudoephedrine	316
+aches pains cold	acetaminophen	315
+allergies	phenylephrine	314
+infection	neomycin	313
+burns	neomycin	312
+sore throat	guaifenesin	311
+fever	pseudoephedrine	308
+inflammation	hydrocortisone	308
+backache	camphor	306
+psoriasis	hydrocortisone	306
+cold flu congestion	dextromethorphan	304
+backache	methyl	302
+headache	caffeine	298
+pain	caffeine	298
+arthritis	diclofenac	296
+cold	pseudoephedrine	295
+diabetes	metoprolol	294
+hypertension diabetes	metoprolol	294
+cold	diphenhydramine	288
+diabetes	hydrochlorothiazide	286
+cold flu cough	acetaminophen	282
+pains	diphenhydramine	281
+common cold	pseudoephedrine	280
+aches	diphenhydramine	279
+arthritis	aspirin	279
+cough cold	menthol	279
+cold flu cough	dextromethorphan	278
+rash	zinc	278
+allergies	pseudoephedrine	277
+fever aches pains	acetaminophen	277
+diabetes	atorvastatin	273
+hypertension diabetes	hydrochlorothiazide	273
+bloating	simethicone	272
+cold flu aches	acetaminophen	271
+flu	guaifenesin	270
+constipation	sennosides	268
+sunburn	lidocaine	263
+aches	naproxen	262
+aches pains arthritis	menthol	261
+infection	amoxicillin	261
+flu	ibuprofen	260
+bloating	dimethicone	259
+toothache	aspirin	258
+common cold	diphenhydramine	257
+anemia	prednisone	256
+arthritis	prednisone	256
+asthma	prednisone	256
+dermatitis	prednisone	256
+rhinitis	prednisone	256
+arthritis dermatitis psoriasis	prednisone	253
+conjunctivitis	prednisone	253
+inflammation	prednisone	253
+psoriasis	prednisone	253
+cold flu aches	dextromethorphan	252
+runny nose	chlorpheniramine	252
+itching inflammation eczema	hydrocortisone	251
+pains	naproxen	251
+aches pains pain	aspirin	249
+headache	naproxen	248
+hypertension	amlodipine	248
+fever	naproxen	244
+itching	miconazole	244
+itching	tolnaftate	244
+cold	naproxen	243
+sore throat	ibuprofen	243
+aches pains pain	acetaminophen	239
+burns	petrolatum	235
+aches	caffeine	233
+diarrhea	loperamide	232
+common cold	naproxen	231
+pain	pregabalin	231
+pain seizures	pregabalin	231
+seizures	pregabalin	231
+arthritis pain	ibuprofen	230
+backache	naproxen	230
+toothache	naproxen	230
+cramps	naproxen	229
+fever	chlorpheniramine	227
+menstrual cramps	naproxen	227
+pain	pramoxine	226
+aches pains pain	diphenhydramine	225
+hypertension	lisinopril	224
+infection ulcer	amoxicillin	224
+ulcer	amoxicillin	224
+diabetes	lisinopril	223
+hypertension diabetes	lisinopril	223
+itching	fexofenadine	223
+anxiety	hydroxyzine	222
+urticaria	hydroxyzine	222
+edema	hydrochlorothiazide	220
+pain	diclofenac	220
+eczema	oatmeal	219
+nausea	ondansetron	219
+nausea vomiting	ondansetron	219
+pain	zinc	219
+vomiting	ondansetron	219
+anxiety urticaria	hydroxyzine	218
+allergies	fexofenadine	216
+fever	fexofenadine	216
+hypertension	losartan	216
+runny nose	fexofenadine	216
+cold	petrolatum	215
+diabetes	losartan	213
+hypertension diabetes	losartan	213
+congestion	oxymetazoline	209
+fever	oxymetazoline	209
+allergies	oxymetazoline	208
+discomfort	hydrochlorothiazide	208
+cold	oxymetazoline	207
+itching	oatmeal	207
+fever allergies itching	fexofenadine	206
+nasal congestion	oxymetazoline	206
+pain	camphor	206
+burns	benzalkonium	200
+congestion cold fever	oxymetazoline	200
+diabetes	amlodipine	200
+hypertension diabetes	amlodipine	200
+infection burns	polymyxin	200
+heartburn	esomeprazole	199
+edema	dexamethasone	197
+itching	clotrimazole	196
+pain	cyclobenzaprine	196
+spasm	cyclobenzaprine	196
+spasm pain	cyclobenzaprine	196
+heartburn	famotidine	195
+heartburn indigestion	famotidine	195
+indigestion	famotidine	195
+infection	benzalkonium	194
+infection burns	neomycin	192
+itching	zinc	191
+arthritis	capsaicin	190
+aches pains pain	naproxen	185
+aches pains headache	aspirin	183
+cramps	caffeine	183
+discomfort	methocarbamol	181
+discomfort	lidocaine	180
+aches pains backache	camphor	178
+aches pains backache	methyl	178
+fever	aspirin	178
+ulcer	famotidine	178
+cold flu aches	phenylephrine	176
+cold	chlorpheniramine	173
+hemorrhoids	phenylephrine	173
+common cold	oxymetazoline	172
+itching eczema	oatmeal	172
+cold	aspirin	171
+pains	caffeine	171
+seizures	levetiracetam	171
+aches	buspirone	170
+anxiety	buspirone	170
+anxiety aches cold	buspirone	170
+cold	buspirone	170
+diarrhea	buspirone	170
+discomfort	buspirone	170
+dizziness	buspirone	170
+insomnia	buspirone	170
+itch	miconazole	170
+muscle aches	buspirone	170
+discomfort	phenylephrine	168
+spasms	baclofen	167
+backache	capsaicin	166
+vomiting	fluoxetine	166
+aches pains cold	ibuprofen	164
+pain	baclofen	162
+spasm	baclofen	162
+spasms pain spasm	baclofen	162
+edema hypertension discomfort	hydrochlorothiazide	161
+reflux	famotidine	159
+ulcer reflux	famotidine	159
+anxiety	sertraline	156
+cold flu congestion	guaifenesin	155
+epilepsy	levetiracetam	155
+itch	clotrimazole	155
+arthritis gout pain	naproxen	154
+epilepsy	topiramate	154
+gout	naproxen	154
+seizures	topiramate	154
+aches	capsaicin	152
+pains	capsaicin	152
+itching	pramoxine	151
+edema	furosemide	150
+dermatitis	dexamethasone	149
+ulcer	omeprazole	149
+aches	chlorpheniramine	148
+allergies	acetaminophen	148
+anemia	dexamethasone	148
+arthritis	caffeine	148
+arthritis	dexamethasone	148
+asthma	dexamethasone	148
+rhinitis	dexamethasone	148
+pneumonia	azithromycin	147
+reflux	omeprazole	147
+congestion	chlorpheniramine	146
+diabetes	spironolactone	145
+edema	spironolactone	145
+edema hypertension diabetes	spironolactone	145
+hypertension	spironolactone	145
+runny nose	pseudoephedrine	145
+discomfort	clotrimazole	144
+bronchitis	ciprofloxacin	143
+cold	camphor	143
+epilepsy seizures migraine	topiramate	143
+headache	chlorpheniramine	143
+infection	ciprofloxacin	143
+itching	pseudoephedrine	143
+migraine	topiramate	143
+pneumonia	ciprofloxacin	143
+sinusitis	ciprofloxacin	143
+sinusitis	amoxicillin	142
+sinusitis	clavulanate	142
+aches pains headache	caffeine	141
+arthritis	celecoxib	141
+arthritis pain	celecoxib	141
+infection	cephalexin	141
+pain	celecoxib	141
+reflux	pantoprazole	141
+cystitis	ciprofloxacin	139
+diarrhea	ciprofloxacin	139
+fever	ciprofloxacin	139
+itching	dextromethorphan	139
+pains	chlorpheniramine	139
+cramps	aspirin	138
+pain	benzalkonium	138
+cough	camphor	137
+hypertension	propranolol	137
+itching	salicylic	137
+seizures epilepsy	levetiracetam	137
+epilepsy	divalproex	136
+infection	omeprazole	136
+seizure	divalproex	136
+seizures	divalproex	136
+allergies	guaifenesin	135
+cold flu cough	doxylamine	135
+headache	propranolol	135
+hypertension migraine headache	propranolol	135
+menstrual cramps	aspirin	135
+migraine	divalproex	135
+migraine	propranolol	135
+pharyngitis	azithromycin	135
+sinusitis	azithromycin	135
+ulcer	azithromycin	135
+congestion cold fever	pseudoephedrine	134
+diabetes	fenofibrate	134
+gout	allopurinol	134
+pain	chlorpheniramine	134
+bronchitis	azithromycin	133
+indigestion	aluminum	133
+itching	menthol	132
+heartburn	aluminum	131
+ulcer reflux infection	omeprazole	131
+burns	pramoxine	130
+nasal congestion	chlorpheniramine	130
+diabetes	valsartan	129
+hypertension	valsartan	129
+hypertension diabetes	valsartan	129
+menstrual cramps	caffeine	129
+congestion	doxylamine	128
+bronchitis sinusitis ulcer	azithromycin	127
+inflammation	dexamethasone	127
+muscle pain	aspirin	127
+toothache	caffeine	127
+anxiety	duloxetine	126
+depression	amitriptyline	126
+diarrhea fever bronchitis	ciprofloxacin	126
+constipation	bisacodyl	125
+pain	duloxetine	125
+hypertension	carvedilol	124
+rash	petrolatum	124
+dandruff	salicylic	123
+diabetes	glipizide	123
+anxiety pain	duloxetine	122
+depression	fluoxetine	122
+cough	chlorpheniramine	121
+heartburn	dimethicone	121
+indigestion	dimethicone	120
+anxiety	venlafaxine	119
+arthritis	meloxicam	119
+cold	fluoride	119
+vomiting depression	fluoxetine	119
+burns cold	petrolatum	118
+itch itching discomfort	clotrimazole	118
+nasal congestion	doxylamine	118
+itching	chlorpheniramine	117
+cold	caffeine	116
+pain itching burns	lidocaine	116
+seizures seizure migraine	divalproex	116
+allergies	dextromethorphan	115
+diabetes	simvastatin	115
+hypertension	clonidine	115
+itching	petrolatum	115
+obesity	phentermine	115
+insomnia	zolpidem	114
+pain	tramadol	114
+psoriasis	salicylic	114
+aches pains arthritis	methyl	113
+cough	benzonatate	113
+fever allergies itching	pseudoephedrine	113
+infection	metronidazole	113
+pain	phenazopyridine	113
+heartburn	pantoprazole	112
+reflux heartburn	pantoprazole	112
+diabetes	phentermine	111
+hypertension	phentermine	111
+obesity hypertension diabetes	phentermine	111
+fatigue	caffeine	110
+hypertension	benazepril	110
+seizures	lamotrigine	110
+discomfort	petrolatum	109
+infection pneumonia	metronidazole	109
+pneumonia	metronidazole	109
+common cold	chlorpheniramine	108
+allergies	chlorpheniramine	107
+pain	salicylic	107
+aches pains arthritis	camphor	106
+diabetes	atenolol	106
+hypertension	atenolol	106
+hypertension diabetes	atenolol	106
+infection	pramoxine	106
+rash	octisalate	105
+discomfort	pramoxine	104
+acne	clindamycin	103
+arthritis pain	diclofenac	103
+cough	eucalyptus	103
+hemorrhoids	petrolatum	103
+itching discomfort hemorrhoids	phenylephrine	103
+sore throat	chlorpheniramine	103
+sunburn	sunscreen	102
+discomfort	miconazole	101
+pneumonia	fluconazole	101
+ulcer	glycopyrrolate	100
+fever allergies cold	phenylephrine	99
+heartburn	lansoprazole	99
+nausea	promethazine	99
+pain	promethazine	99
+vomiting	promethazine	99
+burns	zinc	98
+dermatitis	salicylic	98
+edema hypertension	furosemide	98
+hypertension	furosemide	98
+infection	clindamycin	98
+cold	valacyclovir	97
+cold ulcer rash	valacyclovir	97
+fever allergies cold	acetaminophen	97
+hemorrhoids	lidocaine	97
+infection	valacyclovir	97
+itch	tolnaftate	97
+rash	avobenzone	97
+rash	valacyclovir	97
+ulcer	valacyclovir	97
+cold	eucalyptus	96
+hypertension	hydralazine	95
+itching	undecylenic	94
+aches	eucalyptus	92
+anxiety	paroxetine	92
+congestion cold fever	phenylephrine	92
+infection	miconazole	92
+osteoporosis	estradiol	92
+pain	polymyxin	92
+pains	eucalyptus	92
+headache	butalbital	91
+pain	neomycin	91
+cold flu congestion	doxylamine	90
+cough cold congestion	dextromethorphan	90
+cramps	menthol	90
+depression	olanzapine	90
+dermatitis	sulfacetamide	90
+itching	acetaminophen	90
+itching infection	miconazole	90
+stuffy nose	phenylephrine	90
+anemia	methylprednisolone	89
+arthritis	methylprednisolone	89
+asthma	methylprednisolone	89
+cold	dimethicone	89
+dermatitis	methylprednisolone	89
+fever	doxycycline	89
+hypertension	chlorthalidone	89
+infection	doxycycline	89
+migraine	sumatriptan	89
+pains	lidocaine	89
+pneumonia	sulfamethoxazole	89
+pneumonia	trimethoprim	89
+aches	carbamazepine	88
+burns	menthol	88
+cough cold pain	menthol	88
+epilepsy	carbamazepine	88
+headache	sumatriptan	88
+migraine headache	sumatriptan	88
+pain	carbamazepine	88
+pains	carbamazepine	88
+seizure	carbamazepine	88
+seizures	carbamazepine	88
+depression	lamotrigine	87
+dizziness	meclizine	87
+epilepsy	lamotrigine	87
+epilepsy seizure seizures	carbamazepine	87
+fever aches pains	ibuprofen	87
+itching	benzocaine	87
+nausea	meclizine	87
+nausea vomiting dizziness	meclizine	87
+seizure	lamotrigine	87
+vomiting	meclizine	87
+common cold	menthol	86
+pain	sulfide	86
+aches pains backache	capsaicin	85
+bronchitis	sulfamethoxazole	85
+bronchitis	trimethoprim	85
+bronchitis pneumonia diarrhea	sulfamethoxazole	85
+bronchitis pneumonia diarrhea	trimethoprim	85
+diarrhea	sulfamethoxazole	85
+diarrhea	trimethoprim	85
+epilepsy seizures seizure	lamotrigine	85
+itch itching discomfort	miconazole	85
+burns	diphenhydramine	84
+hypertension	diltiazem	84
+infection burns	benzalkonium	84
+ulcer	esomeprazole	84
+common cold	camphor	83
+infection	esomeprazole	83
+backache	caffeine	82
+cough cold congestion	phenylephrine	82
+hypertension	labetalol	82
+hypertension	nifedipine	82
+runny nose	onion	82
+sunburn	petrolatum	82
+anxiety	escitalopram	81
+pain burns	lidocaine	81
+pain burns sunburn	lidocaine	81
+pain itching	lidocaine	81
+pneumonia	levofloxacin	81
+allergies	fluticasone	80
+allergy	fluticasone	80
+congestion	fluticasone	80
+fever	fluticasone	80
+fever allergies congestion	fluticasone	80
+infection	oseltamivir	80
+nasal congestion	fluticasone	80
+runny nose	fluticasone	80
+aches pains	menthol	79
+bronchitis	levofloxacin	79
+cold flu aches	doxylamine	79
+cough	sulfide	79
+edema	chlorthalidone	79
+infection	levofloxacin	79
+sinusitis	levofloxacin	79
+acne	adapalene	78
+hypertension	timolol	78
+asthma dermatitis rhinitis	dexamethasone	77
+congestion	sulfide	77
+conjunctivitis	promethazine	77
+diabetes	glimepiride	77
+discomfort	chlorthalidone	77
+discomfort	tolnaftate	77
+fatigue	venlafaxine	77
+heartburn ulcer infection	esomeprazole	77
+hypertension edema discomfort	chlorthalidone	77
+rhinitis	promethazine	77
+rhinitis conjunctivitis urticaria	promethazine	77
+sunburn	diphenhydramine	77
+urticaria	promethazine	77
+cold flu cough	phenylephrine	76
+pain arthritis backache	menthol	76
+arthritis	indomethacin	75
+congestion	dichromate	75
+conjunctivitis	dexamethasone	75
+muscle aches	caffeine	75
+spasm	diltiazem	75
+cold	docosanol	74
+common cold	eucalyptus	74
+fever	docosanol	74
+itching	docosanol	74
+pain	capsaicin	74
+pain	docosanol	74
+pain itching	pramoxine	74
+pneumonia bronchitis sinusitis	levofloxacin	74
+seizures	lacosamide	74
+seizures	oxcarbazepine	74
+arthritis	etodolac	73
+cold fever pain	docosanol	73
+edema	bumetanide	73
+hypertension	sildenafil	73
+pain itching	zinc	73
+seizures	phenobarbital	73
+sunburn	ensulizole	73
+acne	sulfacetamide	72
+bloating	acetaminophen	72
+bronchitis	cefdinir	72
+cough cold congestion	guaifenesin	72
+fever	cefdinir	72
+indigestion	antacid	72
+pain itching burns	diphenhydramine	72
+pharyngitis	cefdinir	72
+pneumonia	cefdinir	72
+pneumonia bronchitis sinusitis	cefdinir	72
+sinusitis	cefdinir	72
+acne	minocycline	71
+diabetes	prazosin	71
+heartburn	antacid	71
+heartburn indigestion	aluminum	71
+hypertension	enalapril	71
+hypertension	prazosin	71
+hypertension diabetes	prazosin	71
+psoriasis	dexamethasone	71
+stuffy nose	guaifenesin	71
+sunburn	menthol	71
+ulcer	sucralfate	71
+backache	pyrilamine	70
+cramps	pyrilamine	70
+fever	penicillin	70
+headache	pyrilamine	70
+pain	methyl	70
+pneumonia	penicillin	70
+aches	pyrilamine	69
+acne	doxycycline	69
+acne dermatitis	sulfacetamide	69
+bloating	pyrilamine	69
+congestion	onion	69
+conjunctivitis	doxycycline	69
+depression	naloxone	69
+fever conjunctivitis infection	doxycycline	69
+hypertension	doxazosin	69
+rash sunburn	octisalate	69
+asthma	montelukast	68
+asthma rhinitis	montelukast	68
+discomfort	triamterene	68
+edema	triamterene	68
+pain	pyrilamine	68
+rash	homosalate	68
+rhinitis	montelukast	68
+rhinitis	phenylephrine	68
+cold aches pains	acetaminophen	67
+cold flu headache	acetaminophen	67
+diabetes	doxazosin	67
+hypertension diabetes	doxazosin	67
+rash	octocrylene	67
+rash sunburn	zinc	67
+stuffy nose	dextromethorphan	67
+cold aches pains	phenylephrine	66
+cystitis	nitrofurantoin	66
+fatigue	phosphoric	66
+infection pain discomfort	pramoxine	66
+arthritis dermatitis psoriasis	dexamethasone	65
+heartburn indigestion	dimethicone	65
+nausea	prochlorperazine	65
+vomiting	prochlorperazine	65
+cough	ipecac	64
+discomfort	neomycin	64
+discomfort	polymyxin	64
+flu	chlorpheniramine	64
+hypotension	nifedipine	64
+infection	lidocaine	64
+infection pain discomfort	neomycin	64
+infection pain discomfort	polymyxin	64
+pain	nifedipine	64
+pain itching burns	zinc	64
+spasm	nifedipine	64
+spasm pain hypotension	nifedipine	64
+arthritis pain	etodolac	63
+backache	lidocaine	63
+congestion	diphenhydramine	63
+heartburn indigestion	antacid	63
+pain	etodolac	63
+rash sunburn	homosalate	63
+cough cold aches	camphor	62
+cough cold aches	eucalyptus	62
+edema hypertension discomfort	triamterene	62
+hypertension	irbesartan	62
+hypertension	triamterene	62
+backache	aspirin	61
+hypertension	tamsulosin	61
+insomnia	eszopiclone	61
+muscle aches	acetaminophen	61
+rash	octinoxate	61
+rash sunburn	octocrylene	61
+cold flu headache	dextromethorphan	60
+discomfort	mineral	60
+infection	lansoprazole	60
+itching discomfort hemorrhoids	petrolatum	60
+reflux	lansoprazole	60
+ulcer	lansoprazole	60
+acne	tretinoin	59
+arthritis	penicillin	59
+depression	nortriptyline	59
+pharyngitis	penicillin	59
+pneumonia arthritis fever	penicillin	59
+rash sunburn	avobenzone	59
+burns	benzocaine	58
+congestion	histamine	58
+cramps	epinephrine	58
+diarrhea	epinephrine	58
+hypertension	verapamil	58
+migraine	caffeine	58
+rhinitis	dextromethorphan	58
+aches pains pain	ibuprofen	57
+cough	antimony	57
+diabetes	nifedipine	57
+diabetes	verapamil	57
+hypertension diabetes	verapamil	57
+itching	benzalkonium	57
+itching	camphor	57
+rash sunburn	octinoxate	57
+ulcer	hyoscyamine	57
+bloating	caffeine	56
+burns	benzethonium	56
+cold flu cough	guaifenesin	56
+congestion cold fever	guaifenesin	56
+diabetes	glyburide	56
+headache	diphenhydramine	56
+migraine	acetaminophen	56
+migraine	aspirin	56
+migraine pain	acetaminophen	56
+migraine pain	aspirin	56
+migraine pain	caffeine	56
+pain	petrolatum	56
+ulcer reflux infection	lansoprazole	56
+vomiting	epinephrine	56
+arthritis	lidocaine	55
+burns	dexamethasone	55
+diabetes	lovastatin	55
+diabetes	pioglitazone	55
+diabetes	telmisartan	55
+hemorrhoids	mineral	55
+hypertension	telmisartan	55
+infection	amantadine	55
+itching	mineral	55
+urticaria	epinephrine	55
+acne diarrhea	clindamycin	54
+depression	venlafaxine	54
+depression fatigue	venlafaxine	54
+diabetes	benazepril	54
+diarrhea	clindamycin	54
+fatigue	acetaminophen	54
+fever	brompheniramine	54
+hypertension	atorvastatin	54
+hypertension diabetes	benazepril	54
+infection	emtricitabine	54
+nausea	ipecac	54
+pain itching sunburn	lidocaine	54
+runny nose	brompheniramine	54
+cold	zinc	53
+fatigue	pyrilamine	53
+infection	dexamethasone	53
+muscle aches	pyrilamine	53
+runny nose	histamine	53
+asthma	fluticasone	52
+edema	methylprednisolone	52
+fever	triprolidine	52
+hypertension spasm	diltiazem	52
+infection	benzocaine	52
+infection edema inflammation	dexamethasone	52
+itching	brompheniramine	52
+runny nose	triprolidine	52
+cold flu aches	guaifenesin	51
+colic	hyoscyamine	51
+congestion	ipecac	51
+fever allergies cold	guaifenesin	51
+indigestion	citric	51
+itching	graphite	51
+itching	triprolidine	51
+itching discomfort hemorrhoids	mineral	51
+pain	ferrosoferric	51
+spasm	hyoscyamine	51
+arthritis	hydroxychloroquine	50
+cough	onion	50
+cough cold aches	menthol	50
+cramps	hyoscyamine	50
+cystitis	hyoscyamine	50
+discomfort	zinc	50
+headache	rizatriptan	50
+heartburn	citric	50
+hypertension	bisoprolol	50
+hypotension	midodrine	50
+itch itching	miconazole	50
+malaria	hydroxychloroquine	50
+malaria arthritis	hydroxychloroquine	50
+migraine	rizatriptan	50
+migraine headache	rizatriptan	50
+nausea	carbidopa	50
+nausea vomiting	carbidopa	50
+pain	fluoride	50
+vertigo	meclizine	50
+vomiting	carbidopa	50
+arthritis	nabumetone	49
+cold	brompheniramine	49
+cold	loratadine	49
+common cold	loratadine	49
+congestion	brompheniramine	49
+congestion	loratadine	49
+discomfort	menthol	49
+hypotension	epinephrine	49
+itching discomfort	tolnaftate	49
+nasal congestion	brompheniramine	49
+nasal congestion	loratadine	49
+pain itching discomfort	phenylephrine	49
+rhinitis	hyoscyamine	49
+seizures	phenytoin	49
+anxiety	doxepin	48
+asthma dermatitis anemia	methylprednisolone	48
+cold	sulfide	48
+cold congestion cough	dextromethorphan	48
+cold congestion cough	phenylephrine	48
+cough	diphenhydramine	48
+depression	doxepin	48
+depression anxiety	doxepin	48
+discomfort	carisoprodol	48
+fever	ferrosoferric	48
+pain	capsicum	48
+cold	triprolidine	47
+cold congestion cough	guaifenesin	47
+common cold	triprolidine	47
+hypertension	terazosin	47
+hypotension	phenylephrine	47
+itch itching	tolnaftate	47
+pain arthritis	diclofenac	47
+pneumonia	daptomycin	47
+reflux	metoclopramide	47
+stuffy nose	acetaminophen	47
+aches pains arthritis	capsaicin	46
+heartburn	simethicone	46
+indigestion	simethicone	46
+infection	phenazopyridine	46
+itch	menthol	46
+pain	dichromate	46
+anxiety	prochlorperazine	45
+depression	prochlorperazine	45
+indigestion heartburn	aluminum	45
+inflammation	lidocaine	45
+nausea vomiting anxiety	prochlorperazine	45
+sore throat	benzocaine	45
+allergies	brompheniramine	44
+arthritis	methotrexate	44
+common cold	brompheniramine	44
+cough	triprolidine	44
+diabetes	irbesartan	44
+diabetes	nebivolol	44
+discomfort	phenazopyridine	44
+hypertension	nebivolol	44
+hypertension diabetes	irbesartan	44
+hypertension diabetes	nebivolol	44
+infection	tobramycin	44
+nasal congestion	diphenhydramine	44
+pain infection discomfort	phenazopyridine	44
+pain itching burns	menthol	44
+urticaria	levocetirizine	44
+conjunctivitis	minocycline	43
+diabetes	gemfibrozil	43
+fever	minocycline	43
+fever conjunctivitis infection	minocycline	43
+infection	minocycline	43
+itch	undecylenic	43
+pain	gemfibrozil	43
+pain diabetes	gemfibrozil	43
+psoriasis	methotrexate	43
+vomiting	ipecac	43
+allergy	dextromethorphan	42
+arthritis psoriasis	methotrexate	42
+bronchitis	clarithromycin	42
+cough	brompheniramine	42
+hiccups	chlorpromazine	42
+infection	lamivudine	42
+joint pain	menthol	42
+nausea	chlorpromazine	42
+nausea	levodopa	42
+nausea vomiting	levodopa	42
+nausea vomiting hiccups	chlorpromazine	42
+pneumonia	clarithromycin	42
+sinusitis	clarithromycin	42
+vomiting	chlorpromazine	42
+vomiting	levodopa	42
+aches pains backache	acetaminophen	41
+allergies	histamine	41
+asthma	budesonide	41
+cold flu headache	doxylamine	41
+diabetes	dapagliflozin	41
+diabetes	desmopressin	41
+discomfort	undecylenic	41
+edema	acetazolamide	41
+edema seizures	acetazolamide	41
+flu	victoria	41
+pneumonia	tazobactam	41
+rhinitis	methylprednisolone	41
+seizures	acetazolamide	41
+seizures	heptahydrate	41
+bloating	loperamide	40
+bronchitis sinusitis pneumonia	clarithromycin	40
+cramps	dimethicone	40
+cramps	loperamide	40
+diabetes	sitagliptin	40
+diarrhea	dimethicone	40
+diarrhea bloating cramps	dimethicone	40
+diarrhea bloating cramps	loperamide	40
+fatigue	zinc	40
+gout	colchicine	40
+insomnia	ramelteon	40
+pneumonia	piperacillin	40
+sore throat	diphenhydramine	40
+aches	citric	39
+burns	lanolin	39
+congestion	antimony	39
+conjunctivitis	ofloxacin	39
+headache	citric	39
+headache	gold	39
+hypertension	brimonidine	39
+itching	doxylamine	39
+itching	histamine	39
+pain	causticum	39
+pain	citric	39
+pains	citric	39
+runny nose	sulfide	39
+sore throat	sulfide	39
+cold aches pains	dextromethorphan	38
+cold flu aches	chlorpheniramine	38
+congestion	aspirin	38
+congestion	ferrosoferric	38
+congestion	fexofenadine	38
+constipation	mineral	38
+depression	lurasidone	38
+fever	onion	38
+hypertension	ramipril	38
+infection	benzethonium	38
+infection	clarithromycin	38
+itching dandruff	salicylic	38
+nasal congestion	fexofenadine	38
+pain	mercuric	38
+pain itching hemorrhoids	lidocaine	38
+sore throat	aspirin	38
+aches	triprolidine	37
+allergies	levocetirizine	37
+burns	bacitracin	37
+cough cold fever	dextromethorphan	37
+diabetes	ramipril	37
+diabetes hypertension	atorvastatin	37
+fatigue	iodine	37
+fatigue	sulfide	37
+fever	levocetirizine	37
+fever allergies itching	levocetirizine	37
+flu	triprolidine	37
+flu	zinc	37
+headache	triprolidine	37
+heartburn	aspirin	37
+hypertension	dorzolamide	37
+hypertension diabetes	ramipril	37
+hypotension	verapamil	37
+indigestion	aspirin	37
+infection	bacitracin	37
+itching	levocetirizine	37
+nausea	perphenazine	37
+nausea vomiting	perphenazine	37
+pain	triprolidine	37
+pains	triprolidine	37
+pharyngitis	clarithromycin	37
+runny nose	aspirin	37
+runny nose	levocetirizine	37
+sore throat	triprolidine	37
+vomiting	perphenazine	37
+aches	lidocaine	36
+allergies	doxylamine	36
+body aches	aspirin	36
+constipation	heptahydrate	36
+diabetes	ticagrelor	36
+fatigue	adenosine	36
+fatigue	epinephrine	36
+fever	cefadroxil	36
+fever	colchicine	36
+heartburn	rabeprazole	36
+hemorrhoids	pramoxine	36
+infection	cefadroxil	36
+infection	rabeprazole	36
+infection pharyngitis fever	cefadroxil	36
+jaundice	phytonadione	36
+pains	levomenthol	36
+pharyngitis	cefadroxil	36
+reflux	rabeprazole	36
+runny nose	dichromate	36
+ulcer	rabeprazole	36
+ulcer spasm cystitis	hyoscyamine	36
+wheezing	epinephrine	36
+anemia	cyanocobalamin	35
+arthritis dermatitis psoriasis	methylprednisolone	35
+congestion	myrrh	35
+conjunctivitis	cyproheptadine	35
+conjunctivitis	methylprednisolone	35
+cough	ferrosoferric	35
+cramps	copper	35
+diabetes	cholestyramine	35
+diabetes hypertension	cholestyramine	35
+fatigue	barium	35
+fever	ampicillin	35
+headache	sulfide	35
+hypertension	cholestyramine	35
+hypertension	nicardipine	35
+hypertension edema discomfort	hydrochlorothiazide	35
+hypotension	ephedrine	35
+infection	ceftriaxone	35
+infection	clavulanate	35
+infection jaundice	ceftriaxone	35
+inflammation	methylprednisolone	35
+itch	terbinafine	35
+jaundice	ceftriaxone	35
+pain	graphite	35
+pain	lactic	35
+pain itching discomfort	petrolatum	35
+psoriasis	coal	35
+psoriasis	methylprednisolone	35
+rhinitis	cyproheptadine	35
+rhinitis conjunctivitis urticaria	cyproheptadine	35
+sunburn	dimethicone	35
+toothache	benzocaine	35
+ulcer	clarithromycin	35
+urticaria	cyproheptadine	35
+anemia	hydrocortisone	34
+arthritis	hydrocortisone	34
+asthma	hydrocortisone	34
+asthma	salmeterol	34
+burns	camphor	34
+cold	cyproheptadine	34
+cold	fexofenadine	34
+common cold	fexofenadine	34
+congestion headache aches	acetaminophen	34
+congestion headache aches	phenylephrine	34
+cough	dichromate	34
+discomfort	tetrahydrozoline	34
+itch itching	terbinafine	34
+itching	terbinafine	34
+nasal congestion	onion	34
+sore throat	zinc	34
+spasm	epinephrine	34
+sunburn	ethylhexyl	34
+vomiting diarrhea cramps	epinephrine	34
+aches	histamine	33
+body aches	citric	33
+congestion	zinc	33
+constipation	polycarbophil	33
+diabetes	torsemide	33
+edema	torsemide	33
+edema hypertension diabetes	torsemide	33
+fatigue	gold	33
+hypertension	torsemide	33
+infection burns	bacitracin	33
+itching itch	hydrocortisone	33
+nausea	dimenhydrinate	33
+nausea	metoclopramide	33
+pain burns	benzalkonium	33
+reflux ulcer heartburn	rabeprazole	33
+rhinitis	chlorpheniramine	33
+seizures	zonisamide	33
+sunburn	benzalkonium	33
+vomiting	dimenhydrinate	33
+vomiting	metoclopramide	33
+aches	isopropyl	32
+aches	levomenthol	32
+aches	pseudoephedrine	32
+aches pains backache	ibuprofen	32
+allergies	onion	32
+anemia	prednisolone	32
+arthritis	prednisolone	32
+arthritis	tofacitinib	32
+asthma	prednisolone	32
+burns	tobramycin	32
+cold	onion	32
+congestion headache aches	guaifenesin	32
+cough	telmisartan	32
+dermatitis	prednisolone	32
+dermatitis	urea	32
+dizziness	dimenhydrinate	32
+eczema	urea	32
+edema	tobramycin	32
+epilepsy	zonisamide	32
+fatigue	garlic	32
+fever allergies itching	chlorpheniramine	32
+headache	pseudoephedrine	32
+heartburn indigestion headache	aspirin	32
+heartburn indigestion headache	citric	32
+hypertension diabetes cough	telmisartan	32
+infection	cefazolin	32
+inflammation	ferrosoferric	32
+inflammation	tobramycin	32
+itch	oatmeal	32
+jaundice	cefazolin	32
+pain	pseudoephedrine	32
+pains	pseudoephedrine	32
+psoriasis	urea	32
+rhinitis	fluticasone	32
+rhinitis	prednisolone	32
+seizures epilepsy	zonisamide	32
+urticaria	cetirizine	32
+aches pains headache	naproxen	31
+allergies	myrrh	31
+common cold	aspirin	31
+dermatitis	coal	31
+discomfort	pectin	31
+fatigue	lactic	31
+fever	cefazolin	31
+fever	sulfide	31
+headache	onion	31
+hemorrhoids	hydrocortisone	31
+nasal congestion	aspirin	31
+pain	nitric	31
+pain itching discomfort	pramoxine	31
+runny nose	myrrh	31
+aches	ipecac	30
+allergies congestion	myrrh	30
+anemia	aminocaproic	30
+arthritis	levomenthol	30
+congestion	camphor	30
+congestion	cetirizine	30
+conjunctivitis	moxifloxacin	30
+flu	pseudoephedrine	30
+headache	ipecac	30
+hives	cetirizine	30
+hypotension	norepinephrine	30
+infection	tetracycline	30
+inflammation	sulfide	30
+nasal congestion	cetirizine	30
+nasal congestion	sulfide	30
+nausea vomiting dizziness	dimenhydrinate	30
+pain toothache	benzocaine	30
+pneumonia	linezolid	30
+psoriasis	clobetasol	30
+sore throat	onion	30
+aches pains fever	acetaminophen	29
+asthma	theophylline	29
+asthma bronchitis	theophylline	29
+bronchitis	theophylline	29
+burns	allantoin	29
+cold	ferrosoferric	29
+congestion	eucalyptus	29
+constipation	aluminum	29
+constipation	castor	29
+dandruff	coal	29
+dermatitis	ketoconazole	29
+diabetes	colesevelam	29
+discomfort	metaxalone	29
+discomfort	simethicone	29
+fatigue	ferrosoferric	29
+fever	histamine	29
+fever jaundice infection	cefazolin	29
+hypertension	felodipine	29
+infection	urea	29
+itching	ferric	29
+itching eczema dermatitis	hydrocortisone	29
+pain itching burns	benzocaine	29
+pain itching discomfort	lidocaine	29
+rhinitis	pseudoephedrine	29
+sore throat	pectin	29
+asthma	formoterol	28
+bronchitis	moxifloxacin	28
+diarrhea	atropine	28
+discomfort	metolazone	28
+edema	metolazone	28
+edema hypertension discomfort	metolazone	28
+fatigue	iron	28
+hypertension	metolazone	28
+infection	ampicillin	28
+infection dermatitis psoriasis	urea	28
+infection edema inflammation	tobramycin	28
+inflammation	prednisolone	28
+itching discomfort	undecylenic	28
+pain	barium	28
+pain	methenamine	28
+pain	onion	28
+pain arthritis backache	capsaicin	28
+pneumonia	moxifloxacin	28
+pneumonia sinusitis bronchitis	moxifloxacin	28
+rash	lanolin	28
+rhinitis	brompheniramine	28
+rhinitis	hydrocortisone	28
+sinusitis	moxifloxacin	28
+sore throat	ferrosoferric	28
+backache	levomenthol	27
+congestion	triprolidine	27
+discomfort	chlorzoxazone	27
+discomfort	povidone	27
+edema	neomycin	27
+edema	polymyxin	27
+fatigue	capsicum	27
+fatigue	ipecac	27
+fatigue	thyroid	27
+headache	antimony	27
+headache	histamine	27
+hypertension	guanfacine	27
+infection	sulbactam	27
+inflammation	neomycin	27
+inflammation	polymyxin	27
+nasal congestion	camphor	27
+nasal congestion	eucalyptus	27
+nasal congestion	triprolidine	27
+nausea	phosphoric	27
+pain	benzethonium	27
+pain	benzoic	27
+pain	ropivacaine	27
+pain	thyroid	27
+rash	dimethicone	27
+rash	oatmeal	27
+allergies	zinc	26
+allergy	promethazine	26
+arthritis dermatitis psoriasis	hydrocortisone	26
+burns	gentamicin	26
+cold	barium	26
+cold	dichromate	26
+cold	promethazine	26
+common cold	promethazine	26
+congestion	menthol	26
+conjunctivitis	hydrocortisone	26
+cramps bloating headache	pyrilamine	26
+diabetes	felodipine	26
+diarrhea	diphenoxylate	26
+fatigue	aluminum	26
+headache	dichromate	26
+headache	nitroglycerin	26
+headache pain toothache	aspirin	26
+hypertension	minoxidil	26
+hypertension diabetes	felodipine	26
+infection	ethyl	26
+infection	oatmeal	26
+infection	zinc	26
+infection edema inflammation	neomycin	26
+infection edema inflammation	polymyxin	26
+infection pain itching	benzalkonium	26
+infection pain itching	lidocaine	26
+inflammation	fluoride	26
+joint pain	lidocaine	26
+nasal congestion	menthol	26
+pain	copper	26
+pain arthritis backache	lidocaine	26
+rash burns cold	petrolatum	26
+seizures	primidone	26
+sunburn	balm	26
+anemia	azacitidine	25
+anxiety	valerian	25
+arthritis	leflunomide	25
+bloating	pamabrom	25
+bronchitis	ciprofolxacin	25
+bronchitis	formoterol	25
+cold flu cough	triprolidine	25
+conjunctivitis	ciprofloxacin	25
+cough cold fever	doxylamine	25
+cramps bloating headache	acetaminophen	25
+cramps bloating headache	caffeine	25
+cystitis	ciprofolxacin	25
+diarrhea	ciprofolxacin	25
+diarrhea	podophyllum	25
+diarrhea fever bronchitis	ciprofolxacin	25
+discomfort	orphenadrine	25
+fatigue	copper	25
+fatigue	ginkgo	25
+fatigue	graphite	25
+fever	caffeine	25
+fever	ciprofolxacin	25
+fever	ipecac	25
+flu	phuket	25
+gout	febuxostat	25
+headache	phosphoric	25
+headache	zolmitriptan	25
+infection	ciprofolxacin	25
+infection	gentamicin	25
+joint pain	camphor	25
+migraine	zolmitriptan	25
+migraine headache	zolmitriptan	25
+pain	aluminum	25
+pain	ferric	25
+pains	histamine	25
+pneumonia	ciprofolxacin	25
+psoriasis	calcipotriene	25
+psoriasis	oatmeal	25
+seizures	fludeoxyglucose	25
+sinusitis	ciprofolxacin	25
+sunburn	camphor	25
+asthma bronchitis	salmeterol	24
+body aches	pseudoephedrine	24
+bronchitis	salmeterol	24
+burns	ethyl	24
+constipation	lubiprostone	24
+constipation pain	lubiprostone	24
+depression	citalopram	24
+depression insomnia fatigue	citalopram	24
+dermatitis	ciclopirox	24
+fatigue	citalopram	24
+fatigue	valerian	24
+fever allergies headache	acetaminophen	24
+fever allergies headache	phenylephrine	24
+flu	michigan	24
+hypertension	esmolol	24
+infection	azithromycin	24
+infection pain burns	polymyxin	24
+insomnia	citalopram	24
+itch itching discomfort	tolnaftate	24
+nausea	thiamine	24
+obesity	diethylpropion	24
+osteoporosis	alendronate	24
+pain	lubiprostone	24
+sunburn	pramoxine	24
+vomiting	thiamine	24
+vomiting nausea	thiamine	24
+aches	ferrosoferric	23
+aches pains	camphor	23
+anemia	decitabine	23
+asthma bronchitis	fluticasone	23
+bloating	aluminum	23
+bronchitis	fluticasone	23
+burns	iodine	23
+chest congestion	sulfide	23
+cold	benzocaine	23
+cold congestion headache	phenylephrine	23
+conjunctivitis	erythromycin	23
+cough	erythromycin	23
+cough conjunctivitis pneumonia	erythromycin	23
+diabetes	isoniazid	23
+fatigue	fluoride	23
+fatigue	herpesvirus	23
+fatigue	victoria	23
+fever	erythromycin	23
+fever	zinc	23
+headache	adenosine	23
+headache	zinc	23
+hypertension diabetes	telmisartan	23
+infection	isoniazid	23
+infection burns	ethyl	23
+infection diabetes obesity	isoniazid	23
+infection pain burns	neomycin	23
+insomnia	venlafaxine	23
+itch itching	clotrimazole	23
+itching discomfort	clotrimazole	23
+muscle aches	aspirin	23
+obesity	isoniazid	23
+pain	aloe	23
+pain	mercury	23
+pain	naloxone	23
+pain fever	acetaminophen	23
+pain itching burns	pramoxine	23
+pharyngitis	erythromycin	23
+pneumonia	erythromycin	23
+seizures	clobazam	23
+sore throat	barium	23
+sore throat	ipecac	23
+ulcer	isoniazid	23
+aches pains	methyl	22
+acne	dapsone	22
+allergy	histamine	22
+chest congestion	ipecac	22
+common cold	onion	22
+cough	zinc	22
+cramps	zinc	22
+dandruff dermatitis psoriasis	salicylic	22
+depression	imipramine	22
+epilepsy	valproic	22
+fatigue	antimony	22
+fever	dichromate	22
+gout fever	colchicine	22
+infection	abacavir	22
+infection	iodine	22
+infection burns	iodine	22
+inflammation	dichromate	22
+nausea vomiting pain	promethazine	22
+pain	lead	22
+pain	levomenthol	22
+pain itching	ferric	22
+pains	capsicum	22
+pains pain	lidocaine	22
+pneumonia	atovaquone	22
+seizure	valproic	22
+seizures	valproic	22
+seizures	vigabatrin	22
+aches	antigen	21
+aches	victoria	21
+cold	ipecac	21
+cold aches pains	diphenhydramine	21
+cold cough	dextromethorphan	21
+common cold	sulfide	21
+common cold	zinc	21
+cough	copper	21
+cough	pseudoephedrine	21
+cramps	capsaicin	21
+dandruff	sulfacetamide	21
+dermatitis dandruff	sulfacetamide	21
+diabetes	liraglutide	21
+diabetes	nadolol	21
+eczema psoriasis itch	oatmeal	21
+fatigue	causticum	21
+fatigue	mercury	21
+fever	dexbrompheniramine	21
+fever	menthol	21
+fever allergies headache	chlorpheniramine	21
+flu	darwin	21
+flu	diphenhydramine	21
+headache	capsicum	21
+headache	victoria	21
+hypertension	nadolol	21
+hypertension diabetes	nadolol	21
+hypotension vomiting diarrhea	epinephrine	21
+infection	clotrimazole	21
+infection	ertapenem	21
+infection pain burns	pramoxine	21
+inflammation	causticum	21
+inflammation	menthol	21
+itching	butenafine	21
+itching	calamine	21
+itching	onion	21
+joint pain	sulfide	21
+nausea	scopolamine	21
+nausea vomiting	scopolamine	21
+osteoporosis	raloxifene	21
+pain	histamine	21
+pain	iodine	21
+pain	nitroglycerin	21
+pain infection	benzocaine	21
+pneumonia	ertapenem	21
+pneumonia	prednisolone	21
+pneumonia infection	ertapenem	21
+vomiting	scopolamine	21
+aches pains backache	naproxen	20
+acne	isotretinoin	20
+anemia	lenalidomide	20
+anxiety	chlordiazepoxide	20
+anxiety insomnia fatigue	venlafaxine	20
+arthritis	azathioprine	20
+arthritis	histamine	20
+burns cold rash	petrolatum	20
+burns infection pneumonia	gentamicin	20
+cold	allantoin	20
+cold	lanolin	20
+cough	causticum	20
+cough cold	camphor	20
+cough cold	chlorpheniramine	20
+cramps	lidocaine	20
+discomfort	graphite	20
+fatigue	histamine	20
+fatigue	onion	20
+fever	victoria	20
+fever allergies cold	diphenhydramine	20
+fever infection	doxycycline	20
+headache	iron	20
+hypertension	latanoprost	20
+indigestion heartburn	dimethicone	20
+infection pneumonia	clindamycin	20
+insomnia	doxepin	20
+itch	butenafine	20
+itch itching	butenafine	20
+itching	corticotropin	20
+nasal congestion	dichromate	20
+nausea	palonosetron	20
+nausea vomiting	palonosetron	20
+nausea vomiting	prochlorperazine	20
+pain	ginkgo	20
+pneumonia	clindamycin	20
+pneumonia	gentamicin	20
+seizures seizure epilepsy	valproic	20
+spasms	vigabatrin	20
+vomiting	palonosetron	20
+aches	pamabrom	19
+aches pain backache	menthol	19
+arthritis	famotidine	19
+arthritis	trolamine	19
+arthritis pain	naproxen	19
+arthritis ulcer	famotidine	19
+arthritis ulcer	ibuprofen	19
+chest congestion	onion	19
+congestion	ibuprofen	19
+congestion	iodine	19
+constipation	lactulose	19
+diabetes	quinapril	19
+diarrhea	mercuric	19
+diarrhea	vancomycin	19
+discomfort	fluoride	19
+discomfort	hydrocortisone	19
+discomfort	misoprostol	19
+discomfort	spironolactone	19
+fatigue	aloe	19
+fatigue	antigen	19
+fatigue	selenium	19
+headache	barium	19
+headache	epinephrine	19
+heartburn indigestion bloating	dimethicone	19
+hypertension	quinapril	19
+hypertension diabetes	quinapril	19
+itching	nitric	19
+itching	sulfide	19
+itching discomfort pain	lidocaine	19
+malaria	doxycycline	19
+nasal congestion	ibuprofen	19
+nasal congestion	zinc	19
+nausea vomiting	metoclopramide	19
+pain	antimony	19
+pain	borate	19
+pain	calamine	19
+pain	isopropyl	19
+pain	misoprostol	19
+pain infection	benzalkonium	19
+rash burns	petrolatum	19
+rhinitis	azelastine	19
+rhinitis asthma dermatitis	prednisolone	19
+runny nose	ferrosoferric	19
+seizures	brivaracetam	19
+seizures spasms	vigabatrin	19
+sore throat	levomenthol	19
+ulcer	ibuprofen	19
+ulcer	misoprostol	19
+ulcer pain discomfort	misoprostol	19
+aches pains arthritis	levomenthol	18
+acne	norgestimate	18
+allergy	brompheniramine	18
+allergy	pseudoephedrine	18
+allergy cold	dextromethorphan	18
+allergy cold	promethazine	18
+arthritis	piroxicam	18
+backache	histamine	18
+bloating	aloe	18
+body aches	ibuprofen	18
+chest pain	paroxetine	18
+chills	paroxetine	18
+cold	levomenthol	18
+congestion	causticum	18
+congestion	ipratropium	18
+congestion allergy cold	brompheniramine	18
+congestion allergy cold	dextromethorphan	18
+congestion allergy cold	pseudoephedrine	18
+conjunctivitis	polymyxin	18
+constipation	methylcellulose	18
+constipation	prucalopride	18
+constipation	unspecified	18
+cough	levomenthol	18
+dandruff dermatitis psoriasis	coal	18
+discomfort	benzocaine	18
+discomfort	paroxetine	18
+discomfort	salicylic	18
+eczema	graphite	18
+fatigue	paroxetine	18
+fatigue discomfort pain	paroxetine	18
+fever	herpesvirus	18
+flu	antigen	18
+flu	ipecac	18
+heartburn indigestion bloating	simethicone	18
+hypertension	alfuzosin	18
+infection	chlorhexidine	18
+infection	nafcillin	18
+inflammation	bromfenac	18
+inflammation pain	bromfenac	18
+itching	causticum	18
+itching	kerosene	18
+itching infection	clotrimazole	18
+itching psoriasis dermatitis	salicylic	18
+migraine	valproic	18
+nasal congestion	ipratropium	18
+nausea	paroxetine	18
+pain	ammonium	18
+pain	benzyl	18
+pain	bromfenac	18
+pain	dyclonine	18
+pain	garlic	18
+pain	gold	18
+pain	pamabrom	18
+pain	paroxetine	18
+pain	podophyllum	18
+pain itching	calamine	18
+pains	ferrosoferric	18
+rhinitis	cetirizine	18
+rhinitis	ipratropium	18
+rhinitis urticaria hives	cetirizine	18
+runny nose	dexbrompheniramine	18
+seizure	levetiracetam	18
+seizure seizures epilepsy	levetiracetam	18
+sore throat	dichromate	18
+ulcer	chlordiazepoxide	18
+ulcer	clidinium	18
+arthritis	esomeprazole	17
+arthritis	misoprostol	17
+arthritis pain	esomeprazole	17
+backache	pamabrom	17
+backache	trolamine	17
+bloating	nutmeg	17
+bloating headache aches	acetaminophen	17
+bloating headache aches	caffeine	17
+bloating headache aches	pyrilamine	17
+chills	ipecac	17
+cold	dexbrompheniramine	17
+common cold	dexbrompheniramine	17
+common cold	ferrosoferric	17
+congestion	victoria	17
+cough	victoria	17
+cough cold	levomenthol	17
+cramps	pamabrom	17
+depression	heptahydrate	17
+depression	methyltestosterone	17
+discomfort itching pain	lidocaine	17
+fatigue	manganese	17
+fever	antigen	17
+fever	benzocaine	17
+fever allergies	diphenhydramine	17
+headache	antigen	17
+headache	ferrosoferric	17
+headache	garlic	17
+headache	lactic	17
+headache	pamabrom	17
+hypertension	silodosin	17
+hypertension diabetes	atorvastatin	17
+indigestion	ipecac	17
+infection	zidovudine	17
+itch	zinc	17
+itching	isopropyl	17
+nausea	mercuric	17
+obesity	phendimetrazine	17
+pain	epinephrine	17
+pain	esomeprazole	17
+pain	phosphoric	17
+pain itch sunburn	menthol	17
+rash	oxybenzone	17
+rash sunburn	oxybenzone	17
+rhinitis	levocetirizine	17
+rhinitis urticaria	levocetirizine	17
+runny nose	ipecac	17
+seizure	clozapine	17
+seizures depression	heptahydrate	17
+seizures seizure epilepsy	divalproex	17
+aches pain arthritis	menthol	16
+allergy	onion	16
+arthritis	adalimumab	16
+arthritis psoriasis	adalimumab	16
+bloating	ginger	16
+bronchitis	ipratropium	16
+cold fever allergies	diphenhydramine	16
+cold fever rhinitis	dextromethorphan	16
+cold fever rhinitis	phenylephrine	16
+cold flu fever	acetaminophen	16
+cold flu headache	ibuprofen	16
+congestion	epinephrine	16
+conjunctivitis	gentamicin	16
+constipation	graphite	16
+cough	histamine	16
+cough itching fever	dextromethorphan	16
+diarrhea	aloe	16
+discomfort	histamine	16
+fatigue	ascorbic	16
+fever	camphor	16
+hypertension	bimatoprost	16
+hypertension	captopril	16
+hypertension	macitentan	16
+hypertension	tadalafil	16
+hypertension	travoprost	16
+hypotension	nitroprusside	16
+infection	darunavir	16
+infection	efavirenz	16
+infection	entecavir	16
+infection burns pain	lidocaine	16
+inflammation	mercury	16
+itching	dexbrompheniramine	16
+itching	hydrofluoric	16
+itching	resorcinol	16
+joint pain	methyl	16
+nausea	aloe	16
+nausea	fructose	16
+nausea	ginger	16
+pain	hydrocortisone	16
+pain infection	zinc	16
+pain itching burns	camphor	16
+psoriasis	adalimumab	16
+spasm	dantrolene	16
+aches	herpesvirus	15
+aches	zinc	15
+aches pains cramps	ibuprofen	15
+acne	tetracycline	15
+allergies	dexbrompheniramine	15
+arthritis	capsicum	15
+bloating	podophyllum	15
+bronchitis	roflumilast	15
+burns	dyclonine	15
+chest congestion	dichromate	15
+chills	sulfide	15
+cold cough congestion	sulfide	15
+cold fever rhinitis	pseudoephedrine	15
+cold flu headache	phenylephrine	15
+conjunctivitis	prednisolone	15
+conjunctivitis	tetracycline	15
+cough	iodine	15
+cramps	simethicone	15
+dandruff	ketoconazole	15
+diabetes	captopril	15
+diabetes	glucagon	15
+diarrhea	octreotide	15
+diarrhea	simethicone	15
+diarrhea	zinc	15
+diarrhea bloating cramps	simethicone	15
+discomfort	causticum	15
+discomfort	sulfide	15
+fatigue	ammonium	15
+fatigue	cortisone	15
+fatigue	darwin	15
+fatigue	escitalopram	15
+fatigue	ferrous	15
+fatigue	mercuric	15
+fever	pyrilamine	15
+fever	tetracycline	15
+fever conjunctivitis acne	tetracycline	15
+fever rhinitis allergies	chlorpheniramine	15
+flu	ferrosoferric	15
+headache	copper	15
+headache pain fever	aspirin	15
+heartburn	dexlansoprazole	15
+heartburn reflux	dexlansoprazole	15
+hypertension diabetes	captopril	15
+infection	griseofulvin	15
+infection	ketoconazole	15
+infection burns pain	benzalkonium	15
+inflammation	capsicum	15
+inflammation	turmeric	15
+insomnia	escitalopram	15
+insomnia	zaleplon	15
+itching	aloe	15
+itching	ketoconazole	15
+itching dandruff dermatitis	salicylic	15
+itching discomfort inflammation	lidocaine	15
+nausea	antimony	15
+nausea	garlic	15
+nausea	kerosene	15
+nausea	podophyllum	15
+pain	colchicine	15
+pain	ginger	15
+pain	ipecac	15
+pain	palmetto	15
+pain itching	benzocaine	15
+pains	fluoride	15
+reflux	dexlansoprazole	15
+rhinitis	guaifenesin	15
+seizures	rufinamide	15
+aches	capsicum	14
+acne	azelaic	14
+acne	drospirenone	14
+acne	erythromycin	14
+acne	sulfide	14
+anemia	felbamate	14
+anxiety	epinephrine	14
+anxiety	hops	14
+asthma	arformoterol	14
+bronchitis	arformoterol	14
+bronchitis asthma	arformoterol	14
+burns	dimethicone	14
+chest congestion	antimony	14
+chills	victoria	14
+cold aches pains	guaifenesin	14
+cold flu aches	pseudoephedrine	14
+cold flu headache	pseudoephedrine	14
+congestion	dexbrompheniramine	14
+constipation	iodine	14
+cough	antigen	14
+cough	cupric	14
+cough	garlic	14
+cough itching fever	brompheniramine	14
+dermatitis	dapsone	14
+diabetes hypertension	fenofibrate	14
+discomfort	capsicum	14
+discomfort	valerian	14
+dizziness	droxidopa	14
+dizziness hypotension	droxidopa	14
+edema	albumin	14
+epilepsy	felbamate	14
+epilepsy anemia seizures	felbamate	14
+fatigue	camphor	14
+fatigue	dichromate	14
+fatigue	ubidecarenone	14
+fever	antimony	14
+fever	causticum	14
+gout pain	colchicine	14
+headache	darwin	14
+headache	graphite	14
+headache	mercuric	14
+heartburn	metoclopramide	14
+hypertension	fenofibrate	14
+hypotension	cefepime	14
+hypotension	droxidopa	14
+infection	cefepime	14
+infection	vancomycin	14
+itching eczema itch	hydrocortisone	14
+migraine	dihydroergotamine	14
+muscle aches	menthol	14
+nasal congestion	dexbrompheniramine	14
+nausea	fosaprepitant	14
+osteoporosis	norethindrone	14
+pain	ascorbic	14
+pain	cimetidine	14
+pain	lithium	14
+pain	nutmeg	14
+pneumonia	cefepime	14
+pneumonia infection hypotension	cefepime	14
+psoriasis	tazarotene	14
+rash	herpesvirus	14
+rash burns	lanolin	14
+reflux	cimetidine	14
+reflux heartburn nausea	metoclopramide	14
+runny nose	zinc	14
+seizures	felbamate	14
+sore throat	mercuric	14
+spasm cystitis cramps	hyoscyamine	14
+sunburn	ciele	14
+ulcer	cimetidine	14
+ulcer pain reflux	cimetidine	14
+vomiting	fosaprepitant	14
+vomiting	kerosene	14
+wheezing	ipecac	14
+aches	darwin	13
+aches	fluoride	13
+aches	sulfide	13
+aches pains backache	histamine	13
+acne	tazarotene	13
+acne anxiety headache	drospirenone	13
+allergies	mometasone	13
+allergies	pyrilamine	13
+allergies	triprolidine	13
+allergy	mometasone	13
+anxiety	drospirenone	13
+anxiety	phenobarbital	13
+anxiety hypertension nausea	phenobarbital	13
+backache	capsicum	13
+backache	diclofenac	13
+backache pain aches	aspirin	13
+backache pain aches	caffeine	13
+bloating	drospirenone	13
+bloating	garlic	13
+body aches	ipecac	13
+bronchitis	cefprozil	13
+bronchitis asthma	formoterol	13
+chills	ferrosoferric	13
+cold	antimony	13
+cold	chamomile	13
+cold aches pains	aspirin	13
+congestion	mometasone	13
+conjunctivitis	trimethoprim	13
+constipation	lead	13
+cough	pyrilamine	13
+cough congestion cold	camphor	13
+cough congestion cold	eucalyptus	13
+cough congestion cold	menthol	13
+depression	phenobarbital	13
+dermatitis epilepsy	ciclopirox	13
+diabetes	empagliflozin	13
+discomfort	aluminum	13
+discomfort	barium	13
+discomfort	ipecac	13
+discomfort	nitric	13
+epilepsy	ciclopirox	13
+fatigue	lead	13
+fatigue	melatonin	13
+fatigue	nitric	13
+fatigue	palmetto	13
+fever	cefprozil	13
+fever	darwin	13
+fever	mometasone	13
+fever allergies congestion	mometasone	13
+headache	drospirenone	13
+headache bloating cramps	acetaminophen	13
+headache bloating cramps	pamabrom	13
+headache bloating cramps	pyrilamine	13
+heartburn indigestion	citric	13
+hypertension	ambrisentan	13
+hypertension	fosinopril	13
+hypertension	phenobarbital	13
+infection	menthol	13
+infection	penicillin	13
+infection	rifampin	13
+infection	ritonavir	13
+infection burns	pramoxine	13
+inflammation	histamine	13
+insomnia	phenobarbital	13
+itching	coal	13
+itching	epinephrine	13
+itching discomfort hemorrhoids	lidocaine	13
+joint pain	fluoride	13
+muscle pain	drospirenone	13
+nasal congestion	ipecac	13
+nasal congestion	mometasone	13
+nausea	dichromate	13
+nausea	iodine	13
+nausea	phenobarbital	13
+nausea vomiting	ipecac	13
+pain	digitalis	13
+pain	drospirenone	13
+pain	iron	13
+pain	nalbuphine	13
+pain	sulfuric	13
+pain	trolamine	13
+pain arthritis headache	aspirin	13
+pain itching	menthol	13
+pharyngitis	cefprozil	13
+pharyngitis fever sinusitis	cefprozil	13
+rhinitis	dexbrompheniramine	13
+rhinitis	triprolidine	13
+runny nose	corticotropin	13
+runny nose	mometasone	13
+runny nose	pyrilamine	13
+sinusitis	cefprozil	13
+stuffy nose	zinc	13
+sunburn	butyl	13
+vomiting	phenobarbital	13
+wheezing	antimony	13
+wheezing	histamine	13
+aches	causticum	12
+aches	onion	12
+anemia	eltrombopag	12
+anemia	riboflavin	12
+anemia infection	eltrombopag	12
+anxiety	trifluoperazine	12
+anxiety depression	trifluoperazine	12
+arthritis	penicillamine	12
+asthma bronchitis	budesonide	12
+asthma bronchitis	formoterol	12
+bloating	graphite	12
+bloating	phosphoric	12
+bloating	radish	12
+body aches	naproxen	12
+bronchitis	budesonide	12
+burns sunburn	petrolatum	12
+chills	antigen	12
+cold	avobenzone	12
+cold	famciclovir	12
+cold	octinoxate	12
+cold	pyrilamine	12
+cold aches pains	chlorpheniramine	12
+cold congestion headache	aspirin	12
+cold congestion headache	chlorpheniramine	12
+cold flu aches	naproxen	12
+cold flu allergies	zinc	12
+cold flu fever	phenylephrine	12
+cold headache congestion	acetaminophen	12
+cold headache congestion	guaifenesin	12
+cold headache congestion	phenylephrine	12
+congestion	antigen	12
+congestion	garlic	12
+congestion	mercuric	12
+congestion	naproxen	12
+constipation	aloe	12
+cough	ginger	12
+cough cold	sulfide	12
+cramps	methyl	12
+cystitis	mesna	12
+depression	trifluoperazine	12
+dermatitis	clobetasol	12
+diabetes	colestipol	12
+diabetes	eplerenone	12
+discomfort	aloe	12
+discomfort	camphor	12
+discomfort	dimethicone	12
+discomfort	mercury	12
+edema hypertension diabetes	hydrochlorothiazide	12
+epilepsy	ethosuximide	12
+fatigue	hops	12
+fatigue	hydrofluoric	12
+fever allergies congestion	phenylephrine	12
+flatulence	aloe	12
+flu	naproxen	12
+headache	camphor	12
+headache	ginkgo	12
+headache	lead	12
+headache	valerian	12
+hives	fexofenadine	12
+hypertension	colestipol	12
+hypertension	eplerenone	12
+hypertension	pindolol	12
+hypertension diabetes	colestipol	12
+hypertension diabetes	eplerenone	12
+infection	eltrombopag	12
+infection	tolnaftate	12
+inflammation	cyclosporine	12
+inflammation	mercuric	12
+itching	borate	12
+itching	fluoride	12
+itching	pheniramine	12
+itching	pyrilamine	12
+muscle pain	lidocaine	12
+nasal congestion	histamine	12
+nausea	bismuth	12
+nausea	copper	12
+nausea	graphite	12
+nausea	pyridoxine	12
+nausea	sulfide	12
+nausea vomiting	fosaprepitant	12
+osteoporosis	zoledronic	12
+pain	myrrh	12
+pain	quinine	12
+pain aches pains	menthol	12
+pains	ipecac	12
+pneumonia infection	azithromycin	12
+rhinitis	desloratadine	12
+rhinitis	pyrilamine	12
+sinusitis	aspirin	12
+sinusitis	caffeine	12
+spasms	copper	12
+urticaria	fexofenadine	12
+vomiting	iodine	12
+aches	dichromate	11
+aches pain headache	acetaminophen	11
+aches pains	capsaicin	11
+aches pains arthritis	lidocaine	11
+acne	graphite	11
+acne	zinc	11
+allergy	chlorpheniramine	11
+anemia	folic	11
+anemia	vitamin	11
+anxiety	gold	11
+arthritis	ustekinumab	11
+arthritis dermatitis psoriasis	prednisolone	11
+asthma	terbutaline	11
+asthma bronchitis	terbutaline	11
+back pain	mercuric	11
+bloating	copper	11
+bloating	ipecac	11
+bloating	mercuric	11
+bloating	mercury	11
+bloating	nitric	11
+bronchitis	terbutaline	11
+burns	tetracycline	11
+cold	ipratropium	11
+cold congestion flu	zinc	11
+cold congestion headache	acetaminophen	11
+cold congestion headache	dextromethorphan	11
+cold congestion headache	guaifenesin	11
+cold cough	guaifenesin	11
+cold flu headache	chlorpheniramine	11
+cold rash	famciclovir	11
+cold rhinitis congestion	ipratropium	11
+common cold	dichromate	11
+common cold	ipecac	11
+common cold	ipratropium	11
+congestion	ascorbic	11
+congestion	barium	11
+congestion	capsicum	11
+congestion	mercury	11
+constipation	nutmeg	11
+constipation	senna	11
+cough	chlophedianol	11
+cough cold congestion	brompheniramine	11
+cough cold fever	guaifenesin	11
+cough cold fever	phenylephrine	11
+cramps	phosphoric	11
+diabetes	alogliptin	11
+diabetes	chlorthalidone	11
+diabetes	insulin	11
+discomfort	copper	11
+discomfort	ferrosoferric	11
+discomfort	ginger	11
+discomfort	polyvinyl	11
+dizziness	ipecac	11
+dizziness	nitroglycerin	11
+dizziness	phosphoric	11
+epilepsy seizures	topiramate	11
+fatigue	borate	11
+fatigue	methylcobalamin	11
+fatigue	prasterone	11
+fatigue	propolis	11
+fatigue	sulfuric	11
+fever	aluminum	11
+fever rhinitis allergies	phenylephrine	11
+flu	austria	11
+headache	eletriptan	11
+headache	herpesvirus	11
+headache	iodine	11
+heartburn	ipecac	11
+hypotension	diltiazem	11
+infection	camphor	11
+infection	cefoxitin	11
+infection	maraviroc	11
+infection burns	tetracycline	11
+infection pneumonia fever	penicillin	11
+inflammation	difluprednate	11
+inflammation pain	difluprednate	11
+itch	antifungal	11
+itch	camphor	11
+migraine	eletriptan	11
+migraine headache	eletriptan	11
+nausea	ferrosoferric	11
+nausea	iron	11
+nausea	nitroglycerin	11
+nausea	zinc	11
+osteoporosis	risedronate	11
+pain	difluprednate	11
+pain	hydrofluoric	11
+pain	nadide	11
+pain	turpentine	11
+pain	victoria	11
+pain arthritis backache	methyl	11
+pain arthritis cramps	capsaicin	11
+pain discomfort	benzocaine	11
+pain itching burns	isopropyl	11
+pain itching hemorrhoids	phenylephrine	11
+pneumonia	cefoxitin	11
+pneumonia infection	cefoxitin	11
+psoriasis	prednisolone	11
+psoriasis	ustekinumab	11
+psoriasis arthritis	ustekinumab	11
+rash	famciclovir	11
+rhinitis	histamine	11
+runny nose	chlophedianol	11
+sinusitis	acetaminophen	11
+sinusitis infection	amoxicillin	11
+sinusitis infection	clavulanate	11
+sunburn cold	avobenzone	11
+ulcer heartburn reflux	omeprazole	11
+vomiting	podophyllum	11
+aches	austria	10
+aches	trolamine	10
+aches pain arthritis	camphor	10
+aches pain headache	caffeine	10
+allergies	chlophedianol	10
+arthritis	cyclosporine	10
+arthritis	oxaprozin	10
+arthritis	probenecid	10
+arthritis psoriasis	cyclosporine	10
+burns	nicotine	10
+burns cold	lanolin	10
+chest pain	methylcellulose	10
+chills	zinc	10
+cold	chlophedianol	10
+cold cough congestion	onion	10
+common cold	chlophedianol	10
+congestion	copper	10
+congestion	fluoride	10
+congestion headache aches	dextromethorphan	10
+constipation	barium	10
+constipation pain vomiting	methylcellulose	10
+cough	ammonium	10
+cough	ascorbic	10
+cough	aspirin	10
+cough	darwin	10
+cough	mercuric	10
+cough	pectin	10
+cough	thyroid	10
+cramps	barium	10
+cramps	lactic	10
+cramps	thyroid	10
+depression	desipramine	10
+dermatitis	oatmeal	10
+diabetes	oxytocin	10
+diabetes	repaglinide	10
+diarrhea	acetic	10
+discomfort	borate	10
+discomfort	iodine	10
+discomfort pain	lidocaine	10
+edema	ethacrynic	10
+edema	hydrocortisone	10
+edema hypertension	hydrochlorothiazide	10
+fatigue	acetic	10
+fatigue	cysteine	10
+fever	chlophedianol	10
+fever	garlic	10
+fever	iodine	10
+fever	mercuric	10
+fever	myrrh	10
+fever	nitric	10
+flu	sulfide	10
+flu	thailand	10
+gout	probenecid	10
+headache	aluminum	10
+headache	ammonium	10
+headache	causticum	10
+headache	ginger	10
+headache	nitric	10
+headache	whole	10
+heartburn	cimetidine	10
+heartburn indigestion	cimetidine	10
+hypertension diabetes	chlorthalidone	10
+indigestion	cimetidine	10
+indigestion	ginger	10
+infection	pegfilgrastim	10
+infection burns	benzethonium	10
+inflammation	antimony	10
+inflammation	benzoic	10
+itch itching discomfort	undecylenic	10
+itching	capsicum	10
+itching	dichromate	10
+itching	mercury	10
+itching	naphazoline	10
+itching	numbing	10
+itching	turmeric	10
+itching rash inflammation	turmeric	10
+joint pain	lactic	10
+malaria	atovaquone	10
+malaria	proguanil	10
+muscle pain	menthol	10
+nausea	capsicum	10
+nausea	methylcellulose	10
+osteoporosis	denosumab	10
+pain	bromine	10
+pain	cysteine	10
+pain	herpesvirus	10
+pain	methylcellulose	10
+pain	numbing	10
+pain	tetracaine	10
+pain aches pains	camphor	10
+pain arthritis backache	trolamine	10
+pain discomfort	lidocaine	10
+pains	gold	10
+pains	thyroid	10
+pains	zinc	10
+psoriasis	acitretin	10
+psoriasis	cyclosporine	10
+psoriasis acne	tazarotene	10
+rash	menthol	10
+rash	turmeric	10
+reflux	esomeprazole	10
+runny nose	epinephrine	10
+seizures	eslicarbazepine	10
+seizures	fosphenytoin	10
+sinusitis	oxymetazoline	10
+sore throat	bromine	10
+sore throat	phosphoric	10
+sunburn	benzocaine	10
+sunburn cold	octinoxate	10
+vomiting	methylcellulose	10
+vomiting	phosphoric	10
+vomiting	pyridoxine	10
+ache	acetaminophen	9
+ache	menthol	9
+aches pain	aspirin	9
+aches pain backache	camphor	9
+aches pains backache	lidocaine	9
+allergies	dichromate	9
+allergy	phenylephrine	9
+anemia	ascorbic	9
+anemia	betamethasone	9
+anemia	levoleucovorin	9
+anxiety	zinc	9
+anxiety insomnia fatigue	escitalopram	9
+arthritis	betamethasone	9
+arthritis	sulindac	9
+asthma	albuterol	9
+asthma	betamethasone	9
+asthma dermatitis rhinitis	betamethasone	9
+backache	peppermint	9
+burns	hydrocortisone	9
+burns	swabs	9
+chills	herpesvirus	9
+cold	acyclovir	9
+cold fever rhinitis	dexbrompheniramine	9
+cold flu fever	chlorpheniramine	9
+cold headache congestion	dextromethorphan	9
+common cold	benzocaine	9
+common cold	pyrilamine	9
+congestion	ginger	9
+congestion	naphazoline	9
+conjunctivitis	carbinoxamine	9
+cough	barium	9
+cough	benzocaine	9
+cough	phosphoric	9
+cough cold pain	camphor	9
+cough cold pain	dextromethorphan	9
+cramps	camphor	9
+cramps	fluoride	9
+cramps	graphite	9
+dermatitis	betamethasone	9
+dermatitis	fluocinonide	9
+diarrhea	alosetron	9
+diarrhea	garlic	9
+diarrhea	iodine	9
+diarrhea	menthol	9
+diarrhea pain	podophyllum	9
+diarrhea pain discomfort	alosetron	9
+discomfort	alosetron	9
+discomfort	chlorothiazide	9
+discomfort	garlic	9
+discomfort	mercuric	9
+discomfort	numbing	9
+dizziness	kerosene	9
+eczema	sulfide	9
+edema	betamethasone	9
+edema	chlorothiazide	9
+fatigue	ambergris	9
+fatigue	austria	9
+fatigue	benzene	9
+fatigue	benzoic	9
+fatigue	corticotropin	9
+fatigue	levodopa	9
+fatigue	mirtazapine	9
+fever	austria	9
+fever	propolis	9
+fever	whole	9
+fever allergies itching	doxylamine	9
+fever pain arthritis	ibuprofen	9
+flu	croatia	9
+flu	influenzinum	9
+headache	austria	9
+headache	borate	9
+headache	diclofenac	9
+headache fatigue	graphite	9
+headache pain arthritis	aspirin	9
+heartburn	ranitidine	9
+hemorrhoids	fluoride	9
+hemorrhoids	zinc	9
+hives	histamine	9
+hives itching urticaria	cetirizine	9
+hives itching urticaria	fexofenadine	9
+hypotension	dopamine	9
+indigestion heartburn bloating	dimethicone	9
+infection	acyclovir	9
+infection	dicloxacillin	9
+infection	dyclonine	9
+infection	lincomycin	9
+infection	oxacillin	9
+infection	rilpivirine	9
+infection	swabs	9
+infection burns	swabs	9
+infection burns pain	benzethonium	9
+inflammation	iodine	9
+inflammation	lithium	9
+inflammation	methyl	9
+inflammation	nitric	9
+inflammation	thyroid	9
+inflammation	zinc	9
+insomnia	mirtazapine	9
+insomnia	valerian	9
+insomnia fatigue	mirtazapine	9
+itching	aluminum	9
+itching	ammonium	9
+itching	barium	9
+itching	chamomile	9
+itching	chlophedianol	9
+itching	ferrosoferric	9
+itching	mercuric	9
+itching discomfort	lidocaine	9
+itching eczema psoriasis	hydrocortisone	9
+itching pain discomfort	lidocaine	9
+migraine	diclofenac	9
+migraine headache	diclofenac	9
+muscle aches	ferrosoferric	9
+nasal congestion	ferrosoferric	9
+nasal congestion	naphazoline	9
+nausea	granisetron	9
+nausea	mercury	9
+nausea	trisodium	9
+nausea vomiting	granisetron	9
+osteoporosis	ibandronate	9
+pain	alosetron	9
+pain	hyoscyamine	9
+pain	kerosene	9
+pain	manganese	9
+pain	pantothenic	9
+pain	tellurium	9
+pain	valerian	9
+pain aches pains	methyl	9
+pain cold fever	benzocaine	9
+pain itching	diphenhydramine	9
+pain itching sunburn	menthol	9
+pains	barium	9
+pains	causticum	9
+pains	sulfide	9
+pneumonia	cephalexin	9
+rash	aluminum	9
+rash burns cold	lanolin	9
+rhinitis	betamethasone	9
+rhinitis	carbinoxamine	9
+rhinitis	onion	9
+rhinitis conjunctivitis urticaria	carbinoxamine	9
+sore throat	capsicum	9
+sore throat	causticum	9
+sore throat	histamine	9
+sunburn	bemotrizinol	9
+urticaria	carbinoxamine	9
+vomiting	bismuth	9
+vomiting	granisetron	9
+aches	antimony	8
+aches	garlic	8
+aches	iron	8
+aches	lactic	8
+aches	pain	8
+aches	peppermint	8
+aches	thyroid	8
+aches pains arthritis	histamine	8
+aches pains backache	capsicum	8
+aches pains backache	levomenthol	8
+acne	niacinamide	8
+acne	selenium	8
+allergy	epinephrine	8
+anemia	iron	8
+anemia	niacinamide	8
+anxiety	causticum	8
+anxiety	cortisone	8
+anxiety	ferrosoferric	8
+arthritis	peppermint	8
+asthma	aminophylline	8
+asthma bronchitis	aminophylline	8
+back pain	fluoride	8
+back pain	sulfide	8
+bloating	acetic	8
+bloating	capsicum	8
+body aches	zinc	8
+bronchitis	aminophylline	8
+chest congestion	camphor	8
+chest congestion	ferrosoferric	8
+chills	causticum	8
+cold	histamine	8
+cold	lidocaine	8
+cold	naphazoline	8
+cold	octisalate	8
+cold fever congestion	aspirin	8
+cold fever congestion	chlorpheniramine	8
+cold fever congestion	phenylephrine	8
+congestion	darwin	8
+congestion	iron	8
+congestion cold fever	brompheniramine	8
+conjunctivitis	azelastine	8
+constipation	ammonium	8
+constipation	sulfide	8
+constipation	suppository	8
+cough	dexbrompheniramine	8
+cough	ferrous	8
+cough	propolis	8
+cough	whole	8
+cramps	manganese	8
+cramps	nitric	8
+dandruff itching	salicylic	8
+dermatitis	zinc	8
+diabetes	labetalol	8
+diabetes	linagliptin	8
+diabetes	nateglinide	8
+diarrhea	capsicum	8
+diarrhea	ginger	8
+diarrhea	ipecac	8
+diarrhea	sulfide	8
+diarrhea burns itching	menthol	8
+diarrhea burns itching	zinc	8
+diarrhea fever pneumonia	ciprofloxacin	8
+discomfort	ammonium	8
+discomfort	dichromate	8
+discomfort	lactic	8
+discomfort	nutmeg	8
+discomfort	selenium	8
+discomfort	tree	8
+dizziness	causticum	8
+dizziness	digitalis	8
+edema	prednisolone	8
+edema	ranibizumab	8
+edema discomfort	chlorothiazide	8
+epilepsy	perampanel	8
+fatigue	alfalfa	8
+fatigue	digitalis	8
+fatigue	estradiol	8
+fatigue	menthol	8
+fatigue	nitroglycerin	8
+fatigue	oxogluric	8
+fatigue	quinine	8
+fatigue	whole	8
+fever	barium	8
+fever	capsicum	8
+fever	copper	8
+fever	epinephrine	8
+fever	ginger	8
+fever	ginkgo	8
+fever	lidocaine	8
+fever	thyroid	8
+fever rhinitis allergies	triprolidine	8
+flu	histamine	8
+flu	nitric	8
+headache	aloe	8
+headache	ascorbic	8
+headache	benzene	8
+headache	cysteine	8
+headache	ferrous	8
+headache	fluoride	8
+headache	kerosene	8
+headache	menthol	8
+headache	methylcobalamin	8
+headache	thyroid	8
+headache congestion aches	acetaminophen	8
+headache congestion aches	guaifenesin	8
+headache congestion aches	phenylephrine	8
+heartburn indigestion	simethicone	8
+hemorrhoids	aloe	8
+hemorrhoids	nitric	8
+hives	desloratadine	8
+hypertension	treprostinil	8
+hypertension diabetes	labetalol	8
+indigestion heartburn bloating	aluminum	8
+indigestion heartburn bloating	simethicone	8
+infection	nevirapine	8
+infection	tinidazole	8
+infection burns aches	isopropyl	8
+infection burns pain	dyclonine	8
+infection pain burns	benzalkonium	8
+infection pneumonia	cephalexin	8
+inflammation	barium	8
+inflammation	graphite	8
+inflammation	hyoscyamine	8
+itching	allantoin	8
+itching	antifungal	8
+itching	azelastine	8
+itching	copper	8
+itching	garlic	8
+itching	ipecac	8
+itching conjunctivitis	azelastine	8
+itching discomfort inflammation	hydrocortisone	8
+itching pain discomfort	hydrocortisone	8
+joint pain	nadide	8
+joint pain	nitric	8
+joint pain	pantothenic	8
+muscle pain	methyl	8
+nausea	aluminum	8
+nausea	causticum	8
+nausea	doxylamine	8
+nausea	dronabinol	8
+nausea	gold	8
+nausea	nitric	8
+nausea	sulfuric	8
+nausea	trimethobenzamide	8
+nausea vomiting	doxylamine	8
+nausea vomiting	dronabinol	8
+nausea vomiting	pyridoxine	8
+nausea vomiting	trimethobenzamide	8
+pain	adenosine	8
+pain	apap	8
+pain	cinnamon	8
+pain	cobalt	8
+pain	darwin	8
+pain	levorphanol	8
+pain	oxalic	8
+pain arthritis backache	diclofenac	8
+pain itching cold	camphor	8
+pains	antigen	8
+pains	manganese	8
+pains	peppermint	8
+pains	trolamine	8
+pains	victoria	8
+pneumonia	pentamidine	8
+psoriasis	graphite	8
+psoriasis dermatitis	clobetasol	8
+rash	benzalkonium	8
+rash	sulfide	8
+rash cold burns	petrolatum	8
+rhinitis urticaria hives	desloratadine	8
+runny nose	antimony	8
+runny nose	guaifenesin	8
+seizures	perampanel	8
+seizures epilepsy	perampanel	8
+sore throat	antimony	8
+stuffy nose	chlorpheniramine	8
+stuffy nose	dichromate	8
+stuffy nose	onion	8
+urticaria	desloratadine	8
+vomiting	doxylamine	8
+vomiting	dronabinol	8
+vomiting	ginger	8
+vomiting	mercuric	8
+vomiting	trimethobenzamide	8
+wheezing	onion	8
+aches	barium	7
+aches	clove	7
+aches	copper	7
+aches	manganese	7
+aches	thailand	7
+aches	whole	7
+aches pains backache	peppermint	7
+aches pains headache	chlorpheniramine	7
+aches pains pain	camphor	7
+allergies	azelastine	7
+allergies	levmetamfetamine	7
+anemia	deferiprone	7
+anxiety	barium	7
+anxiety	digitalis	7
+anxiety	histamine	7
+anxiety	selenium	7
+arthritis	fenoprofen	7
+arthritis	tocilizumab	7
+arthritis	trientine	7
+asthma	zafirlukast	7
+bloating	bismuth	7
+bloating	dichromate	7
+bloating discomfort	simethicone	7
+bloating headache cramps	acetaminophen	7
+bloating headache cramps	caffeine	7
+bloating headache cramps	pyrilamine	7
+body aches	antigen	7
+body aches	camphor	7
+body aches	menthol	7
+body aches	onion	7
+body aches	victoria	7
+bronchitis	acetylcysteine	7
+bronchitis	cefixime	7
+bronchitis pneumonia	acetylcysteine	7
+burn	albumin	7
+burns	albumin	7
+burns	prednisolone	7
+burns cold	dimethicone	7
+chest congestion	eucalyptus	7
+chills	antimony	7
+chills	austria	7
+chills	darwin	7
+chills	dichromate	7
+cold	ammonium	7
+cold	gold	7
+cold	levmetamfetamine	7
+cold	manganese	7
+cold	mercuric	7
+cold	nitric	7
+cold	victoria	7
+cold congestion cough	dichromate	7
+cold congestion cough	onion	7
+cold cough	doxylamine	7
+cold fever rhinitis	chlophedianol	7
+cold fever rhinitis	pyrilamine	7
+cold flu cough	diphenhydramine	7
+cold flu fever	dextromethorphan	7
+colic	copper	7
+common cold	levmetamfetamine	7
+congestion	adenosine	7
+congestion	ammonium	7
+congestion	azelastine	7
+congestion	cold	7
+congestion	ferrous	7
+congestion	levmetamfetamine	7
+congestion	selenium	7
+congestion cold fever	levmetamfetamine	7
+congestion cold fever	naphazoline	7
+conjunctivitis	bepotastine	7
+conjunctivitis	sulfacetamide	7
+constipation	radish	7
+constipation	selenium	7
+cough	aloe	7
+cough	aluminum	7
+cough	austria	7
+cough	bromine	7
+cough	capsicum	7
+cough	fluoride	7
+cough	iron	7
+cough	naphthalene	7
+cough cold congestion	ipecac	7
+cough congestion	antimony	7
+cramps	causticum	7
+cramps	iron	7
+cramps	quinine	7
+depression	propranolol	7
+dermatitis	dimethicone	7
+dermatitis psoriasis	salicylic	7
+diabetes	acarbose	7
+diabetes	enalapril	7
+diabetes	fenofibric	7
+diarrhea	antigen	7
+diarrhea	graphite	7
+diarrhea	phosphoric	7
+diarrhea	victoria	7
+discomfort	antimony	7
+discomfort	borneol	7
+discomfort	digitalis	7
+discomfort	estrone	7
+discomfort	gold	7
+dizziness	adenosine	7
+dizziness	antimony	7
+ear pain	sulfide	7
+fatigue	acetaldehyde	7
+fatigue	arginine	7
+fatigue	aspirin	7
+fatigue	cholesterol	7
+fatigue	gamboge	7
+fatigue	myrrh	7
+fatigue	progesterone	7
+fatigue	quercetin	7
+fatigue itching	hydrofluoric	7
+fever	adenosine	7
+fever	azelastine	7
+fever	belladonna	7
+fever	cefixime	7
+fever	filgrastim	7
+fever	levmetamfetamine	7
+fever	mercury	7
+fever	naphazoline	7
+fever allergies congestion	azelastine	7
+fever allergies itching	phenylephrine	7
+flatulence	graphite	7
+gout arthritis	probenecid	7
+headache	acetone	7
+headache	gamboge	7
+headache	scrofa	7
+headache	stannum	7
+headache	sulfuric	7
+headache	topiramate	7
+headache	ubidecarenone	7
+headache congestion aches	dextromethorphan	7
+headache fatigue	gamboge	7
+headache fatigue	methylcobalamin	7
+hypertension	brinzolamide	7
+hypertension	nitric	7
+hypertension	nitroglycerin	7
+hypertension	trandolapril	7
+hypertension diabetes	enalapril	7
+hypertension hypotension	nitroglycerin	7
+hypotension	nitroglycerin	7
+indigestion	ferrosoferric	7
+indigestion	podophyllum	7
+infection	etravirine	7
+infection	filgrastim	7
+infection	rifabutin	7
+infection	tigecycline	7
+infection fever	filgrastim	7
+inflammation	aluminum	7
+inflammation	methenamine	7
+inflammation	phenyl	7
+inflammation	phenylephrine	7
+inflammation pain	hyoscyamine	7
+inflammation pain	methenamine	7
+inflammation pain	phenyl	7
+itch	pramoxine	7
+itch	salicylic	7
+itching	bepotastine	7
+itching	borneol	7
+itching	herpesvirus	7
+itching	thyroid	7
+itching	tree	7
+itching conjunctivitis	bepotastine	7
+itching dandruff	ketoconazole	7
+itching inflammation itch	hydrocortisone	7
+itching itch	tolnaftate	7
+itching psoriasis	salicylic	7
+joint pain	benzoic	7
+joint pain	capsicum	7
+joint pain	causticum	7
+joint pain	garlic	7
+joint pain	lithium	7
+joint pain	onion	7
+muscle aches	histamine	7
+muscle pain	zinc	7
+nasal congestion	azelastine	7
+nasal congestion	levmetamfetamine	7
+nausea	adenosine	7
+nausea	aprepitant	7
+nausea	barium	7
+nausea	borate	7
+nausea	digitalis	7
+nausea	nutmeg	7
+nausea vomiting	aprepitant	7
+pain	acetic	7
+pain	ambergris	7
+pain	antigen	7
+pain	atropine	7
+pain	cupric	7
+pain	dibucaine	7
+pain	estradiol	7
+pain	fenoprofen	7
+pain	ferrous	7
+pain	melatonin	7
+pain	phenyl	7
+pain	propolis	7
+pain	uric	7
+pain arthritis	fenoprofen	7
+pain arthritis	menthol	7
+pain backache arthritis	menthol	7
+pain constipation	lead	7
+pain cough cold	menthol	7
+pain itching sunburn	benzalkonium	7
+pains	copper	7
+pains	herpesvirus	7
+pains	lactic	7
+pains	muscle	7
+pharyngitis	cefixime	7
+pharyngitis bronchitis fever	cefixime	7
+pneumonia	acetylcysteine	7
+pneumonia	ceftazidime	7
+pneumonia	tigecycline	7
+pneumonia infection	tigecycline	7
+rhinitis	chlophedianol	7
+rhinitis	dexchlorpheniramine	7
+rhinitis	mometasone	7
+rhinitis	olopatadine	7
+rhinitis congestion	ipratropium	7
+runny nose	ascorbic	7
+runny nose	azelastine	7
+runny nose	sage	7
+sore throat	ferrous	7
+sore throat	propolis	7
+sore throat	victoria	7
+stuffy nose	triprolidine	7
+sunburn	meradimate	7
+sunburn	moisturizer	7
+ulcer	methscopolamine	7
+vomiting	aloe	7
+vomiting	aprepitant	7
+vomiting	copper	7
+aches	chamomile	6
+aches	cold	6
+aches	dexbrompheniramine	6
+aches	diclofenac	6
+aches	estrone	6
+aches	iodine	6
+aches	milk	6
+aches	muscle	6
+aches	phosphoric	6
+aches pain backache	lidocaine	6
+aches pain backache	naproxen	6
+aches pains backache	clove	6
+aches pains congestion	acetaminophen	6
+aches pains congestion	chlorpheniramine	6
+aches pains congestion	phenylephrine	6
+aches pains headache	dexbrompheniramine	6
+aches pains toothache	acetaminophen	6
+acne	ferrous	6
+acne	gentamicin	6
+allergies	barley	6
+allergies	budesonide	6
+allergy	budesonide	6
+allergy	miglustat	6
+anemia	cholecalciferol	6
+anemia	leucovorin	6
+anxiety	copper	6
+anxiety	graphite	6
+anxiety	iodine	6
+anxiety	iron	6
+anxiety	phosphoric	6
+arthritis	benzoic	6
+arthritis	clove	6
+arthritis	dexbrompheniramine	6
+arthritis	diflunisal	6
+arthritis	muscle	6
+arthritis	tolmetin	6
+arthritis pain aches	acetaminophen	6
+asthma	zileuton	6
+asthma dermatitis anemia	hydrocortisone	6
+asthma dermatitis rhinitis	methylprednisolone	6
+back pain	capsaicin	6
+back pain	ginkgo	6
+back pain	palmetto	6
+back pain	quinine	6
+backache	citric	6
+backache	clove	6
+bloating	borate	6
+bloating	corticotropin	6
+bloating	gamboge	6
+bloating	propolis	6
+bloating	sertraline	6
+bloating constipation	nutmeg	6
+body aches	clove	6
+body aches	garlic	6
+body aches	peppermint	6
+body aches	phenylephrine	6
+bronchitis	aztreonam	6
+bronchitis	tiotropium	6
+bronchitis sinusitis pneumonia	azithromycin	6
+burn	octisalate	6
+burns	amikacin	6
+burns	aztreonam	6
+burns infection	amikacin	6
+burns rash	zinc	6
+burns sunburn cold	petrolatum	6
+chest congestion	dextromethorphan	6
+chest congestion	guaifenesin	6
+chest congestion	menthol	6
+chest pain	sertraline	6
+chills	mercuric	6
+chills	nitric	6
+chills	sertraline	6
+cold	cold	6
+cold	copper	6
+cold	iodine	6
+cold	monofluorophosphate	6
+cold	thyroid	6
+cold fever rhinitis	guaifenesin	6
+cold flu aches	diphenhydramine	6
+congestion	acetylcholine	6
+congestion	alfalfa	6
+congestion	budesonide	6
+congestion	cupric	6
+congestion	naphthalene	6
+constipation	copper	6
+constipation	mercuric	6
+constipation	thyroid	6
+constipation	zinc	6
+cough	alfalfa	6
+cough	chamomile	6
+cough	cough	6
+cough	nitric	6
+cough	promethazine	6
+cough cold aches	dextromethorphan	6
+cough cold congestion	chlorpheniramine	6
+cough cold fever	chlorpheniramine	6
+cough cold pain	benzocaine	6
+cough congestion	ipecac	6
+cramps	acetic	6
+cramps	dexbrompheniramine	6
+cramps	garlic	6
+cramps	heptahydrate	6
+cramps	mercury	6
+cystitis	aztreonam	6
+cystitis pneumonia bronchitis	aztreonam	6
+dandruff	conditioner	6
+dermatitis	doxepin	6
+dermatitis	gentamicin	6
+dermatitis acne psoriasis	gentamicin	6
+diabetes	canagliflozin	6
+diabetes	diltiazem	6
+diabetes	dulaglutide	6
+diabetes	ezetimibe	6
+diabetes	tirzepatide	6
+diarrhea	adenosine	6
+diarrhea	copper	6
+diarrhea	dichromate	6
+diarrhea	fidaxomicin	6
+diarrhea	ginkgo	6
+diarrhea	nutmeg	6
+diarrhea	turpentine	6
+discomfort	adenosine	6
+discomfort	aspirin	6
+discomfort	caffeine	6
+discomfort	cupric	6
+discomfort	dextran	6
+discomfort	epinephrine	6
+discomfort	iron	6
+discomfort	kerosene	6
+discomfort	onion	6
+discomfort	palmetto	6
+discomfort	radish	6
+discomfort	sertraline	6
+discomfort	unspecified	6
+discomfort inflammation	lidocaine	6
+dizziness	ambergris	6
+dizziness	garlic	6
+dizziness	ginkgo	6
+dizziness	valerian	6
+eczema	tree	6
+eczema	zinc	6
+edema discomfort	triamterene	6
+fatigue	asparagus	6
+fatigue	citric	6
+fatigue	cobaltous	6
+fatigue	cupric	6
+fatigue	ginger	6
+fatigue	kerosene	6
+fatigue	levothyroxine	6
+fatigue	lithium	6
+fatigue	liver	6
+fatigue	pyridoxine	6
+fatigue	radium	6
+fatigue	sertraline	6
+fatigue	thailand	6
+fatigue	uric	6
+fatigue discomfort pain	sertraline	6
+fever	benzalkonium	6
+fever	budesonide	6
+fever	gold	6
+fever	quinine	6
+fever allergies congestion	budesonide	6
+fever cold headache	acetaminophen	6
+fever cold headache	diphenhydramine	6
+fever cold headache	phenylephrine	6
+fever pain	quinine	6
+fever rhinitis allergies	pseudoephedrine	6
+gout	citric	6
+headache	cobalt	6
+headache	dexbrompheniramine	6
+headache	myrrh	6
+headache	nickel	6
+headache	sertraline	6
+headache fatigue	adenosine	6
+headache pain	butalbital	6
+headache pain	caffeine	6
+heartburn bloating indigestion	simethicone	6
+hemorrhoids	dibucaine	6
+hemorrhoids	graphite	6
+hypertension	acebutolol	6
+hypertension diabetes	diltiazem	6
+indigestion	dichromate	6
+indigestion	garlic	6
+indigestion	graphite	6
+indigestion	nutmeg	6
+indigestion	tripe	6
+infection	albumin	6
+infection	amikacin	6
+infection	amphotericin	6
+infection	aztreonam	6
+infection	ceftazidime	6
+infection	cefuroxime	6
+infection	cobicistat	6
+infection	colistimethate	6
+infection	raltegravir	6
+infection	sofosbuvir	6
+infection	thymol	6
+inflammation	aloe	6
+inflammation	ammonium	6
+inflammation	diclofenac	6
+inflammation	gold	6
+inflammation	kerosene	6
+inflammation pain	diclofenac	6
+insomnia fatigue anxiety	escitalopram	6
+itch	griseofulvin	6
+itch infection	griseofulvin	6
+itch itching	undecylenic	6
+itching	benzethonium	6
+itching	conditioner	6
+itching	dibucaine	6
+itching	exposed	6
+itching	milk	6
+itching	radium	6
+itching	tellurium	6
+itching dandruff	conditioner	6
+itching discomfort eczema	tree	6
+itching discomfort inflammation	phenylephrine	6
+itching eczema rash	oatmeal	6
+joint pain	ambergris	6
+joint pain	barium	6
+joint pain	capsaicin	6
+joint pain	ferrosoferric	6
+joint pain	ginkgo	6
+joint pain	levodopa	6
+joint pain	manganese	6
+joint pain	melatonin	6
+joint pain	mercury	6
+menstrual cramps	dexbrompheniramine	6
+migraine	ibuprofen	6
+migraine pain	ibuprofen	6
+muscle aches	camphor	6
+muscle pain	camphor	6
+muscle pain	capsaicin	6
+muscle pain	sertraline	6
+muscle pain	sulfide	6
+nasal congestion	budesonide	6
+nausea	acetic	6
+nausea	benzene	6
+nausea	cysteine	6
+nausea	lactic	6
+nausea	sertraline	6
+obesity	benzphetamine	6
+osteoporosis	teriparatide	6
+pain	allantoin	6
+pain	benzene	6
+pain	borneol	6
+pain	butalbital	6
+pain	cholesterol	6
+pain	corn	6
+pain	cortisone	6
+pain	dexbrompheniramine	6
+pain	diflunisal	6
+pain	eucalyptus	6
+pain	glutathione	6
+pain	levodopa	6
+pain	mefenamic	6
+pain	oxalate	6
+pain	oxogluric	6
+pain	pectin	6
+pain	sarsaparilla	6
+pain	sertraline	6
+pain arthritis	diflunisal	6
+pain arthritis backache	camphor	6
+pain backache cramps	lidocaine	6
+pain burns sunburn	diphenhydramine	6
+pain infection	menthol	6
+pain infection burns	lidocaine	6
+pain inflammation	menthol	6
+pain itching infection	benzocaine	6
+pain itching sunburn	diphenhydramine	6
+pains	chamomile	6
+pains	clove	6
+pains	dexbrompheniramine	6
+pains	diclofenac	6
+pains	graphite	6
+pains	lithium	6
+pains	phosphoric	6
+pains arthritis backache	menthol	6
+pains backache arthritis	menthol	6
+pneumonia	aztreonam	6
+pneumonia	cefuroxime	6
+pneumonia infection	ceftazidime	6
+pneumonia infection	cefuroxime	6
+psoriasis	desoximetasone	6
+psoriasis	gentamicin	6
+psoriasis	halobetasol	6
+psoriasis	miconazole	6
+psoriasis dermatitis dandruff	salicylic	6
+rash	allantoin	6
+rash	antigen	6
+rash	camphor	6
+rash	onion	6
+rash	victoria	6
+runny nose	budesonide	6
+runny nose	copper	6
+runny nose	victoria	6
+sore throat	adenosine	6
+sore throat	myrrh	6
+sore throat	pseudoephedrine	6
+spasms	lactic	6
+stuffy nose	histamine	6
+sunburn	face	6
+sunburn cold	octisalate	6
+ulcer	atropine	6
+ulcer	phenobarbital	6
+ulcer	scopolamine	6
+vomiting	dichromate	6
+vomiting	garlic	6
+wheezing	dichromate	6
+ache	methyl	5
+ache	phenylephrine	5
+aches	aluminum	5
+aches	influenzinum	5
+aches	lead	5
+aches	myrrh	5
+aches	phuket	5
+aches	propolis	5
+aches	relief	5
+aches pains	lidocaine	5
+aches pains backache	diclofenac	5
+aches pains cough	camphor	5
+aches pains cough	eucalyptus	5
+aches pains cough	menthol	5
+aches pains headache	phenylephrine	5
+aches pains heartburn	aspirin	5
+aches pains heartburn	citric	5
+acne	demeclocycline	5
+allergies	corn	5
+allergies	dexchlorpheniramine	5
+allergies	mycocan	5
+allergies	naphazoline	5
+allergies	sulfide	5
+allergy cold cough	promethazine	5
+anemia	deferoxamine	5
+anemia	hydroxyurea	5
+anxiety	lithium	5
+anxiety	thyroid	5
+arthritis	infliximab	5
+arthritis	ketoprofen	5
+arthritis pain	ketoprofen	5
+arthritis psoriasis	infliximab	5
+asthma	ephedrine	5
+asthma wheezing	ephedrine	5
+back pain	ammonium	5
+back pain	causticum	5
+back pain	gold	5
+back pain	menthol	5
+back pain	methyl	5
+back pain	tellurium	5
+backache	fluoride	5
+bloating	antacid	5
+bloating	aspirin	5
+bloating	barium	5
+bloating	epinephrine	5
+bloating	estrone	5
+bloating	ginkgo	5
+bloating	histamine	5
+bloating	mycocan	5
+bloating	skatole	5
+bloating	tripe	5
+bloating	turpentine	5
+bloating	valerian	5
+bloating	wormwood	5
+bloating discomfort	dimethicone	5
+body aches	austria	5
+body aches	darwin	5
+burn	avobenzone	5
+burn	homosalate	5
+burns	eucalyptus	5
+burns	leucine	5
+burns	lysine	5
+burns	thymol	5
+burns pain	benzethonium	5
+burns pain	dyclonine	5
+burns rash	petrolatum	5
+chest congestion	acetylcholine	5
+chills	camphor	5
+chills	iodine	5
+chills	phuket	5
+chills	thyroid	5
+cold	benzalkonium	5
+cold	cough	5
+cold	cupric	5
+cold	dexchlorpheniramine	5
+cold	ginger	5
+cold	herpesvirus	5
+cold	pectin	5
+cold	penciclovir	5
+cold	relief	5
+cold	sulfuric	5
+cold	valerian	5
+cold congestion cough	ferrosoferric	5
+cold congestion cough	sulfide	5
+cold cough aches	dextromethorphan	5
+cold cough aches	phenylephrine	5
+cold cough congestion	dextromethorphan	5
+cold cough congestion	guaifenesin	5
+cold cough congestion	phenylephrine	5
+cold flu headache	guaifenesin	5
+colic	ginger	5
+colic	nutmeg	5
+common cold	dexchlorpheniramine	5
+common cold	relief	5
+congestion	allylthiourea	5
+congestion	aloe	5
+congestion	austria	5
+congestion	bromine	5
+congestion	chamomile	5
+congestion	desmopressin	5
+congestion	ginkgo	5
+congestion	nitric	5
+congestion	sinusitisinum	5
+congestion	thyroid	5
+congestion	whole	5
+congestion cold	guaifenesin	5
+congestion cold	phenylephrine	5
+congestion cough	allylthiourea	5
+congestion cough	ascorbic	5
+congestion fever allergies	dextromethorphan	5
+congestion fever allergies	guaifenesin	5
+congestion fever allergies	phenylephrine	5
+conjunctivitis	demeclocycline	5
+constipation	dichromate	5
+constipation	ferrous	5
+constipation	ginger	5
+constipation	ipecac	5
+constipation	laxative	5
+constipation	magesium	5
+constipation	mycocan	5
+constipation	nitric	5
+constipation	phosphoric	5
+constipation	propolis	5
+cough	allylthiourea	5
+cough	benzoic	5
+cough	borate	5
+cough	gallic	5
+cough	ginkgo	5
+cough	gold	5
+cough	herpesvirus	5
+cough	lactic	5
+cough	mercury	5
+cough	phuket	5
+cough	sage	5
+cough aches pains	camphor	5
+cough aches pains	eucalyptus	5
+cough aches pains	menthol	5
+cough cold	cough	5
+cough cold aches	acetaminophen	5
+cough congestion cold	dextromethorphan	5
+cough congestion cold	guaifenesin	5
+cough congestion cold	phenylephrine	5
+cramps	aloe	5
+cramps	ascorbic	5
+cramps	capsicum	5
+cramps	iodine	5
+cystitis	macrocrystalline	5
+depression	trimipramine	5
+dermatitis	petrolatum	5
+dermatitis	tacrolimus	5
+dermatitis asthma rhinitis	dexamethasone	5
+diabetes congestion rhinitis	desmopressin	5
+diarrhea	austria	5
+diarrhea	corticotropin	5
+diarrhea	cysteine	5
+diarrhea	ferrosoferric	5
+diarrhea	histamine	5
+diarrhea	iron	5
+diarrhea	mycocan	5
+diarrhea	propolis	5
+diarrhea	radish	5
+discomfort	allylthiourea	5
+discomfort	antifungal	5
+discomfort	benzalkonium	5
+discomfort	ginkgo	5
+discomfort	hypromellose	5
+discomfort	milk	5
+discomfort	nitroglycerin	5
+discomfort	sulfuric	5
+discomfort	turpentine	5
+discomfort	wormwood	5
+discomfort aches	estrone	5
+discomfort cough	pectin	5
+dizziness	iron	5
+dizziness	wormwood	5
+eczema	aluminum	5
+eczema	antimony	5
+eczema	kerosene	5
+eczema	miconazole	5
+epilepsy	valproate	5
+fatigue	acetylcholine	5
+fatigue	chromium	5
+fatigue	exposed	5
+fatigue	heptahydrate	5
+fatigue	mycocan	5
+fatigue	niacinamide	5
+fatigue	pantothenic	5
+fatigue	phuket	5
+fatigue	picric	5
+fatigue	pituitary	5
+fatigue	riboflavin	5
+fatigue	silicate	5
+fatigue	taurine	5
+fatigue	testosterone	5
+fatigue	thiamine	5
+fatigue anxiety	selenium	5
+fatigue bloating constipation	mycocan	5
+fever	borate	5
+fever	chamomile	5
+fever	cold	5
+fever	demeclocycline	5
+fever	dexchlorpheniramine	5
+fever	eucalyptus	5
+fever	lactic	5
+fever	phuket	5
+fever	relief	5
+fever	thailand	5
+fever allergies congestion	chlorpheniramine	5
+fever conjunctivitis infection	demeclocycline	5
+flatulence	capsicum	5
+flatulence	ipecac	5
+flatulence	mercuric	5
+flatulence	podophyllum	5
+flu	mercuric	5
+flu	propolis	5
+flu	relief	5
+flu	whole	5
+flu aches pains	influenzinum	5
+headache	acetylcholine	5
+headache	choline	5
+headache	cortisone	5
+headache	dihydroergotamine	5
+headache	estrone	5
+headache	mercury	5
+headache	milk	5
+headache	phuket	5
+heartburn	bismuth	5
+heartburn bloating indigestion	dimethicone	5
+hemorrhoids	menthol	5
+hives	hydrochloric	5
+hypertension	amiloride	5
+hypertension	betaxolol	5
+hypertension	bosentan	5
+hypertension	indapamide	5
+hypertension	phenoxybenzamine	5
+hypertension	tafluprost	5
+hypotension	albumin	5
+hypotension	bromocriptine	5
+indigestion	adenosine	5
+indigestion	aloe	5
+indigestion	bismuth	5
+indigestion	capsicum	5
+indigestion	sulfuric	5
+indigestion	vomica	5
+indigestion cold	sulfuric	5
+infection	atazanavir	5
+infection	borate	5
+infection	demeclocycline	5
+infection	dolutegravir	5
+infection	pyrazinamide	5
+infection	sulfide	5
+infection pain discomfort	benzalkonium	5
+infection pain itching	camphor	5
+inflammation	ascorbic	5
+inflammation	copper	5
+inflammation	cysteine	5
+inflammation	ferrous	5
+inflammation	fluorometholone	5
+inflammation	herpesvirus	5
+inflammation	salicylic	5
+insomnia	phosphoric	5
+insomnia	zinc	5
+itch	diphenhydramine	5
+itch infection itching	oatmeal	5
+itch itching	oatmeal	5
+itch itching discomfort	antifungal	5
+itching	dexchlorpheniramine	5
+itching	myrrh	5
+itching	papillomavirus	5
+itching	picric	5
+itching	sulphur	5
+itching dandruff psoriasis	salicylic	5
+itching discomfort	zinc	5
+itching discomfort hemorrhoids	zinc	5
+itching itch	undecylenic	5
+itching pain inflammation	lidocaine	5
+joint pain	ascorbic	5
+joint pain	estradiol	5
+joint pain	graphite	5
+joint pain	zinc	5
+malaria	primaquine	5
+migraine	naproxen	5
+migraine	valproate	5
+migraine headache	dihydroergotamine	5
+migraine headache	naproxen	5
+muscle aches	antigen	5
+muscle aches	fluoride	5
+muscle aches	victoria	5
+nasal congestion	antimony	5
+nasal congestion	copper	5
+nasal congestion	desmopressin	5
+nasal congestion	mercuric	5
+nasal congestion	victoria	5
+nausea	ascorbic	5
+nausea	bromocriptine	5
+nausea	cholesterol	5
+nausea	ginkgo	5
+nausea	herpesvirus	5
+nausea	radish	5
+nausea	valerian	5
+nausea hypotension	bromocriptine	5
+obesity	liraglutide	5
+obesity diabetes	liraglutide	5
+pain	chamomile	5
+pain	clove	5
+pain	fumaric	5
+pain	guaiac	5
+pain	ketoprofen	5
+pain	lidocarine	5
+pain	liver	5
+pain	mineral	5
+pain	orphenadrine	5
+pain	ranitidine	5
+pain	tetrachloroaurate	5
+pain	whole	5
+pain arthritis	capsaicin	5
+pain arthritis	methyl	5
+pain backache arthritis	methyl	5
+pain cold fever	zinc	5
+pain discomfort	aspirin	5
+pain discomfort	caffeine	5
+pain discomfort	orphenadrine	5
+pain fever headache	aspirin	5
+pain itching	camphor	5
+pain itching burns	benzalkonium	5
+pain itching discomfort	menthol	5
+pain itching hemorrhoids	dibucaine	5
+pains	cold	5
+pains	dichromate	5
+pains	ferrous	5
+pains	influenzinum	5
+pains	ubidecarenone	5
+pains aches backache	menthol	5
+pneumonia infection bronchitis	levofloxacin	5
+psoriasis	infliximab	5
+psoriasis	kerosene	5
+rash	barium	5
+rash	benzocaine	5
+rash	darwin	5
+rash	exposed	5
+rash	gold	5
+rash	histamine	5
+rash	mycocan	5
+rash burns	zinc	5
+rhinitis	acetaminophen	5
+rhinitis	desmopressin	5
+runny nose	allylthiourea	5
+runny nose	causticum	5
+runny nose	dexchlorpheniramine	5
+runny nose	ginger	5
+runny nose	herpesvirus	5
+runny nose	milk	5
+seizure	valproate	5
+seizures	cilastatin	5
+seizures	everolimus	5
+seizures	imipenem	5
+seizures	valproate	5
+seizures seizure epilepsy	valproate	5
+sinusitis	clavulanic	5
+sinusitis	onion	5
+sinusitis	phenylephrine	5
+sore throat	antigen	5
+sore throat	darwin	5
+sore throat	epinephrine	5
+sore throat	mercury	5
+sore throat	whole	5
+spasms	ferrosoferric	5
+stomach pain	garlic	5
+sunburn	ferric	5
+sunburn	treatment	5
+sunburn cold	petrolatum	5
+toothache	fluoride	5
+ulcer	metronidazole	5
+ulcer	ranitidine	5
+ulcer heartburn pain	ranitidine	5
+vertigo	kerosene	5
+vomiting	acetic	5
+vomiting	aluminum	5
+vomiting	histamine	5
+vomiting	iron	5
+vomiting	nitric	5
+vomiting	quinine	5
+wheezing	copper	5
+wheezing	ephedrine	5
+wheezing	naphthalene	5
+ache	zinc	4
+aches	adenosine	4
+aches	ammonium	4
+aches	ascorbic	4
+aches	choline	4
+aches	ferrous	4
+aches	ginger	4
+aches	hydrochloric	4
+aches	mercuric	4
+aches	mercury	4
+aches	nitric	4
+aches	tasmania	4
+aches	ubidecarenone	4
+aches pain	pain	4
+aches pain backache	methyl	4
+aches pains arthritis	muscle	4
+aches pains arthritis	trolamine	4
+aches pains headache	diphenhydramine	4
+aches pains inflammation	menthol	4
+acne	prednisolone	4
+acne	silicea	4
+acne	sulphur	4
+acne	tobramycin	4
+acne discomfort	salicylic	4
+allergies	aloe	4
+allergies	epinephrine	4
+allergies	milk	4
+allergy	acetaminophen	4
+allergy	benzocaine	4
+allergy	fexofenadine	4
+allergy fever allergies	fexofenadine	4
+anemia	cladribine	4
+anemia	epoetin	4
+anemia	ferrous	4
+anemia	pyridoxine	4
+anemia infection fatigue	epoetin	4
+anxiety	alfalfa	4
+anxiety	dopamine	4
+anxiety	estrone	4
+anxiety	garlic	4
+anxiety	oxazepam	4
+anxiety	serotonin	4
+anxiety depression	oxazepam	4
+anxiety depression asthma	hydroxyzine	4
+arthritis	causticum	4
+arthritis	diphenhydramine	4
+arthritis	rituximab	4
+arthritis pain	benzoic	4
+asthma	camphor	4
+asthma	eucalyptus	4
+asthma	hydroxyzine	4
+asthma	menthol	4
+back pain	barium	4
+back pain	cobalt	4
+back pain	oxalic	4
+back pain	turpentine	4
+backache	causticum	4
+backache	lithium	4
+backache	progesterone	4
+bloating	adenosine	4
+bloating	cinnamon	4
+bloating	cupric	4
+bloating	indole	4
+bloating	iodine	4
+bloating	iron	4
+bloating	lead	4
+bloating	thyroid	4
+bloating	tryptophan	4
+bloating diarrhea itching	corticotropin	4
+bloating diarrhea itching	histamine	4
+bloating fatigue itching	mercury	4
+body aches	adenosine	4
+body aches	causticum	4
+body aches	dichromate	4
+body aches	ferrosoferric	4
+bronchitis	ginger	4
+burn	aluminum	4
+burn	zinc	4
+burns	causticum	4
+burns	eucalyptol	4
+burns	isoleucine	4
+burns	liquid	4
+burns	vitamin	4
+burns burn edema	albumin	4
+chest congestion	chamomile	4
+chest congestion	histamine	4
+chills	adenosine	4
+chills	chamomile	4
+chills	graphite	4
+chills	lactic	4
+chills	milk	4
+chills	onion	4
+chills	thailand	4
+chills	whole	4
+cold	antigen	4
+cold	cholesterol	4
+cold	cortisone	4
+cold	nitroglycerin	4
+cold	silicate	4
+cold burns	dimethicone	4
+cold burns	petrolatum	4
+cold congestion aches	dichromate	4
+cold congestion aches	onion	4
+cold cough aches	aspirin	4
+cold cough congestion	antimony	4
+cold cough congestion	ferrosoferric	4
+cold cough congestion	ipecac	4
+cold fever rhinitis	dexchlorpheniramine	4
+cold flu congestion	zinc	4
+cold pain cough	menthol	4
+cold rash	dimethicone	4
+colic	atropine	4
+colic	chamomilla	4
+colic	graphite	4
+colic	mercuric	4
+colic	papaverine	4
+common cold	antimony	4
+congestion	chlophedianol	4
+congestion	corticotropin	4
+congestion	cortisone	4
+congestion	formaldehyde	4
+congestion	gallic	4
+congestion	graphite	4
+congestion	herpesvirus	4
+congestion	milk	4
+congestion	mist	4
+congestion	phosphoric	4
+congestion	sage	4
+congestion aches fever	ferrosoferric	4
+congestion allergy rhinitis	acetaminophen	4
+congestion allergy rhinitis	dextromethorphan	4
+congestion cold fever	dextromethorphan	4
+congestion cough	ipecac	4
+congestion cough cold	camphor	4
+congestion cough cold	eucalyptus	4
+congestion cough cold	menthol	4
+congestion headache pain	sulfide	4
+conjunctivitis	besifloxacin	4
+conjunctivitis	cromolyn	4
+conjunctivitis	diphenhydramine	4
+conjunctivitis	gatifloxacin	4
+conjunctivitis	neomycin	4
+conjunctivitis	tobramycin	4
+conjunctivitis acne edema	prednisolone	4
+conjunctivitis urticaria	diphenhydramine	4
+constipation	adenosine	4
+constipation	alum	4
+constipation	barley	4
+constipation	cholesterol	4
+constipation	cysteine	4
+constipation	ginkgo	4
+constipation	iron	4
+constipation	levothyroxine	4
+constipation	platinum	4
+constipation	tryptophan	4
+cough	adenosine	4
+cough	cinnamic	4
+cough	cold	4
+cough	cortisone	4
+cough	coxsackievirus	4
+cough	dexchlorpheniramine	4
+cough	epinephrine	4
+cough	graphite	4
+cough	iridium	4
+cough	malic	4
+cough	myrrh	4
+cough	relief	4
+cough	valerian	4
+cough allergy cold	chlorpheniramine	4
+cough cold congestion	antimony	4
+cough cold fever	brompheniramine	4
+cough cold pain	eucalyptus	4
+cramps	cupric	4
+cramps	diclofenac	4
+cramps	diphenhydramine	4
+cramps	ferrosoferric	4
+cramps	kidney	4
+cramps	mercuric	4
+cramps	valerian	4
+cramps bloating vomiting	nitric	4
+cramps bloating vomiting	phosphoric	4
+cramps spasms	heptahydrate	4
+cystitis sinusitis diarrhea	ciprofloxacin	4
+dandruff itching psoriasis	salicylic	4
+depression	hydroxyzine	4
+depression	nalmefene	4
+depression	nalxone	4
+depression	oxazepam	4
+depression	propofol	4
+dermatitis	nickel	4
+dermatitis	pimecrolimus	4
+dermatitis eczema psoriasis	urea	4
+dermatitis psoriasis	clobetasol	4
+diabetes	saxagliptin	4
+diabetes	semaglutide	4
+diarrhea	ascorbic	4
+diarrhea	barium	4
+diarrhea	barley	4
+diarrhea	cadmium	4
+diarrhea	cromolyn	4
+diarrhea	darwin	4
+diarrhea	herpesvirus	4
+diarrhea	indole	4
+diarrhea	lactic	4
+diarrhea	milk	4
+diarrhea	nitazoxanide	4
+diarrhea	quinine	4
+diarrhea	wormwood	4
+diarrhea pain bloating	podophyllum	4
+diarrhea vomiting urticaria	cromolyn	4
+discomfort	ambergris	4
+discomfort	boric	4
+discomfort	diclofenac	4
+discomfort	estriol	4
+discomfort	hemorrhoidal	4
+discomfort	hops	4
+discomfort	hypromelloses	4
+discomfort	indapamide	4
+discomfort	kaolin	4
+discomfort	lead	4
+discomfort	oxalate	4
+discomfort	panthenol	4
+discomfort pain	menthol	4
+dizziness	camphor	4
+dizziness	fluoride	4
+dizziness	ginger	4
+dizziness	menthol	4
+dizziness	mercury	4
+dyspepsia	ginkgo	4
+eczema	allantoin	4
+eczema	salicylic	4
+edema	aflibercept	4
+edema	indapamide	4
+edema hypotension infection	albumin	4
+fatigue	acetone	4
+fatigue	atropine	4
+fatigue	borage	4
+fatigue	bromine	4
+fatigue	choline	4
+fatigue	cobalt	4
+fatigue	coxsackievirus	4
+fatigue	dopamine	4
+fatigue	epoetin	4
+fatigue	estrone	4
+fatigue	formaldehyde	4
+fatigue	fruiting	4
+fatigue	glutathione	4
+fatigue	iridium	4
+fatigue	kidney	4
+fatigue	phospholipids	4
+fatigue	podophyllum	4
+fatigue	saffron	4
+fatigue	skatole	4
+fatigue	tryptophan	4
+fatigue	turpentine	4
+fatigue	wormwood	4
+fatigue anxiety	cortisone	4
+fatigue anxiety	epinephrine	4
+fatigue anxiety	hops	4
+fatigue cough bloating	propolis	4
+fatigue headache	phosphoric	4
+fatigue pain	ambergris	4
+fatigue pain	estradiol	4
+fatigue pain	levodopa	4
+fatigue pain	melatonin	4
+fever	cefaclor	4
+fever	dantrolene	4
+fever	fluoride	4
+fever	hydrochloric	4
+fever	iridium	4
+fever	lead	4
+fever	petrolatum	4
+fever	tasmania	4
+fever	washington	4
+fever allergies	chlorpheniramine	4
+fever allergies congestion	acetaminophen	4
+fever allergies congestion	dextromethorphan	4
+fever allergies congestion	fexofenadine	4
+fever allergies congestion	pseudoephedrine	4
+fever allergies itching	acetaminophen	4
+fever allergies itching	dextromethorphan	4
+fever allergies pain	histamine	4
+fever allergies pain	onion	4
+fever chills headache	ipecac	4
+fever inflammation pain	aluminum	4
+fever inflammation pain	antimony	4
+fever inflammation pain	dichromate	4
+fever inflammation pain	mercury	4
+flatulence	cajuput	4
+flatulence	cholesterol	4
+flatulence	iodine	4
+flatulence	phosphoric	4
+flu	cold	4
+flu	cortisone	4
+flu	dichromate	4
+flu	herpesvirus	4
+flu	onion	4
+flu aches discomfort	histamine	4
+flu aches discomfort	ipecac	4
+flu aches pains	antigen	4
+flu aches pains	victoria	4
+gout	buckwheat	4
+hayfever	onion	4
+headache	alfalfa	4
+headache	benzocaine	4
+headache	cadmium	4
+headache	cinnamic	4
+headache	corticotropin	4
+headache	coxsackievirus	4
+headache	detox	4
+headache	eucalyptus	4
+headache	frovatriptan	4
+headache	malic	4
+headache	naratriptan	4
+headache	nutmeg	4
+headache	penicillin	4
+headache	pituitary	4
+headache	podophyllum	4
+headache	propolis	4
+headache	relief	4
+headache	tasmania	4
+headache	thailand	4
+headache	tryptophan	4
+headache	turpentine	4
+headache pain	aspirin	4
+headache toothache pain	aspirin	4
+heartburn	ginger	4
+heartburn	graphite	4
+heartburn	skatole	4
+heartburn	tripe	4
+heartburn indigestion	ranitidine	4
+hemorrhoids	hemorrhoid	4
+hemorrhoids	hemorrhoidal	4
+hemorrhoids	tetrachloroaurate	4
+hives	causticum	4
+hives	graphite	4
+hives	loratadine	4
+hives	norepinephrine	4
+hypertension	epoprostenol	4
+hypertension	metyrosine	4
+hypertension	pilocarpine	4
+hypertension edema discomfort	indapamide	4
+indigestion	acetic	4
+indigestion	cholesterol	4
+indigestion	fluoride	4
+indigestion	iodine	4
+indigestion	iron	4
+indigestion	mercury	4
+indigestion	onion	4
+indigestion	phosphoric	4
+indigestion	ranitidine	4
+infection	allantoin	4
+infection	bictegravir	4
+infection	doravirine	4
+infection	epoetin	4
+infection	eucalyptol	4
+infection	hydrocortisone	4
+infection	liquid	4
+infection	lopinavir	4
+infection	mercuric	4
+infection	oseltamavir	4
+infection	pentamidine	4
+infection	thyroid	4
+infection	undecylenic	4
+infection	victoria	4
+infection burns	eucalyptol	4
+infection burns	liquid	4
+infection burns	thymol	4
+infection burns pain	neomycin	4
+infection burns pain	polymyxin	4
+infection burns pain	pramoxine	4
+infection conjunctivitis acne	tobramycin	4
+infection inflammation	lamivudine	4
+infection pain burns	benzocaine	4
+infection pain burns	lidocaine	4
+infection ulcer	metronidazole	4
+infection ulcer	tetracycline	4
+inflammation	digitalis	4
+inflammation	epinephrine	4
+inflammation	garlic	4
+inflammation	ginger	4
+inflammation	lamivudine	4
+inflammation	myrrh	4
+inflammation	perborate	4
+inflammation	phosphoric	4
+inflammation	pyrophosphate	4
+inflammation	selenium	4
+inflammation pain	benzoic	4
+insomnia	dextroamphetamine	4
+insomnia	hops	4
+itch	benzocaine	4
+itch	lidocaine	4
+itching	cromolyn	4
+itching	ginkgo	4
+itching	gold	4
+itching	guaifenesin	4
+itching	hemorrhoid	4
+itching	hemorrhoidal	4
+itching	iodine	4
+itching	iron	4
+itching	kaolin	4
+itching	levomenthol	4
+itching	naphthalene	4
+itching	peppermint	4
+itching	phosphoric	4
+itching	podophyllum	4
+itching	propolis	4
+itching	sage	4
+itching	silicate	4
+itching	sulfuric	4
+itching	tetracaine	4
+itching discomfort	graphite	4
+itching discomfort	histamine	4
+itching discomfort	kerosene	4
+itching discomfort	menthol	4
+itching discomfort	miconazole	4
+itching discomfort hemorrhoids	pramoxine	4
+itching discomfort pain	menthol	4
+itching fever cough	chlorpheniramine	4
+itching fever cough	dextromethorphan	4
+itching fever cough	phenylephrine	4
+itching itch	salicylic	4
+itching pain	graphite	4
+itching psoriasis dermatitis	coal	4
+itching rash	exposed	4
+joint pain	aloe	4
+joint pain	ammonium	4
+joint pain	antimony	4
+joint pain	apiole	4
+joint pain	borate	4
+joint pain	gold	4
+joint pain	iodine	4
+joint pain	iron	4
+joint pain	levomenthol	4
+joint pain	sulfuric	4
+joint pain	thyroid	4
+malaria	chloroquine	4
+menstrual cramps	diphenhydramine	4
+migraine	frovatriptan	4
+migraine	naratriptan	4
+migraine headache	frovatriptan	4
+migraine headache	naratriptan	4
+muscle aches	antimony	4
+muscle aches	eucalyptus	4
+muscle aches	herpesvirus	4
+muscle pain	arginine	4
+muscle pain	benzoic	4
+muscle pain	lactic	4
+muscle pain	victoria	4
+nasal congestion	antigen	4
+nasal congestion	causticum	4
+nasal congestion	chlophedianol	4
+nasal congestion	darwin	4
+nasal congestion	mist	4
+nausea	ammonium	4
+nausea	atropine	4
+nausea	benzoic	4
+nausea	cromolyn	4
+nausea	hydroxyzine	4
+nausea	ipecacuanha	4
+nausea	kidney	4
+nausea	lithium	4
+nausea	naphthalene	4
+nausea	nicotine	4
+nausea	onion	4
+nausea	quinine	4
+nausea	thyroid	4
+nausea	turpentine	4
+nausea	wormwood	4
+obesity	topiramate	4
+pain	allylthiourea	4
+pain	anorectal	4
+pain	apiole	4
+pain	arginine	4
+pain	asparagus	4
+pain	austria	4
+pain	bilberry	4
+pain	butorphanol	4
+pain	camphoric	4
+pain	chlorine	4
+pain	choline	4
+pain	clonidine	4
+pain	cold	4
+pain	cromolyn	4
+pain	estrone	4
+pain	gamboge	4
+pain	hexylresorcinol	4
+pain	meloxicam	4
+pain	methionine	4
+pain	niacin	4
+pain	niacinamide	4
+pain	pain	4
+pain	palladium	4
+pain	peppermint	4
+pain	picric	4
+pain	radish	4
+pain	relief	4
+pain	scrofa	4
+pain	selenium	4
+pain	sinusitisinum	4
+pain	strontium	4
+pain	strychnine	4
+pain	ubidecarenone	4
+pain backache arthritis	capsaicin	4
+pain discomfort	menthol	4
+pain fever	ibuprofen	4
+pain headache congestion	acetaminophen	4
+pain headache congestion	phenylephrine	4
+pain infection burns	benzethonium	4
+pain itching burns	hydrocortisone	4
+pain itching cold	petrolatum	4
+pain itching discomfort	numbing	4
+pain itching fever	menthol	4
+pain itching sunburn	benzocaine	4
+pain itching sunburn	zinc	4
+pain spasms	lactic	4
+pains	choline	4
+pains	darwin	4
+pains	garlic	4
+pains	hydrofluoric	4
+pains	iodine	4
+pains	pain	4
+pains	propolis	4
+pains	relief	4
+pains backache arthritis	camphor	4
+pharyngitis	cefaclor	4
+pneumonia bronchitis sinusitis	ciprofloxacin	4
+pneumonia infection	pentamidine	4
+psoriasis dermatitis itching	coal	4
+rash	aloe	4
+rash	ammonium	4
+rash	austria	4
+rash	corn	4
+rash	eucalyptus	4
+rash	graphite	4
+rash	lidocaine	4
+rash	nitric	4
+reflux ulcer heartburn	esomeprazole	4
+rhinitis	clemastine	4
+rhinitis	dichromate	4
+rhinitis urticaria	clemastine	4
+runny nose	antigen	4
+runny nose	cold	4
+runny nose	darwin	4
+runny nose	ibuprofen	4
+runny nose	lactic	4
+runny nose	mercuric	4
+runny nose	penicillin	4
+runny nose	quercetin	4
+runny nose	relief	4
+runny nose	sinusitisinum	4
+sinusitis	dichromate	4
+sore throat	alfalfa	4
+sore throat	austria	4
+sore throat	calomel	4
+sore throat	cold	4
+sore throat	cupric	4
+sore throat	hexylresorcinol	4
+sore throat	phuket	4
+sore throat	reishi	4
+sore throat	relief	4
+sore throat	thyroid	4
+spasm	papaverine	4
+spasm colic	papaverine	4
+spasms	atropine	4
+spasms	gold	4
+spasms	heptahydrate	4
+spasms	valerian	4
+stomach pain	graphite	4
+stuffy nose	ipecac	4
+sunburn	continuous	4
+sunburn	hydrocortisone	4
+sunburn	sulfide	4
+toothache	diphenhydramine	4
+toothache	sulfide	4
+toothache	zinc	4
+ulcer	tetracycline	4
+ulcer infection reflux	lansoprazole	4
+ulcer infection reflux	omeprazole	4
+urticaria	clemastine	4
+urticaria	cromolyn	4
+urticaria	diphenhydramine	4
+urticaria	loratadine	4
+vomiting	ambergris	4
+vomiting	ascorbic	4
+vomiting	cadmium	4
+vomiting	causticum	4
+vomiting	cobalt	4
+vomiting	cromolyn	4
+vomiting	cysteine	4
+vomiting	graphite	4
+vomiting	hydroxyzine	4
+vomiting	ipecacuanha	4
+vomiting	lactic	4
+vomiting	thyroid	4
+ache	dextromethorphan	3
+ache	lactic	3
+aches	analgesic	3
+aches	arsenate	3
+aches	corticotropin	3
+aches	coxsackievirus	3
+aches	dextromethophan	3
+aches	epinephrine	3
+aches	formic	3
+aches	gold	3
+aches	hydrocortisone	3
+aches	kerosene	3
+aches	lithium	3
+aches	liver	3
+aches	picric	3
+aches	sage	3
+aches	sulfuric	3
+aches	washington	3
+aches	wormwood	3
+aches cramps fatigue	iron	3
+aches cramps fatigue	manganese	3
+aches cramps fatigue	mercury	3
+aches pain	menthol	3
+aches pain headache	ibuprofen	3
+aches pain headache	naproxen	3
+aches pains	aspirin	3
+aches pains	fluoride	3
+aches pains ache	menthol	3
+aches pains backache	caffeine	3
+aches pains backache	trolamine	3
+aches pains cold	aspirin	3
+aches pains cold	caffeine	3
+aches pains fatigue	aspirin	3
+aches pains fatigue	caffeine	3
+aches pains headache	dextromethorphan	3
+aches pains infection	thyroid	3
+aches pains inflammation	methyl	3
+aches pains toothache	aspirin	3
+aches pains toothache	ibuprofen	3
+acne	aloe	3
+acne	barium	3
+acne	causticum	3
+acne	chamomile	3
+acne	dichromate	3
+acne	gold	3
+acne	levomefolate	3
+acne	norethindrone	3
+acne	phosphoric	3
+acne	resorcinol	3
+acne anxiety headache	levomefolate	3
+allergies	almond	3
+allergies	ammonium	3
+allergies	capsicum	3
+allergies	garlic	3
+allergies	ibuprofen	3
+allergies	iodine	3
+allergies	lemon	3
+allergies	naphthalene	3
+allergies	nicotine	3
+allergies	saline	3
+allergies	wash	3
+allergies	wheat	3
+allergies	whey	3
+allergies diabetes seizures	nicotine	3
+allergy	antimony	3
+allergy	dichromate	3
+allergy	fluoride	3
+allergy	menthol	3
+allergy	phytoncide	3
+allergy	zinc	3
+allergy congestion headache	epinephrine	3
+allergy congestion headache	histamine	3
+allergy congestion headache	onion	3
+anemia	ferric	3
+anemia congestion rhinitis	cyanocobalamin	3
+anxiety	adenosine	3
+anxiety	capsicum	3
+anxiety	cupric	3
+anxiety	lactic	3
+anxiety	levodopa	3
+anxiety	levomefolate	3
+anxiety	melatonin	3
+anxiety	meprobamate	3
+anxiety	mercuric	3
+anxiety	norepinephrine	3
+anxiety	phenelzine	3
+anxiety	pyridoxine	3
+anxiety depression	phenelzine	3
+anxiety pain insomnia	duloxetine	3
+arthritis	analgesic	3
+arthritis	capsaisin	3
+arthritis	colchicine	3
+arthritis	cold	3
+arthritis	flurbiprofen	3
+arthritis	lidothol	3
+arthritis	salicylic	3
+arthritis	sulfasalazine	3
+arthritis gout	colchicine	3
+arthritis gout	probenecid	3
+arthritis inflammation	penicillamine	3
+arthritis nausea vomiting	sulfasalazine	3
+asthma	ginger	3
+asthma	histamine	3
+asthma	ipecac	3
+asthma	mometasone	3
+asthma	racepinephrine	3
+asthma	umeclidinium	3
+asthma wheezing	racepinephrine	3
+back pain	aloe	3
+back pain	aluminum	3
+back pain	asparagus	3
+back pain	capsicum	3
+back pain	cysteine	3
+back pain	duloxetine	3
+back pain	ferrous	3
+back pain	lidocaine	3
+back pain	manganese	3
+back pain	thyroid	3
+backache	capsaisin	3
+backache	cold	3
+backache	copper	3
+backache	diphenhydramine	3
+backache	ferrosoferric	3
+backache	lidothol	3
+backache	phenylephrine	3
+backache	turpentine	3
+backache	zinc	3
+bloating	acetaldehyde	3
+bloating	antigas	3
+bloating	choline	3
+bloating	fluoride	3
+bloating	kerosene	3
+bloating	lactic	3
+bloating	levomefolate	3
+bloating	methylcobalamin	3
+bloating	milk	3
+bloating	onion	3
+bloating	quinine	3
+bloating	saffron	3
+bloating	santonin	3
+bloating	stomach	3
+bloating	sulfide	3
+bloating discomfort pain	nutmeg	3
+bloating fatigue itching	copper	3
+bloating fatigue itching	garlic	3
+bloating headache	estrone	3
+bloating headache	ginger	3
+bloating headache	valerian	3
+bloating heartburn indigestion	simethicone	3
+body aches	ammonium	3
+body aches	caffeine	3
+body aches	chlorpheniramine	3
+body aches	fluoride	3
+body aches	iron	3
+body aches	lead	3
+body aches	liver	3
+body aches	manganese	3
+body aches	mercury	3
+body aches	phuket	3
+body aches	sulfide	3
+body aches	whole	3
+bronchitis asthma cough	ginger	3
+burn	lidocaine	3
+burn	octinoxate	3
+burns	antiseptic	3
+burns	cantharis	3
+burns	hexylresorcinol	3
+burns	histamine	3
+burns	levomenthol	3
+burns	methyl	3
+burns	picric	3
+burns cold	allantoin	3
+burns infection	bacitracin	3
+chest congestion	ammonium	3
+chest pain	venlafaxine	3
+chills	coxsackievirus	3
+chills	hydrofluoric	3
+chills	iron	3
+chills	liver	3
+chills	myrrh	3
+chills	ubidecarenone	3
+chills	venlafaxine	3
+cold	causticum	3
+cold	dextromethophan	3
+cold	ginkgo	3
+cold	homosalate	3
+cold	iron	3
+cold	methyl	3
+cold	phosphoric	3
+cold	pramoxine	3
+cold	vomica	3
+cold aches pains	doxylamine	3
+cold cough	chlorpheniramine	3
+cold cough aches	chlorpheniramine	3
+cold cough congestion	camphor	3
+cold cough congestion	eucalyptus	3
+cold cough congestion	zinc	3
+cold fever allergies	chlorpheniramine	3
+cold fever allergies	oxymetazoline	3
+cold fever allergies	phenylephrine	3
+cold fever rhinitis	brompheniramine	3
+cold fever rhinitis	chlorpheniramine	3
+cold fever rhinitis	triprolidine	3
+cold flu aches	cold	3
+cold flu chills	ipecac	3
+cold flu congestion	chlorpheniramine	3
+cold flu cough	chlorpheniramine	3
+cold flu cough	relief	3
+cold flu fever	diphenhydramine	3
+cold flu headache	triprolidine	3
+cold headache aches	acetaminophen	3
+cold headache aches	dextromethorphan	3
+colic	lead	3
+common cold	caffeine	3
+common cold	dextromethophan	3
+common cold	histamine	3
+common cold	naphazoline	3
+congestion	barley	3
+congestion	borate	3
+congestion	cyanocobalamin	3
+congestion	dexchlorpheniramine	3
+congestion	digitalis	3
+congestion	dopa	3
+congestion	dopamine	3
+congestion	gold	3
+congestion	guaiac	3
+congestion	kerosene	3
+congestion	levodopa	3
+congestion	malic	3
+congestion	nitroglycerin	3
+congestion	orotic	3
+congestion	phuket	3
+congestion	pine	3
+congestion	podophyllum	3
+congestion	promethazine	3
+congestion	propolis	3
+congestion	pyrilamine	3
+congestion	quercetin	3
+congestion	relief	3
+congestion	saccharin	3
+congestion	scrofa	3
+congestion	serotonin	3
+congestion	tellurium	3
+congestion	valerian	3
+congestion	wash	3
+congestion allergy cold	phenylephrine	3
+congestion allergy cold	promethazine	3
+congestion allergy rhinitis	chlorpheniramine	3
+congestion allergy rhinitis	phenylephrine	3
+congestion cold cough	guaifenesin	3
+congestion cold cough	phenylephrine	3
+congestion cough	alfalfa	3
+congestion cough	antimony	3
+congestion cough	onion	3
+congestion cough cold	triprolidine	3
+congestion discomfort fever	adenosine	3
+congestion discomfort fever	malic	3
+congestion discomfort fever	orotic	3
+congestion fever chills	dichromate	3
+congestion headache pain	dichromate	3
+constipation	acetaldehyde	3
+constipation	camphor	3
+constipation	capsicum	3
+constipation	causticum	3
+constipation	formaldehyde	3
+constipation	garlic	3
+constipation	hexafluorosilicate	3
+constipation	liver	3
+constipation	oxogluric	3
+constipation	palmetto	3
+constipation	podophyllum	3
+cough	acetylcholine	3
+cough	benzene	3
+cough	beryllium	3
+cough	boron	3
+cough	cysteine	3
+cough	dextromethophan	3
+cough	drosera	3
+cough	formaldehyde	3
+cough	lung	3
+cough	milk	3
+cough	nicotine	3
+cough	orotic	3
+cough	penicillin	3
+cough	quinine	3
+cough	saccharin	3
+cough	selenium	3
+cough	sulfuric	3
+cough	tasmania	3
+cough	thailand	3
+cough	washington	3
+cough cold	eucalyptus	3
+cough cold congestion	chamomile	3
+cough cold congestion	pseudoephedrine	3
+cough cold flu	triprolidine	3
+cough cold pain	pectin	3
+cough congestion	sulfide	3
+cough discomfort congestion	ipecac	3
+cough fever headache	cortisone	3
+cough fever headache	sulfide	3
+cough fever headache	whole	3
+cramps	alfalfa	3
+cramps	aluminum	3
+cramps	atropine	3
+cramps	auvi	3
+cramps	ferrous	3
+cramps	gamboge	3
+cramps	ginger	3
+cramps	ginkgo	3
+cramps	gold	3
+cramps	kerosene	3
+cramps	lead	3
+cramps	lithium	3
+cramps	myrrh	3
+cramps	oxalis	3
+cramps	tetrachloroaurate	3
+cramps	trolamine	3
+cramps cold	barium	3
+cramps cold	manganese	3
+cramps headache bloating	acetaminophen	3
+cramps headache bloating	pamabrom	3
+cramps headache bloating	pyrilamine	3
+cystitis	cefaclor	3
+cystitis	flavoxate	3
+dandruff	graphite	3
+dandruff itching dermatitis	salicylic	3
+dandruff psoriasis dermatitis	salicylic	3
+depression	ambergris	3
+depression	barium	3
+depression	cariprazine	3
+depression	phenelzine	3
+depression	phospholipids	3
+dermatitis	antipruritic	3
+dermatitis	graphite	3
+dermatitis	lanolin	3
+dermatitis rhinitis anemia	prednisone	3
+diabetes	bexagliflozin	3
+diabetes	candesartan	3
+diabetes	ertugliflozin	3
+diabetes	fluoride	3
+diabetes	heptahydrate	3
+diabetes	mifepristone	3
+diabetes	niacin	3
+diabetes	nicotine	3
+diabetes	salicylic	3
+diabetes pain	niacin	3
+diarrhea	acetaldehyde	3
+diarrhea	arsenic	3
+diarrhea	auvi	3
+diarrhea	bismuth	3
+diarrhea	borate	3
+diarrhea	cinnamic	3
+diarrhea	cinnamon	3
+diarrhea	formaldehyde	3
+diarrhea	gamboge	3
+diarrhea	glyphosate	3
+diarrhea	malic	3
+diarrhea	menadione	3
+diarrhea	mercury	3
+diarrhea	myrrh	3
+diarrhea	nitric	3
+diarrhea	onion	3
+diarrhea	orotic	3
+diarrhea	oxogluric	3
+diarrhea	phuket	3
+diarrhea	quercetin	3
+diarrhea	skatole	3
+diarrhea	thailand	3
+diarrhea	thyroid	3
+diarrhea cramps nausea	acetic	3
+diarrhea cramps nausea	aloe	3
+diarrhea cramps nausea	mercuric	3
+diarrhea cramps nausea	quinine	3
+diarrhea vomiting	cadmium	3
+discomfort	alfalfa	3
+discomfort	atropine	3
+discomfort	benzoic	3
+discomfort	cinnamon	3
+discomfort	cobaltous	3
+discomfort	coxsackievirus	3
+discomfort	ferric	3
+discomfort	folic	3
+discomfort	formic	3
+discomfort	gamboge	3
+discomfort	hemorrhoid	3
+discomfort	heptahydrate	3
+discomfort	hexafluorosilicate	3
+discomfort	hydrofluoric	3
+discomfort	ketoconazole	3
+discomfort	lithium	3
+discomfort	malic	3
+discomfort	naphthalene	3
+discomfort	orotic	3
+discomfort	peppermint	3
+discomfort	phosphoric	3
+discomfort	podophyllum	3
+discomfort	sage	3
+discomfort	santonin	3
+discomfort	strychnine	3
+discomfort	thyroid	3
+discomfort	venlafaxine	3
+discomfort congestion constipation	iodine	3
+discomfort congestion constipation	iron	3
+discomfort congestion constipation	selenium	3
+discomfort congestion constipation	zinc	3
+discomfort hemorrhoids	fluoride	3
+discomfort pain burns	lidocaine	3
+dizziness	acetone	3
+dizziness	aluminum	3
+dizziness	benzene	3
+dizziness	benzocaine	3
+dizziness	capsicum	3
+dizziness	copper	3
+dizziness	dichromate	3
+dizziness	eleuthero	3
+dizziness	formaldehyde	3
+dizziness	lead	3
+dizziness	nitric	3
+dizziness	prasterone	3
+dizziness	quinine	3
+dizziness	salicylic	3
+dizziness	scrofa	3
+dizziness	testosterone	3
+dizziness	turpentine	3
+dizziness	zinc	3
+ear pain	chamomile	3
+ear pain	dichromate	3
+eczema	antipruritic	3
+eczema	chamomile	3
+eczema	fluoride	3
+eczema	nickel	3
+eczema	petrolatum	3
+eczema psoriasis sunburn	graphite	3
+eczema psoriasis sunburn	kerosene	3
+eczema psoriasis sunburn	sulfide	3
+edema	prednisone	3
+epilepsy seizures	gabapentin	3
+epilepsy seizures seizure	divalproex	3
+fatigue	aconitic	3
+fatigue	barley	3
+fatigue	benzocaine	3
+fatigue	beryllium	3
+fatigue	boron	3
+fatigue	cadmium	3
+fatigue	cinnamic	3
+fatigue	coumarin	3
+fatigue	dopa	3
+fatigue	duloxetine	3
+fatigue	eleuthero	3
+fatigue	gaba	3
+fatigue	hexafluorosilicate	3
+fatigue	honey	3
+fatigue	horseradish	3
+fatigue	hypothalamus	3
+fatigue	lamb	3
+fatigue	menadione	3
+fatigue	milk	3
+fatigue	oxalic	3
+fatigue	papillomavirus	3
+fatigue	penicillin	3
+fatigue	pregnenolone	3
+fatigue	somatropin	3
+fatigue	strontium	3
+fatigue	tasmania	3
+fatigue	thymol	3
+fatigue	tyrosine	3
+fatigue	washington	3
+fatigue anxiety	valerian	3
+fatigue chills aches	antigen	3
+fatigue chills aches	herpesvirus	3
+fatigue chills aches	victoria	3
+fatigue cold	silicate	3
+fatigue constipation	iodine	3
+fatigue cough	camphor	3
+fatigue cough	copper	3
+fatigue cough	quinine	3
+fatigue discomfort	digitalis	3
+fatigue discomfort	graphite	3
+fatigue discomfort	hops	3
+fatigue discomfort	valerian	3
+fatigue dizziness hives	causticum	3
+fatigue dizziness hives	eleuthero	3
+fatigue dizziness hives	prasterone	3
+fatigue headache ache	lactic	3
+fatigue spasms	ferrosoferric	3
+fever	allantoin	3
+fever	aloe	3
+fever	cephalexin	3
+fever	choline	3
+fever	citric	3
+fever	colchiceine	3
+fever	cortisone	3
+fever	dextromethophan	3
+fever	dimethicone	3
+fever	dopa	3
+fever	dopamine	3
+fever	ferrous	3
+fever	lamb	3
+fever	levodopa	3
+fever	malic	3
+fever	naphthalene	3
+fever	orotic	3
+fever	papillomavirus	3
+fever	phosphoric	3
+fever	pramoxine	3
+fever	quercetin	3
+fever	tellurium	3
+fever	ubidecarenone	3
+fever allergies	histamine	3
+fever allergies	onion	3
+fever allergies cold	chlorpheniramine	3
+fever allergies cold	ibuprofen	3
+fever allergies congestion	diphenhydramine	3
+fever allergies headache	diphenhydramine	3
+fever chills headache	antigen	3
+fever chills headache	victoria	3
+fever cough	causticum	3
+fever cough	ferrosoferric	3
+fever fatigue headache	herpesvirus	3
+fever rhinitis allergies	dextromethorphan	3
+fever rhinitis allergies	pyrilamine	3
+fever rhinitis cough	dextromethorphan	3
+fever rhinitis cough	phenylephrine	3
+flatulence	acetic	3
+flatulence	aluminum	3
+flatulence	asafetida	3
+flatulence	garlic	3
+flatulence	selenium	3
+flatulence	tripe	3
+flu	antimony	3
+flu	ginger	3
+flu	ginkgo	3
+flu	kerosene	3
+flu	lactic	3
+flu	liver	3
+flu	phosphoric	3
+flu	singapore	3
+flu cold chills	ipecac	3
+flu fever chills	ferrosoferric	3
+gout	colchiceine	3
+gout	glucosamine	3
+gout	licorice	3
+gout fever	colchiceine	3
+headache	acetaldehyde	3
+headache	acetic	3
+headache	asafetida	3
+headache	aspartame	3
+headache	atropine	3
+headache	aurum	3
+headache	belladonna	3
+headache	benzalkonium	3
+headache	benzoic	3
+headache	bifenthrin	3
+headache	bisphenol	3
+headache	cation	3
+headache	chlorine	3
+headache	chloroform	3
+headache	cholesterol	3
+headache	cold	3
+headache	dextromethophan	3
+headache	digitalis	3
+headache	dopamine	3
+headache	ergotamine	3
+headache	estradiol	3
+headache	formaldehyde	3
+headache	hepar	3
+headache	honey	3
+headache	lauryl	3
+headache	levomefolate	3
+headache	liver	3
+headache	methionine	3
+headache	niacin	3
+headache	orotic	3
+headache	palmetto	3
+headache	picric	3
+headache	pine	3
+headache	progesterone	3
+headache	quercetin	3
+headache	sinusitisinum	3
+headache	stibium	3
+headache	washington	3
+headache	wormwood	3
+headache dizziness fatigue	benzocaine	3
+headache dizziness fatigue	menthol	3
+headache dizziness fatigue	zinc	3
+headache migraine	ergotamine	3
+heartburn	aloe	3
+heartburn	antigas	3
+heartburn	ginkgo	3
+heartburn	nizatidine	3
+heartburn	oregano	3
+heartburn	stomach	3
+heartburn bloating itching	skatole	3
+heartburn indigestion bloating	aluminum	3
+hemorrhoids	hydrofluoric	3
+hemorrhoids itching pain	lidocaine	3
+hives	eleuthero	3
+hives	kerosene	3
+hives	prasterone	3
+hypertension	candesartan	3
+hypertension	enalaprilat	3
+hypertension	gaunfacine	3
+hypertension	isradipine	3
+hypertension	moexipril	3
+hypertension	nisoldipine	3
+hypertension	selexipag	3
+hypertension diabetes	candesartan	3
+hypertension hypotension	enalaprilat	3
+hypertension pneumonia	treprostinil	3
+hypotension	enalaprilat	3
+indigestion	antigas	3
+indigestion	antimony	3
+indigestion	atropine	3
+indigestion	epinephrine	3
+indigestion	histamine	3
+indigestion	kerosene	3
+indigestion	mercuric	3
+indigestion	radish	3
+indigestion	stomach	3
+indigestion	sulfide	3
+indigestion	valerian	3
+indigestion	wormwood	3
+indigestion heartburn	antacid	3
+indigestion heartburn	simethicone	3
+indigestion heartburn bloating	antacid	3
+indigestion heartburn bloating	antigas	3
+indigestion inflammation	ferrosoferric	3
+indigestion inflammation	fluoride	3
+infection	antigen	3
+infection	antiseptic	3
+infection	cefotaxime	3
+infection	cefotetan	3
+infection	chloroxylenol	3
+infection	cyanocobalamin	3
+infection	flunisolide	3
+infection	hexylresorcinol	3
+infection	ipecac	3
+infection	nitric	3
+infection	petrolatum	3
+infection	pyrantel	3
+infection	ribavirin	3
+infection	velpatasvir	3
+infection burns	benzocaine	3
+infection burns	hexylresorcinol	3
+infection pain	benzalkonium	3
+infection pain	benzocaine	3
+infection pain discomfort	lidocaine	3
+inflammation	acetic	3
+inflammation	antipruritic	3
+inflammation	capsaicin	3
+inflammation	ginkgo	3
+inflammation	guaiac	3
+inflammation	heptahydrate	3
+inflammation	hydrofluoric	3
+inflammation	ipecac	3
+inflammation	iron	3
+inflammation	lactic	3
+inflammation	manganese	3
+inflammation	monofluorophosphate	3
+inflammation	nepafenac	3
+inflammation	penicillamine	3
+inflammation	petrolatum	3
+inflammation	pine	3
+inflammation	sarsaparilla	3
+inflammation	tellurium	3
+inflammation	tree	3
+inflammation	undecylenic	3
+inflammation	vanadium	3
+inflammation pain cold	ferrosoferric	3
+inflammation pain cold	histamine	3
+inflammation rash fever	herpesvirus	3
+inflammation rash fever	sulfide	3
+insomnia	duloxetine	3
+insomnia	estazolam	3
+insomnia	melatonin	3
+insomnia fatigue discomfort	venlafaxine	3
+itch	antipruritic	3
+itch	kaolin	3
+itching	almond	3
+itching	antipruritic	3
+itching	benzyl	3
+itching	boric	3
+itching	calendula	3
+itching	citric	3
+itching	hydrochloric	3
+itching	hypochlorite	3
+itching	ibuprofen	3
+itching	leaf	3
+itching	methyl	3
+itching	penicillin	3
+itching	poison	3
+itching	serotonin	3
+itching	skatole	3
+itching	thymol	3
+itching	wormwood	3
+itching aches pains	menthol	3
+itching chills hemorrhoids	graphite	3
+itching chills hemorrhoids	hydrofluoric	3
+itching chills hemorrhoids	nitric	3
+itching discomfort hemorrhoids	menthol	3
+itching discomfort itch	kaolin	3
+itching discomfort itch	menthol	3
+itching discomfort itch	zinc	3
+itching discomfort pain	petrolatum	3
+itching discomfort pain	zinc	3
+itching eczema dermatitis	oatmeal	3
+itching eczema psoriasis	oatmeal	3
+itching eczema psoriasis	salicylic	3
+itching fever allergies	brompheniramine	3
+itching fever allergies	dextromethorphan	3
+itching hives urticaria	cetirizine	3
+itching inflammation eczema	antipruritic	3
+itching inflammation pain	aloe	3
+itching inflammation pain	capsicum	3
+itching inflammation pain	fluoride	3
+itching inflammation pain	hydrofluoric	3
+joint pain	adenosine	3
+joint pain	cinnamon	3
+joint pain	lead	3
+joint pain	mercuric	3
+joint pain	oxalate	3
+joint pain	strontium	3
+joint pain	uric	3
+joint pain	victoria	3
+joint pain	whey	3
+malaria	quinine	3
+malaria	tafenoquine	3
+malaria cramps	quinine	3
+migraine	ergotamine	3
+migraine	nitroglycerin	3
+muscle aches	darwin	3
+muscle aches	lactic	3
+muscle aches	myrrh	3
+muscle aches	onion	3
+muscle aches	sulfide	3
+muscle pain	aluminum	3
+muscle pain	caffeine	3
+muscle pain	cortisone	3
+muscle pain	darwin	3
+muscle pain	ferrosoferric	3
+muscle pain	fluoride	3
+muscle pain	garlic	3
+muscle pain	ginkgo	3
+muscle pain	gold	3
+muscle pain	iodine	3
+muscle pain	levomefolate	3
+muscle pain	mercuric	3
+nasal congestion	ascorbic	3
+nasal congestion	barium	3
+nasal congestion	cortisone	3
+nasal congestion	cyanocobalamin	3
+nasal congestion	dexchlorpheniramine	3
+nasal congestion	epinephrine	3
+nasal congestion	promethazine	3
+nasal congestion	pyrilamine	3
+nasal congestion	whole	3
+nausea	ambergris	3
+nausea	asafetida	3
+nausea	austria	3
+nausea	camphor	3
+nausea	chlorine	3
+nausea	chromium	3
+nausea	cinnamon	3
+nausea	cobalt	3
+nausea	corticotropin	3
+nausea	detox	3
+nausea	dextrose	3
+nausea	formaldehyde	3
+nausea	histamine	3
+nausea	melatonin	3
+nausea	myrrh	3
+nausea	pancreas	3
+nausea	selenium	3
+nausea	sulfasalazine	3
+nausea	testosterone	3
+nausea	tripe	3
+nausea	venlafaxine	3
+nausea	victoria	3
+nausea	vomica	3
+pain	acetone	3
+pain	analgesic	3
+pain	anesthetic	3
+pain	asafetida	3
+pain	butamben	3
+pain	capsaisin	3
+pain	corticotropin	3
+pain	daikon	3
+pain	dextromethophan	3
+pain	dimethicone	3
+pain	flavoxate	3
+pain	formic	3
+pain	gallic	3
+pain	glucosamine	3
+pain	glutamine	3
+pain	glyphosate	3
+pain	hemorrhoid	3
+pain	hemorrhoidal	3
+pain	heptahydrate	3
+pain	ichthammol	3
+pain	iridium	3
+pain	levomefolate	3
+pain	lidothol	3
+pain	mitoxantrone	3
+pain	muscle	3
+pain	nepafenac	3
+pain	nickel	3
+pain	papillomavirus	3
+pain	phenylalanine	3
+pain	platinum	3
+pain	progesterone	3
+pain	pyridoxine	3
+pain	radium	3
+pain	sage	3
+pain	thymol	3
+pain	tripe	3
+pain	tripelennamine	3
+pain	tryptophan	3
+pain	tubocurarine	3
+pain	turmeric	3
+pain	undecylenic	3
+pain	urea	3
+pain	venlafaxine	3
+pain	whey	3
+pain aches pains	capsaicin	3
+pain arthritis backache	capsaisin	3
+pain arthritis backache	capsicum	3
+pain backache cramps	camphor	3
+pain burns sunburn	benzocaine	3
+pain cold	barium	3
+pain congestion dizziness	digitalis	3
+pain congestion dizziness	mercury	3
+pain congestion dizziness	nitroglycerin	3
+pain constipation	ammonium	3
+pain cough cold	benzocaine	3
+pain cough cold	dextromethorphan	3
+pain cramps	zinc	3
+pain cystitis	flavoxate	3
+pain discomfort burns	lidocaine	3
+pain fever aches	acetaminophen	3
+pain fever cold	menthol	3
+pain fever inflammation	capsicum	3
+pain fever inflammation	causticum	3
+pain fever inflammation	ferrosoferric	3
+pain fever inflammation	tellurium	3
+pain infection burns	benzalkonium	3
+pain inflammation	lithium	3
+pain inflammation	nepafenac	3
+pain inflammation	undecylenic	3
+pain inflammation discomfort	ammonium	3
+pain inflammation discomfort	causticum	3
+pain itching discomfort	hemorrhoidal	3
+pain itching hemorrhoids	petrolatum	3
+pain itching infection	benzethonium	3
+pain itching sunburn	camphor	3
+pain itching sunburn	levomenthol	3
+pain spasms	antimony	3
+pain spasms	strychnine	3
+pains	adenosine	3
+pains	aluminum	3
+pains	ammonium	3
+pains	analgesic	3
+pains	antimony	3
+pains	borneol	3
+pains	coxsackievirus	3
+pains	cysteine	3
+pains	dextromethophan	3
+pains	ginger	3
+pains	ginkgo	3
+pains	iron	3
+pains	nitric	3
+pains	salicylic	3
+pains	serotonin	3
+pains	thailand	3
+pains	vitamin	3
+pains aches backache	methyl	3
+pneumonia	amoxicillin	3
+pneumonia	cefaclor	3
+pneumonia	cefotaxime	3
+pneumonia	clavulanate	3
+pneumonia	ofloxacin	3
+pneumonia	prednisone	3
+pneumonia	treprostinil	3
+pneumonia infection	cefotaxime	3
+pneumonia pharyngitis fever	cefaclor	3
+pneumonia sinusitis	amoxicillin	3
+pneumonia sinusitis	clavulanate	3
+psoriasis	antipruritic	3
+psoriasis	borate	3
+psoriasis	sulfide	3
+psoriasis itching discomfort	miconazole	3
+rash	acetylcholine	3
+rash	antimony	3
+rash	borate	3
+rash	cadmium	3
+rash	chamomile	3
+rash	garlic	3
+rash	heptahydrate	3
+rash	iodine	3
+rash	skatole	3
+rash	vitamin	3
+rash	whole	3
+reflux	ipecac	3
+reflux heartburn ulcer	esomeprazole	3
+reflux heartburn ulcer	rabeprazole	3
+rhinitis	cyanocobalamin	3
+rhinitis	epinephrine	3
+rhinitis	ferrosoferric	3
+rhinitis	flunisolide	3
+rhinitis	ginger	3
+rhinitis	iodine	3
+rhinitis	phosphoric	3
+rhinitis	zinc	3
+rhinitis infection	flunisolide	3
+runny nose	alfalfa	3
+runny nose	aloe	3
+runny nose	austria	3
+runny nose	barium	3
+runny nose	borate	3
+runny nose	chamomile	3
+runny nose	dextromethophan	3
+runny nose	garlic	3
+runny nose	mercury	3
+runny nose	naphthalene	3
+runny nose	nutmeg	3
+runny nose	saccharin	3
+seizures	nicotine	3
+sinusitis	dextromethorphan	3
+sinusitis	histamine	3
+sinusitis	sulfide	3
+sinusitis	wash	3
+sinusitis allergies congestion	wash	3
+sore throat	ammonium	3
+sore throat	ascorbic	3
+sore throat	benzalkonium	3
+sore throat	chamomile	3
+sore throat	cortisone	3
+sore throat	dextromethophan	3
+sore throat	dyclonine	3
+sore throat	graphite	3
+sore throat	herpesvirus	3
+sore throat	levothyroxine	3
+sore throat	mercurous	3
+sore throat	nitric	3
+sore throat	throat	3
+spasm	auvi	3
+spasms	antimony	3
+spasms	graphite	3
+spasms	nitroglycerin	3
+spasms	strychnine	3
+stomach pain	acetic	3
+stomach pain	ascorbic	3
+stomach pain	cysteine	3
+stomach pain	ginkgo	3
+stomach pain	onion	3
+stomach pain	sulfide	3
+stuffy nose	ammonium	3
+stuffy nose	ferrosoferric	3
+sunburn	graphite	3
+sunburn	isopropyl	3
+sunburn	kerosene	3
+sunburn	levomenthol	3
+sunburn	padimate	3
+sunburn	salicylic	3
+sunburn	sport	3
+sunburn cold	dimethicone	3
+sunburn cold	homosalate	3
+sunburn rash	avobenzone	3
+sunburn rash	octisalate	3
+sunburn rash	octocrylene	3
+toothache	benzalkonium	3
+toothache	ferrosoferric	3
+toothache	gold	3
+toothache	hydrofluoric	3
+toothache	menthol	3
+ulcer	nizatidine	3
+ulcer heartburn	nizatidine	3
+urticaria	auvi	3
+vertigo	ambergris	3
+vertigo	ipecac	3
+vertigo	quinine	3
+vomiting	antimony	3
+vomiting	austria	3
+vomiting	auvi	3
+vomiting	capsicum	3
+vomiting	ferrosoferric	3
+vomiting	ginkgo	3
+vomiting	gold	3
+vomiting	herpesvirus	3
+vomiting	nutmeg	3
+vomiting	pancreas	3
+vomiting	sulfasalazine	3
+vomiting bloating nausea	bismuth	3
+vomiting bloating nausea	dichromate	3
+vomiting bloating nausea	podophyllum	3
+vomiting diarrhea cramps	auvi	3
+wheezing	auvi	3
+wheezing	cupric	3
+wheezing	iodine	3
+wheezing	iron	3
+wheezing	lung	3
+wheezing	racepinephrine	3
+wheezing congestion	antimony	3

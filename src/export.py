@@ -17,9 +17,10 @@ from openpyxl.worksheet.formula import ArrayFormula
 
 sys.path.insert(0, os.path.dirname(__file__))
 from model import EPS
+from vocab import NAME_ROOM
 
 C0 = 3            # first data column (C); column B holds live row labels
-RAW = 40          # how many characters of A1 are scanned
+RAW = 160         # how many characters of A1 are scanned
 FONT = 'Calibri'
 
 # --- styles ---------------------------------------------------------------
@@ -225,17 +226,23 @@ class Book:
             ws.cell(r, 13, f'=IF(L{r}="",0,CODE(L{r}))')
             ws.cell(r, 14, f'=IFERROR(MATCH(M{r},VocabCode,0),0)')
             # IF(...,1,0), not (N>0): Excel's MATCH does not treat TRUE as 1 (LibreOffice does)
-            ws.cell(r, 15, f'=IF(N{r}>0,1,0)' if i == 0 else f'=O{r - 1}+IF(N{r}>0,1,0)')
+            # '|' is the sheet's own mark. A typed '|' is not part of the symptom text.
+            keep = f'AND(N{r}>0,L{r}<>"|")'
+            ws.cell(r, 15, f'=IF({keep},1,0)' if i == 0 else f'=O{r - 1}+IF({keep},1,0)')
             for c in range(12, 16):
                 ws.cell(r, c).font = F_DATA
                 ws.cell(r, c).alignment = CENTER
         rl = r0 + RAW - 1
-        ws['C5'] = f'=MIN({P},O{rl})'
+        cap = max(0, P - NAME_ROOM) if '|' in self.chars else P
+        ws['C5'] = f'=MIN({cap},O{rl})'
         ws['C5'].font = F_DATA
         ws['C5'].alignment = Alignment(horizontal='left')
         # per-position table
         ws.cell(t0 - 2, 2, 'Sequence').font = F_BLOCK
-        ws.cell(t0 - 2, 3, '0 is "." (start). A predicted "." ends the name.').font = F_NOTE
+        note = ('0 is "." (start and end). "|" marks the end of the symptom text. '
+                'The drug-name letters come after that mark.') if '|' in self.chars else \
+               '0 is "." (start). A predicted "." ends the name.'
+        ws.cell(t0 - 2, 3, note).font = F_NOTE
         for j, h in enumerate(('typed', 'predicted', 'token', 'char', 'finished', 'source', 'label')):
             ws.cell(t0 - 1, 3 + j, h).font = F_HDR
         for p in range(P + 1):
@@ -250,9 +257,15 @@ class Book:
             else:
                 ws.cell(r, 3, f'=IF({p}<=$C$5,INDEX($N${r0}:$N${rl},MATCH({p},$O${r0}:$O${rl},0)),"")')
                 ws.cell(r, 4, f'=Logits!{A(self.argmax_row(p - 1), self.argmax_col(), absc=True)}')
-                ws.cell(r, 5, f'=IF({p}<=$C$5,C{r},D{r})')
-                ws.cell(r, 7, f'=OR(G{r - 1},E{r}=0)')
-                ws.cell(r, 8, f'=IF(G{r - 1},"",IF({p}<=$C$5,"you",IF(E{r}=0,"end","model")))')
+                if '|' in self.chars:
+                    bar = self.chars.index('|')
+                    ws.cell(r, 5, f'=IF({p}<=$C$5,C{r},IF({p}=$C$5+1,{bar},D{r}))')
+                    ws.cell(r, 7, f'=OR(G{r - 1},AND({p}>$C$5+1,E{r}=0))')
+                    ws.cell(r, 8, f'=IF(G{r - 1},"",IF({p}<=$C$5,"you",IF({p}=$C$5+1,"mark",IF(E{r}=0,"end","model"))))')
+                else:
+                    ws.cell(r, 5, f'=IF({p}<=$C$5,C{r},D{r})')
+                    ws.cell(r, 7, f'=OR(G{r - 1},E{r}=0)')
+                    ws.cell(r, 8, f'=IF(G{r - 1},"",IF({p}<=$C$5,"you",IF(E{r}=0,"end","model")))')
             ws.cell(r, 6, f'=INDEX(VocabChar,E{r}+1)')
             ws.cell(r, 9, f'={p}&"  "&F{r}')
             for c in range(3, 10):
@@ -529,7 +542,7 @@ class Book:
         P = self.P
         ws.sheet_view.showGridLines = False
         ws.sheet_properties.tabColor = '1F2328'
-        ws.column_dimensions['A'].width = 30
+        ws.column_dimensions['A'].width = 42
         for c in range(2, 2 + P):
             ws.column_dimensions[L(c)].width = 5.2
         ws.column_dimensions[L(2 + P)].width = 4
@@ -537,12 +550,12 @@ class Book:
         ws.row_dimensions[3].height = 46
         a1 = ws['A1']
         a1.value = default_prompt
-        a1.font = Font(name=FONT, size=26, bold=True, color=INK)
+        a1.font = Font(name=FONT, size=16, bold=True, color=INK)
         a1.fill = PatternFill('solid', fgColor='FFF8C5')
-        a1.alignment = Alignment(vertical='center', indent=1)
+        a1.alignment = Alignment(vertical='center', wrap_text=True, indent=1)
         thin = Side(style='medium', color='D4A72C')
         a1.border = Border(left=thin, right=thin, top=thin, bottom=thin)
-        ws['B1'] = '← type a few letters here and press Enter'
+        ws['B1'] = '← type symptoms here and press Enter'
         ws['B1'].font = Font(name=FONT, size=11, italic=True, color=GREY)
         ws['B1'].alignment = Alignment(vertical='center')
         ws['A3'] = 'the spreadsheet continues →'
@@ -559,7 +572,10 @@ class Book:
         for p in range(1, P + 1):
             c = 1 + p
             col = L(c)
-            cell = ws.cell(3, c, f'=IF(Tokens!$G${t0 + p},"",INDEX(VocabChar,Tokens!$E${t0 + p}+1))')
+            show = f'Tokens!$G${t0 + p}'
+            if '|' in self.chars:
+                show = f'OR({show},Tokens!$H${t0 + p}="you",Tokens!$H${t0 + p}="mark")'
+            cell = ws.cell(3, c, f'=IF({show},"",INDEX(VocabChar,Tokens!$E${t0 + p}+1))')
             cell.font = Font(name='Consolas', size=26, bold=True, color=INK)
             cell.alignment = CENTER
             cell.border = Border(left=box, right=box, top=box, bottom=box)
@@ -580,7 +596,7 @@ class Book:
         ws['A7'] = f'=PROPER({word})'
         ws['A7'].font = Font(name=FONT, size=22, bold=True, color='1A7F37')
         ws['A7'].alignment = Alignment(horizontal='right', vertical='center')
-        ws['B7'] = '← a drug-name suggestion from the formulas. Not a treatment.'
+        ws['B7'] = '← a drug-name spelling from those words. Not a diagnosis, a dose, or a treatment.'
         ws['B7'].font = Font(name=FONT, size=10, italic=True, color=GREY)
         ws['B7'].alignment = Alignment(vertical='center')
         counts = ','.join(self.param_names)
@@ -608,12 +624,13 @@ class Book:
         ws = self.sheet('How it works', '57606A')
         ws.column_dimensions['B'].width = 120
         note = self.meta.get('data_note') or 'Public drug names. Not a treatment recommendation.'
-        r = self.banner(ws, 'How it works', 'A tiny GPT-style transformer, trained on public drug names, '
-                        'copied into a spreadsheet.', 2)
+        r = self.banner(ws, 'How it works', 'A tiny GPT-style transformer. Symptom text goes in. '
+                        'A drug-name spelling comes out. The maths is spreadsheet formulas.', 2)
         lines = [
             ('Read the tabs left to right. That is the forward pass.', True),
-            ('Tokens: A1 is lowercased and cleaned. Position 0 is "." (start). Typed letters fill the next '
-             'positions; every later position takes the argmax from the row above it on the Logits tab.', False),
+            ('Tokens: A1 is lowercased and cleaned. Position 0 is "." (start). Symptom letters fill the next '
+             'positions. A "|" mark follows them. Later positions take the argmax from the Logits tab. '
+             'A predicted "." ends the drug name.', False),
             (f'Embeddings: INDEX pulls one row of {self.D} numbers per letter and adds one row per position.', False),
             ('Layer N Attention: LayerNorm, then Q, K and V with MMULT. Scores use SUMPRODUCT, only for '
              'earlier positions (that is the causal mask: the grey triangle). Softmax is EXP divided by a sum.',
@@ -627,7 +644,10 @@ class Book:
              'weights; everything in ACTIVATIONS is a formula.', False),
             ('', False),
             ('Training data: ' + note, False),
-            ('The sheet suggests a spelling from public drug names. It does not recommend a treatment.', False),
+            ('The symptom letters are embedded. That is the input encoding. The same stack then writes '
+             'the drug-name letters. There is no separate encoder sheet.', False),
+            ('The sheet suggests a spelling that public labels associate with those words. It does not '
+             'diagnose, give a dose, or recommend a treatment.', False),
             ('Inspired by Ishan Anand, "Spreadsheets are all you need": GPT-2 small implemented in Excel.',
              False),
         ]
@@ -642,7 +662,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--run', required=True)
     ap.add_argument('--out', required=True)
-    ap.add_argument('--prompt', default='amox')
+    ap.add_argument('--prompt', default='I have a headache')
     a = ap.parse_args()
     meta = json.load(open(f'{a.run}/meta.json'))
     sd = torch.load(f'{a.run}/model.pt', map_location='cpu')

@@ -1,20 +1,11 @@
-''               -> carbomine
-'amox'           -> amoxin
-'metf'           -> metfera
-'ator'           -> atoracillin
-'lisin'          -> lisinal
-'omep'           -> omeprostat
-'sertr'          -> sertral
-'gaba'           -> gabamine
-'losar'          -> losartan  (real)
-'acet'           -> acetyltrisol
-'ibu'            -> ibutrol
-'para'           -> paracaine  (real)
-'levo'           -> levomethanol
-'cipro'          -> ciprofloxacin  (real)
-'pred'           -> prednisol
-'warfa'          -> warfandine
-'fluox'          -> fluoxide
-'simva'          -> simvarel
-'met'            -> methylpropan
-'hydro'          -> hydroxycholic
+'i have a headache'              -> acetaminophen  (known name)
+'my head hurts'                  -> acetaminophen  (known name)
+'i have a fever'                 -> acetaminophen  (known name)
+'i have a cough'                 -> dextromethorphan  (known name)
+'i am coughing'                  -> dextromethorphan  (known name)
+'i have a headache and a fever'  -> acetaminophen  (known name)
+'i have a sore throat'           -> acetaminophen  (known name)
+'my throat is sore'              -> acetaminophen  (known name)
+'i have nausea'                  -> ondansetron  (known name)
+'i have heartburn'               -> omeprazole  (known name)
+'headache'                       -> acetaminophen  (known name)

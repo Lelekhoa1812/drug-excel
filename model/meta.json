@@ -1,19 +1,19 @@
 {
  "config": {
-  "vocab_size": 27,
-  "block_size": 21,
+  "vocab_size": 29,
+  "block_size": 64,
   "n_layer": 2,
   "n_head": 4,
   "d_model": 64,
   "d_mlp": 128
  },
- "best_step": 7250,
- "chars": "abcdefghijklmnopqrstuvwxyz",
- "val_loss": 2.168269395828247,
- "train_loss": 1.8701096773147583,
+ "best_step": 7500,
+ "chars": " abcdefghijklmnopqrstuvwxyz|",
+ "val_loss": 0.13614803819830779,
+ "train_loss": 0.1260864622876827,
  "args": {
-  "corpus": "data/drugs.txt",
-  "out": "runs/drug64",
+  "corpus": "data/pairs.tsv",
+  "out": "runs/symptom",
   "layers": 2,
   "heads": 4,
   "d": 64,
@@ -23,12 +23,14 @@
   "wd": 0.1,
   "bs": 128,
   "seed": 2,
-  "maxlen": 20,
+  "maxlen": 15,
   "dropout": 0.1,
-  "block": 21
+  "block": 64
  },
- "n_params": 71899,
- "data_note": "12022 public drug names from 1572542 source records. Not a treatment recommendation.",
- "n_train": 9618,
- "n_val": 1202
+ "n_params": 74909,
+ "data_note": "5111 symptom-keyword pairs from 265130 public label records. Label sentences were not stored. Not a diagnosis, a dose, or a treatment.",
+ "n_train": 1098,
+ "n_val": 511,
+ "n_test": 511,
+ "task": "symptom"
 }

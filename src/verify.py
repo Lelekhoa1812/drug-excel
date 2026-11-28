@@ -16,8 +16,15 @@ sys.path.insert(0, os.path.dirname(__file__))
 from reference import load, trace_prompt
 
 ROOT = Path(__file__).resolve().parents[1]
-# Short stems. Each one is typed into Prompt!A1 and recalculated.
-DEFAULT_PROMPTS = ['amox', 'metf', 'ator', 'lisin', 'ibu', 'gaba']
+# Symptom sentences. Each one is typed into Prompt!A1 and recalculated.
+DEFAULT_PROMPTS = [
+    'I have a headache',
+    'I have a fever',
+    'I have a cough',
+    'headache and fever',
+    'I have nausea',
+    'sore throat',
+]
 
 
 def cell_map(run, dest):
@@ -45,7 +52,7 @@ def recalculate(src, outdir):
          f'-env:UserInstallation={profile.resolve().as_uri()}',
          '--headless', '--norestore', '--nofirststartwizard',
          '--convert-to', 'xlsx', '--outdir', str(outdir), str(src)],
-        capture_output=True, text=True, timeout=180)
+        capture_output=True, text=True, timeout=600)
     if proc.returncode != 0:
         raise SystemExit(
             'LibreOffice could not recalculate the workbook.\n'
