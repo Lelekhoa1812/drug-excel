@@ -7,6 +7,7 @@ either the typed letter or the argmax of row t-1 of the logits. No VBA, no itera
 Also writes cellmap.json: where every tensor lives, so the verifiers can read it back.
 """
 import argparse, json, math, os, sys
+from pathlib import Path
 import torch
 from openpyxl import Workbook
 from openpyxl.formatting.rule import ColorScaleRule, FormulaRule
@@ -48,6 +49,32 @@ def diverging(ws, ref):
 def warm(ws, ref, color='F59E0B'):
     ws.conditional_formatting.add(ref, ColorScaleRule(
         start_type='num', start_value=0, start_color='FFFFFF', end_type='num', end_value=1, end_color=color))
+
+def search_index():
+    """Phrase and the three most common generic names. Sentences are not stored."""
+    path = Path(__file__).resolve().parents[1] / 'data' / 'pairs.tsv'
+    if not path.exists():
+        return []
+    grouped = {}
+    for line in path.read_text().splitlines():
+        parts = line.split('\t')
+        if len(parts) != 3:
+            continue
+        phrase, name, count = parts
+        grouped.setdefault(phrase, []).append((int(count), name))
+    rows = []
+    for phrase, items in grouped.items():
+        items.sort(key=lambda item: (-item[0], item[1]))
+        names = []
+        for _count, name in items:
+            if name not in names:
+                names.append(name)
+            if len(names) == 3:
+                break
+        rows.append((phrase, names + [''] * (3 - len(names))))
+    rows.sort(key=lambda row: (-len(row[0]), row[0]))
+    return rows
+
 
 def A(r, c, absr=False, absc=False):
     return f"{'$' if absc else ''}{L(c)}{'$' if absr else ''}{r}"
@@ -539,33 +566,37 @@ class Book:
         ws.freeze_panes = 'C3'
 
     def sheet_front(self, ws, default_prompt):
+        """Search screen. The letter grid stays on this sheet so the formulas still run, but it is hidden."""
         P = self.P
+        ink, muted, panel = '0B0C0C', '484949', 'F4F8FB'
+        paper = PatternFill('solid', fgColor='FFFFFF')
+        band = PatternFill('solid', fgColor=panel)
         ws.sheet_view.showGridLines = False
-        ws.sheet_properties.tabColor = '1F2328'
-        ws.column_dimensions['A'].width = 42
-        for c in range(2, 2 + P):
-            ws.column_dimensions[L(c)].width = 5.2
-        ws.column_dimensions[L(2 + P)].width = 4
-        ws.row_dimensions[1].height = 42
-        ws.row_dimensions[3].height = 46
+        ws.sheet_view.zoomScale = 130
+        ws.sheet_properties.tabColor = '0B0C0C'
+        ws.page_setup.orientation = 'portrait'
+        ws.page_setup.fitToPage = True
+        ws.page_setup.fitToWidth = 1
+        ws.page_setup.fitToHeight = 1
+        ws.print_area = 'A1:A18'
+        ws.sheet_view.view = 'normal'
+        ws.column_dimensions['A'].width = 78
+        for c in range(2, 3 + P):
+            ws.column_dimensions[L(c)].width = 4.2
+            ws.column_dimensions[L(c)].hidden = True
+        ws.row_dimensions[1].height = 64
         a1 = ws['A1']
         a1.value = default_prompt
-        a1.font = Font(name=FONT, size=16, bold=True, color=INK)
-        a1.fill = PatternFill('solid', fgColor='FFF8C5')
+        a1.font = Font(name=FONT, size=20, color=ink)
+        a1.fill = paper
         a1.alignment = Alignment(vertical='center', wrap_text=True, indent=1)
-        thin = Side(style='medium', color='D4A72C')
-        a1.border = Border(left=thin, right=thin, top=thin, bottom=thin)
-        ws['B1'] = '← type symptoms here and press Enter'
-        ws['B1'].font = Font(name=FONT, size=11, italic=True, color=GREY)
-        ws['B1'].alignment = Alignment(vertical='center')
-        ws['A3'] = 'the spreadsheet continues →'
-        ws['A3'].font = Font(name=FONT, size=11, color=GREY)
-        ws['A3'].alignment = Alignment(horizontal='right', vertical='center')
-        ws['A4'] = 'who wrote it'
-        ws['A5'] = 'how sure (top probability)'
-        for a in ('A4', 'A5'):
-            ws[a].font = Font(name=FONT, size=8, color=FAINT)
-            ws[a].alignment = Alignment(horizontal='right')
+        rule = Side(style='medium', color=ink)
+        a1.border = Border(bottom=rule)
+        ws['A2'] = 'Type a symptom sentence, then press Enter.'
+        ws['A2'].font = Font(name=FONT, size=12, color=muted)
+        ws['A2'].alignment = Alignment(vertical='center', indent=1)
+        ws.row_dimensions[2].height = 22
+        # Hidden letter chain. A7 still joins these cells.
         box = Side(style='thin', color='D0D7DE')
         t0 = self.tok_row
         pr, tc = self.top_prob
@@ -576,56 +607,97 @@ class Book:
             if '|' in self.chars:
                 show = f'OR({show},Tokens!$H${t0 + p}="you",Tokens!$H${t0 + p}="mark")'
             cell = ws.cell(3, c, f'=IF({show},"",INDEX(VocabChar,Tokens!$E${t0 + p}+1))')
-            cell.font = Font(name='Consolas', size=26, bold=True, color=INK)
+            cell.font = Font(name='Consolas', size=14, color=ink)
             cell.alignment = CENTER
             cell.border = Border(left=box, right=box, top=box, bottom=box)
             src = ws.cell(4, c, f'=Tokens!$H${t0 + p}')
-            src.font = Font(name=FONT, size=7, color=FAINT)
-            src.alignment = CENTER
+            src.font = Font(name=FONT, size=8, color=muted)
             conf = ws.cell(5, c, f'=IF({col}$4="model",{q("Logits")}!${L(tc)}${pr + p - 1},"")')
-            conf.font = Font(name=FONT, size=7, color=FAINT)
+            conf.font = Font(name=FONT, size=8, color=muted)
             conf.number_format = '0%'
-            conf.alignment = CENTER
-        out = rng(3, 2, 3, 1 + P)
-        ws.conditional_formatting.add(out, FormulaRule(formula=['B$4="model"'], stopIfTrue=True,
-                                      font=Font(color='1A7F37', bold=True), fill=PatternFill('solid', fgColor='DAFBE1')))
-        ws.conditional_formatting.add(out, FormulaRule(formula=['B$4="you"'], stopIfTrue=True,
-                                      font=Font(color='57606A', bold=True), fill=PatternFill('solid', fgColor='F6F8FA')))
-        ws.row_dimensions[7].height = 34
+        for r in (3, 4):
+            ws.row_dimensions[r].hidden = True
+        ws.row_dimensions[5].height = 28
+        ws.row_dimensions[6].height = 22
+        ws['A6'] = 'Name spelling'
+        ws['A6'].font = Font(name=FONT, size=12, color=muted)
+        ws['A6'].alignment = Alignment(vertical='center', indent=1)
         word = '&'.join(L(1 + p) + '3' for p in range(1, P + 1))
+        ws.row_dimensions[7].height = 58
         ws['A7'] = f'=PROPER({word})'
-        ws['A7'].font = Font(name=FONT, size=22, bold=True, color='1A7F37')
-        ws['A7'].alignment = Alignment(horizontal='right', vertical='center')
-        ws['B7'] = '← a drug-name spelling from those words. Not a diagnosis, a dose, or a treatment.'
-        ws['B7'].font = Font(name=FONT, size=10, italic=True, color=GREY)
-        ws['B7'].alignment = Alignment(vertical='center')
+        ws['A7'].font = Font(name=FONT, size=28, bold=True, color=ink)
+        ws['A7'].alignment = Alignment(vertical='center', wrap_text=True, indent=1)
+        ws.row_dimensions[8].height = 40
+        ws['A8'] = 'A name spelling from public label keywords. Not a diagnosis, a dose, or a treatment.'
+        ws['A8'].font = Font(name=FONT, size=12, color=muted)
+        ws['A8'].fill = band
+        ws['A8'].alignment = Alignment(vertical='center', wrap_text=True, indent=1)
+        top = f'INDEX({q("Logits")}!${L(tc)}${pr}:${L(tc)}${pr + P - 1},Tokens!$C$5+2)'
+        ws.row_dimensions[9].height = 22
+        ws['A9'] = f'="First-letter confidence  "&IF(Tokens!$C$5<=0,"",TEXT({top},"0%"))'
+        ws['A9'].font = Font(name=FONT, size=12, color=muted)
+        ws['A9'].alignment = Alignment(vertical='center', indent=1)
+        self._search_list(ws, ink, muted)
         counts = ','.join(self.param_names)
-        ws['A10'] = f'=COUNT({counts})'
-        ws['A10'].number_format = '#,##0" parameters"'
-        ws['A10'].font = Font(name=FONT, size=12, bold=True, color=INK)
-        ws['A10'].alignment = Alignment(horizontal='right')
-        ws['B10'] = (f'{self.NL} layers · {self.H} attention heads · {self.D} numbers per letter · '
+        ws.row_dimensions[16].height = 22
+        ws['A16'] = f'=COUNT({counts})&" parameters"'
+        ws['A16'].font = Font(name=FONT, size=12, color=ink)
+        ws['A16'].alignment = Alignment(vertical='center', indent=1)
+        ws.row_dimensions[17].height = 20
+        ws['A17'] = (f'{self.NL} layers · {self.H} attention heads · {self.D} numbers per letter · '
                      f'{self.P}-letter context')
-        ws['B10'].font = Font(name=FONT, size=10, color=GREY)
-        ws['A11'] = 'no macros, no VBA'
-        ws['A11'].font = Font(name=FONT, size=12, bold=True, color=INK)
-        ws['A11'].alignment = Alignment(horizontal='right')
-        ws['B11'] = 'every number on the other tabs is a formula: INDEX, MMULT, SUMPRODUCT, EXP, MAX, MATCH'
-        ws['B11'].font = Font(name=FONT, size=10, color=GREY)
-        ws['A13'] = 'inspired by'
-        ws['A13'].font = Font(name=FONT, size=9, color=FAINT)
-        ws['A13'].alignment = Alignment(horizontal='right')
-        ws['B13'] = 'Ishan Anand, "Spreadsheets are all you need" (GPT-2 small running in Excel)'
-        ws['B13'].font = Font(name=FONT, size=9, color=GREY)
+        ws['A17'].font = Font(name=FONT, size=11, color=muted)
+        ws['A17'].alignment = Alignment(vertical='center', indent=1)
+        ws.row_dimensions[18].height = 20
+        ws['A18'] = 'No macros. The other tabs are the formulas: INDEX, MMULT, SUMPRODUCT, EXP, MAX, MATCH.'
+        ws['A18'].font = Font(name=FONT, size=11, color=muted)
+        ws['A18'].alignment = Alignment(vertical='center', indent=1)
         ws.sheet_view.selection[0].activeCell = 'A1'
         ws.sheet_view.selection[0].sqref = 'A1'
+        ws.freeze_panes = 'A3'
+
+    def _search_list(self, ws, ink, muted):
+        """Three names most often listed with the longest symptom phrase in the query."""
+        rows = search_index()
+        # Letter formulas occupy columns 2..P+1. Keep this list to the right of them.
+        c0 = self.P + 8
+        for offset, title in enumerate(('phrase', 'name 1', 'name 2', 'name 3', 'score')):
+            ws.cell(1, c0 + offset, title).font = Font(name=FONT, size=8, color=muted)
+        for i, (phrase, names) in enumerate(rows):
+            r = 2 + i
+            ws.cell(r, c0, phrase).font = Font(name=FONT, size=9, color=ink)
+            for j, name in enumerate(names):
+                ws.cell(r, c0 + 1 + j, name).font = Font(name=FONT, size=9, color=ink)
+            phrase_cell = f'{L(c0)}{r}'
+            ws.cell(r, c0 + 4, (
+                f'=IF({phrase_cell}="","",'
+                f'IF(ISNUMBER(SEARCH(" "&{phrase_cell}&" "," "&Tokens!$C$4&" ")),LEN({phrase_cell}),0))'
+            )).font = Font(name=FONT, size=9, color=muted)
+        for offset in range(5):
+            ws.column_dimensions[L(c0 + offset)].hidden = True
+        ws.row_dimensions[11].height = 24
+        ws['A11'] = 'Often listed with these words'
+        ws['A11'].font = Font(name=FONT, size=12, color=muted)
+        ws['A11'].alignment = Alignment(vertical='center', indent=1)
+        if not rows:
+            return
+        last = 1 + len(rows)
+        score = f'{L(c0 + 4)}2:{L(c0 + 4)}{last}'
+        for i, col in enumerate((c0 + 1, c0 + 2, c0 + 3)):
+            r = 12 + i
+            ws.row_dimensions[r].height = 26
+            names = f'{L(col)}2:{L(col)}{last}'
+            empty = '"No listed phrase in that sentence."' if i == 0 else '""'
+            ws.cell(r, 1, f'=IF(MAX({score})=0,{empty},PROPER(INDEX({names},MATCH(MAX({score}),{score},0))))')
+            ws.cell(r, 1).font = Font(name=FONT, size=18, color=ink)
+            ws.cell(r, 1).alignment = Alignment(vertical='center', indent=1)
 
     def sheet_about(self):
         ws = self.sheet('How it works', '57606A')
         ws.column_dimensions['B'].width = 120
         note = self.meta.get('data_note') or 'Public drug names. Not a treatment recommendation.'
-        r = self.banner(ws, 'How it works', 'A tiny GPT-style transformer. Symptom text goes in. '
-                        'A drug-name spelling comes out. The maths is spreadsheet formulas.', 2)
+        r = self.banner(ws, 'How it works', 'The Prompt tab is the search screen. Symptom text goes in. '
+                        'A drug-name spelling comes out. The other tabs are the formulas.', 2)
         lines = [
             ('Read the tabs left to right. That is the forward pass.', True),
             ('Tokens: A1 is lowercased and cleaned. Position 0 is "." (start). Symptom letters fill the next '

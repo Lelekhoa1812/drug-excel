@@ -128,7 +128,7 @@ def load_pairs(path):
 def split_pairs(rows, seed):
     """10% test and 10% val come from the long tail.
 
-    The three highest-count names for each phrase always stay in train.
+    The five highest-count names for each phrase always stay in train.
     Otherwise a random cut can hide the main association from the model.
     """
     rng = random.Random(seed)
@@ -139,8 +139,8 @@ def split_pairs(rows, seed):
     rest = []
     for group in grouped.values():
         group = sorted(group, key=lambda row: (-row[2], row[1]))
-        pinned.extend(group[:3])
-        rest.extend(group[3:])
+        pinned.extend(group[:5])
+        rest.extend(group[5:])
     rng.shuffle(rest)
     n_test = min(max(1, len(rows) // 10), len(rest) // 2 or 1)
     n_val = min(max(1, len(rows) // 10), max(0, len(rest) - n_test))

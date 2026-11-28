@@ -2,19 +2,19 @@
  "config": {
   "vocab_size": 29,
   "block_size": 64,
-  "n_layer": 2,
+  "n_layer": 3,
   "n_head": 4,
   "d_model": 64,
   "d_mlp": 128
  },
- "best_step": 7500,
+ "best_step": 7750,
  "chars": " abcdefghijklmnopqrstuvwxyz|",
- "val_loss": 0.13614803819830779,
- "train_loss": 0.1260864622876827,
+ "val_loss": 0.16243757202844844,
+ "train_loss": 0.14823571630271085,
  "args": {
   "corpus": "data/pairs.tsv",
-  "out": "runs/symptom",
-  "layers": 2,
+  "out": "runs/search3",
+  "layers": 3,
   "heads": 4,
   "d": 64,
   "mlp": 128,
@@ -27,9 +27,9 @@
   "dropout": 0.1,
   "block": 64
  },
- "n_params": 74909,
+ "n_params": 108381,
  "data_note": "5111 symptom-keyword pairs from 265130 public label records. Label sentences were not stored. Not a diagnosis, a dose, or a treatment.",
- "n_train": 1098,
+ "n_train": 1421,
  "n_val": 511,
  "n_test": 511,
  "task": "symptom"

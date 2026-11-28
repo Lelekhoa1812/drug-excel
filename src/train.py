@@ -99,8 +99,8 @@ def train_pairs(a):
     vocab = Vocab(chars)
     train_rows, val, test = split_pairs(rows, a.seed)
     # The long tail of a symptom contains dozens of names. Training on all of
-    # them makes the argmax spell a rare name. Keep the three most common.
-    keep = dominant_names(train_rows, 3)
+    # them makes the argmax spell a rare name. Keep the five most common.
+    keep = dominant_names(train_rows, 5)
     train_rows = [row for row in train_rows if row[1] in keep[row[0]]]
     # Each phrase-name pair is unique, so a held-out pair is never one of the
     # three training names. Score a slice of the training sequences instead.

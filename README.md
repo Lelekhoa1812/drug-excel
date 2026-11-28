@@ -3,8 +3,9 @@
 A tiny GPT that runs entirely on spreadsheet formulas.
 
 Download `llm.xlsx`, type a symptom sentence in `Prompt!A1`, press Enter, and the sheet
-writes a drug-name spelling. No VBA, no macros, no add-ins: just INDEX, MMULT, SUMPRODUCT,
-EXP, MAX and MATCH.
+writes a drug-name spelling. The same screen lists the three names most often
+paired with the longest matching phrase, plus the confidence of the first letter.
+No VBA, no macros, no add-ins: just INDEX, MMULT, SUMPRODUCT, EXP, MAX and MATCH.
 
 The spelling is a generic name that public labels associate with those words.
 It is not a diagnosis, a dose, or a treatment.
@@ -20,10 +21,10 @@ If Excel opens it in Protected View, click **Enable Editing** so it recalculates
 
 | | |
 |---|---|
-| Model | character-level transformer: 2 layers, 4 attention heads, 64 numbers per letter, 64-letter context |
-| Parameters | 74,909, every one of them a cell in the workbook |
-| Training data | 5,111 keyword-and-name pairs from 265,130 public label records |
-| Workbook | 9 tabs. Symptom letters are embedded. The same stack then writes the drug-name letters. |
+| Model | character-level transformer: 3 layers, 4 attention heads, 64 numbers per letter, 64-letter context |
+| Parameters | 108,381, every one of them a cell in the workbook |
+| Training data | 5,111 keyword-and-name pairs from 265,130 public label records. Each phrase trains its five most common names. |
+| Workbook | 11 tabs. Symptom letters are embedded. The same stack then writes the drug-name letters. |
 
 Read the tabs left to right; that's the forward pass. There is one row per position and one column
 per number. Position t only reads rows at or before t, so the whole model is unrolled down the
@@ -34,11 +35,11 @@ The drug-name letters come after that mark. A predicted `.` ends the name.
 
 | Tab | What it does |
 |---|---|
-| **Prompt** | Type symptoms here. The drug-name letters show in green. |
+| **Prompt** | The search screen. Type symptoms here. The name spelling, the confidence, and three listed names appear in column A. |
 | **Tokens** | Cleans the prompt and turns letters into numbers. The `|` mark is inserted after your text. |
 | **Embeddings** | `INDEX` looks up 64 numbers per letter, plus 64 for its position. |
-| **Layer 1 / 2 Attention** | LayerNorm, then queries, keys and values with `MMULT`. Scores use `SUMPRODUCT`; the grey triangle is the causal mask; softmax is `EXP` over a sum. |
-| **Layer 1 / 2 MLP** | `MMULT` up to 128 numbers, ReLU as `MAX(0, x)`, `MMULT` back down. |
+| **Layer 1 / 2 / 3 Attention** | LayerNorm, then queries, keys and values with `MMULT`. Scores use `SUMPRODUCT`; the grey triangle is the causal mask; softmax is `EXP` over a sum. |
+| **Layer 1 / 2 / 3 MLP** | `MMULT` up to 128 numbers, ReLU as `MAX(0, x)`, `MMULT` back down. |
 | **Logits** | A score for every possible next letter; `MATCH(MAX(...))` picks the winner. |
 | **How it works** | The same explanation, inside the workbook. |
 
@@ -56,9 +57,9 @@ Build the name list, the symptom pairs, and the spreadsheet:
 ```bash
 python src/corpus.py
 python src/symptoms.py
-python src/train.py --corpus data/pairs.tsv --out runs/symptom --layers 2 --heads 4 --d 64 --mlp 128 --steps 8000 --dropout 0.1 --wd 0.1 --seed 2 --block 64
-python src/export.py --run runs/symptom --out llm.xlsx --prompt "I have a headache"
-python src/eval.py --run runs/symptom --corpus data/pairs.tsv
+python src/train.py --corpus data/pairs.tsv --out runs/search3 --layers 3 --heads 4 --d 64 --mlp 128 --steps 8000 --dropout 0.1 --wd 0.1 --seed 2 --block 64
+python src/export.py --run runs/search3 --out llm.xlsx --prompt "I have a headache"
+python src/eval.py --run runs/search3 --corpus data/pairs.tsv
 ```
 
 Training takes a few minutes on a CPU.
@@ -66,7 +67,8 @@ Training takes a few minutes on a CPU.
 Label sentences are not stored.
 `src/eval.py` checks name-letter accuracy, whether the spelling is a name paired with those words,
 empty output, invalid letters, and dinosaur residue.
-On the held-out pairs the spelling matched an associated name 97.7% of the time.
+On the held-out pairs the spelling matched an associated name on every pair (511 of 511).
+Next-letter accuracy on the name was 61.7%.
 All 10 demo sentences landed in the three most common names for that phrase.
 
 ## Files

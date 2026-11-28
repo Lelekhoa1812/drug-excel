@@ -4,10 +4,10 @@
  "block": 64,
  "n_train": 4089,
  "n_test": 511,
- "test_next_char_accuracy": 0.5373480023161552,
- "test_loss": 2.9655848961507796,
- "test_hit_at_1": 0.9765166340508806,
- "test_majority_match": 0.6712328767123288,
+ "test_next_char_accuracy": 0.6174548250672818,
+ "test_loss": 2.5246160945793816,
+ "test_hit_at_1": 1.0,
+ "test_majority_match": 0.6790606653620352,
  "test_empty_rate": 0.0,
  "test_invalid_rate": 0.0,
  "test_residue_hits": 0,
@@ -125,6 +125,6 @@
    "ok": true
   }
  ],
- "train_loss_recorded": 0.1260864622876827,
- "val_loss_recorded": 0.13614803819830779
+ "train_loss_recorded": 0.14823571630271085,
+ "val_loss_recorded": 0.16243757202844844
 }
