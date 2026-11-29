@@ -3,7 +3,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from pairs import BIGRAMS, forms_for, symptom_cap, user_prompt
+from pairs import BIGRAMS, forms_for, shared_leader_sentences, symptom_cap, user_prompt
 from symptoms import EXCLUDED, scan_text
 from vocab import NAME_ROOM, Vocab, greedy
 
@@ -44,6 +44,28 @@ def test_forms_are_short_templates():
     throat = user_prompt('sore throat')
     assert throat == 'my throat is sore' or 'i have a sore throat' in forms_for('sore throat')
     assert ('sore', 'throat') in BIGRAMS
+
+
+def test_shared_leader_joins_headache_and_fever():
+    rows = [
+        ('headache', 'acetaminophen', 2605),
+        ('headache', 'ibuprofen', 752),
+        ('fever', 'acetaminophen', 2264),
+        ('fever', 'ibuprofen', 779),
+        ('cough', 'dextromethorphan', 1867),
+        ('nausea', 'ondansetron', 219),
+    ]
+    found = {(text, name) for text, name, _count in shared_leader_sentences(rows)}
+    assert ('headache and fever', 'acetaminophen') in found
+    assert ('i have a headache and a fever', 'acetaminophen') in found
+    assert not any('cough' in text and 'nausea' in text for text, _name in found)
+    assert all(len(text) <= symptom_cap(96) for text, _name in found)
+    rows.append(('fever chills headache', 'herpesvirus', 9000))
+    rows.append(('chest congestion', 'sulfide', 23))
+    rows.append(('ear pain', 'sulfide', 7))
+    again = {text for text, _name, _count in shared_leader_sentences(rows)}
+    assert not any('chills' in text for text in again)
+    assert not any('sulfide' == name for _text, name, _count in shared_leader_sentences(rows))
 
 
 def test_excluded_not_empty():

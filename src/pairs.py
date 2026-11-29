@@ -90,6 +90,56 @@ def user_prompt(phrase):
     return forms[-1] if forms else phrase
 
 
+def _noun(phrase):
+    if ' ' in phrase:
+        return f'a {phrase}'
+    return f'{_article(phrase)} {phrase}'
+
+
+def shared_leader_sentences(rows, per_name=6):
+    """Join two listed symptoms that already share the same leading name.
+
+    The sentence is a template. It is not a copied label. Phrases that share
+    a word are skipped. The count is one eighth of the smaller count, so the
+    single symptom stays stronger.
+    """
+    curated = set(PARAPHRASE) | {' '.join(pair) for pair in BIGRAMS}
+    counts = {}
+    for phrase, name, count in rows:
+        if phrase not in curated:
+            continue
+        bucket = counts.setdefault(phrase, {})
+        bucket[name] = bucket.get(name, 0) + count
+    leaders = {}
+    for phrase, counter in counts.items():
+        ranked = sorted(counter.items(), key=lambda item: (-item[1], item[0]))
+        name, count = ranked[0]
+        if count < 80:
+            continue
+        leaders.setdefault(name, []).append((count, phrase))
+    out = []
+    seen = set()
+    cap = symptom_cap(96)
+    for name in sorted(leaders):
+        chosen = sorted(leaders[name], key=lambda item: (-item[0], item[1]))[:per_name]
+        for i in range(len(chosen)):
+            for j in range(i + 1, len(chosen)):
+                c1, left = chosen[i]
+                c2, right = chosen[j]
+                if set(left.split()) & set(right.split()):
+                    continue
+                texts = (
+                    f'{left} and {right}',
+                    f'i have {_noun(left)} and {_noun(right)}',
+                )
+                for text in texts:
+                    if text in seen or len(text) > cap:
+                        continue
+                    seen.add(text)
+                    out.append((text, name, max(3, min(c1, c2) // 8)))
+    return out
+
+
 def sequence(vocab, text, name, block):
     """Token ids: start, symptom letters, '|', drug-name letters, end.
 

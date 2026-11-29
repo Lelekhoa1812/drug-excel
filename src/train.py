@@ -4,7 +4,7 @@ import torch.nn.functional as F
 sys.path.insert(0, os.path.dirname(__file__))
 from model import Config, TinyGPT
 from names import split_names
-from pairs import forms_for, load_pairs, reps_for, sequence, split_pairs, user_prompt
+from pairs import forms_for, load_pairs, reps_for, sequence, shared_leader_sentences, split_pairs, user_prompt
 from vocab import Vocab, greedy
 
 # Letter stems. Used only when the corpus is a name list.
@@ -50,6 +50,11 @@ def expand_train(rows, seed, limit=250000):
                 continue
             for _ in range(copies):
                 extra.append((form, name))
+    for sentence, name, count in shared_leader_sentences(rows):
+        base.append((sentence, name))
+        copies = reps_for(count)
+        for _ in range(copies - 1):
+            extra.append((sentence, name))
     rng.shuffle(extra)
     room = max(0, limit - len(base))
     return base + extra[:room]
