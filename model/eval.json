@@ -4,10 +4,10 @@
  "block": 96,
  "n_train": 4089,
  "n_test": 511,
- "test_next_char_accuracy": 0.6195693963860054,
- "test_loss": 2.8801452125443747,
+ "test_next_char_accuracy": 0.6251441753171857,
+ "test_loss": 2.876514758388614,
  "test_hit_at_1": 1.0,
- "test_majority_match": 0.6477495107632094,
+ "test_majority_match": 0.7553816046966731,
  "test_empty_rate": 0.0,
  "test_invalid_rate": 0.0,
  "test_residue_hits": 0,
@@ -105,7 +105,7 @@
   {
    "prompt": "i have a sore throat",
    "phrase": "sore throat",
-   "text": "dextromethorphan",
+   "text": "acetaminophen",
    "top3": [
     "acetaminophen",
     "dextromethorphan",
@@ -116,7 +116,7 @@
   {
    "prompt": "my throat is sore",
    "phrase": "sore throat",
-   "text": "acetaminophen",
+   "text": "dextromethorphan",
    "top3": [
     "acetaminophen",
     "dextromethorphan",
@@ -180,6 +180,6 @@
    "ok": true
   }
  ],
- "train_loss_recorded": 0.10932247753223048,
- "val_loss_recorded": 0.13946197932584556
+ "train_loss_recorded": 0.10954005554891794,
+ "val_loss_recorded": 0.1398578373319071
 }
