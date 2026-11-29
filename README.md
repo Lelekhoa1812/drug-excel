@@ -10,10 +10,11 @@ No VBA, no macros, no add-ins: just INDEX, MMULT, SUMPRODUCT, EXP, MAX and MATCH
 The spelling is a generic name that public labels associate with those words.
 It is not a diagnosis, a dose, or a treatment.
 
-    I have a headache  -> Acetaminophen
-    I have a cough     -> Dextromethorphan
-    I have nausea      -> Ondansetron
-    I have heartburn   -> Omeprazole
+    I have a headache       -> Acetaminophen
+    headache and fever     -> Acetaminophen
+    I have a cough          -> Dextromethorphan
+    I have nausea           -> Ondansetron
+    I have heartburn        -> Omeprazole
 
 If Excel opens it in Protected View, click **Enable Editing** so it recalculates.
 
@@ -21,8 +22,8 @@ If Excel opens it in Protected View, click **Enable Editing** so it recalculates
 
 | | |
 |---|---|
-| Model | character-level transformer: 6 layers, 4 attention heads, 256 numbers per letter, 64-letter context |
-| Parameters | 4,770,333, every one of them a cell in the workbook |
+| Model | character-level transformer: 6 layers, 4 attention heads, 256 numbers per letter, 96-letter context |
+| Parameters | 4,778,525, every one of them a cell in the workbook |
 | Training data | 5,111 keyword-and-name pairs from 265,130 public label records. Each phrase trains its five most common names. |
 | Workbook | 19 tabs. Symptom letters are embedded. The same stack then writes the drug-name letters. |
 
@@ -57,19 +58,20 @@ Build the name list, the symptom pairs, and the spreadsheet:
 ```bash
 python src/corpus.py
 python src/symptoms.py
-python src/train.py --corpus data/pairs.tsv --out runs/wide5m --layers 6 --heads 4 --d 256 --mlp 1024 --steps 8000 --lr 1e-3 --dropout 0.15 --wd 0.1 --seed 2 --block 64 --warmup 500
-python src/export.py --run runs/wide5m --out llm.xlsx --prompt "I have a headache"
-python src/eval.py --run runs/wide5m --corpus data/pairs.tsv
+python src/train.py --corpus data/pairs.tsv --out runs/wide96 --layers 6 --heads 4 --d 256 --mlp 1024 --steps 8000 --lr 1e-3 --dropout 0.15 --wd 0.1 --seed 2 --block 96 --warmup 500
+python src/export.py --run runs/wide96 --out llm.xlsx --prompt "I have a headache"
+python src/eval.py --run runs/wide96 --corpus data/pairs.tsv
 ```
 
-Training the wide model takes about 40 minutes on a CPU.
+Training this model takes about 53 minutes on a CPU.
 `data/pairs.tsv` stores a keyword phrase, a generic name, and a count.
 Label sentences are not stored.
+Two listed symptoms that already share a leading name also train a short conjunction, such as "headache and fever".
 `src/eval.py` checks name-letter accuracy, whether the spelling is a name paired with those words,
 empty output, invalid letters, and dinosaur residue.
 On the held-out pairs the spelling matched an associated name on every pair (511 of 511).
-Next-letter accuracy on the name was 61.6%.
-All 12 demo sentences landed in the three most common names for that phrase.
+Next-letter accuracy on the name was 62.0%.
+All 15 demo sentences landed in the three most common names for that phrase.
 
 ## Files
 

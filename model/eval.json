@@ -1,17 +1,17 @@
 {
  "task": "symptom text to a drug-name spelling. Not a diagnosis, a dose, or a treatment.",
  "seed": 2,
- "block": 64,
+ "block": 96,
  "n_train": 4089,
  "n_test": 511,
- "test_next_char_accuracy": 0.6164936562860438,
- "test_loss": 2.9364065202245655,
+ "test_next_char_accuracy": 0.6195693963860054,
+ "test_loss": 2.8801452125443747,
  "test_hit_at_1": 1.0,
- "test_majority_match": 0.6223091976516634,
+ "test_majority_match": 0.6477495107632094,
  "test_empty_rate": 0.0,
  "test_invalid_rate": 0.0,
  "test_residue_hits": 0,
- "demo_n": 12,
+ "demo_n": 15,
  "demo_top3_hit": 1.0,
  "demos": [
   {
@@ -105,7 +105,7 @@
   {
    "prompt": "i have a sore throat",
    "phrase": "sore throat",
-   "text": "acetaminophen",
+   "text": "dextromethorphan",
    "top3": [
     "acetaminophen",
     "dextromethorphan",
@@ -145,8 +145,41 @@
     "guaifenesin"
    ],
    "ok": true
+  },
+  {
+   "prompt": "headache and fever",
+   "phrase": "headache",
+   "text": "acetaminophen",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "phenylephrine"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "i have a headache and a fever",
+   "phrase": "headache",
+   "text": "acetaminophen",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "phenylephrine"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "cough and runny nose",
+   "phrase": "cough",
+   "text": "dextromethorphan",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "guaifenesin"
+   ],
+   "ok": true
   }
  ],
- "train_loss_recorded": 0.11239686761291241,
- "val_loss_recorded": 0.13942175680967298
+ "train_loss_recorded": 0.10932247753223048,
+ "val_loss_recorded": 0.13946197932584556
 }
