@@ -1,4 +1,4 @@
-# excelllm
+# drug-excel
 
 A tiny GPT that runs entirely on spreadsheet formulas.
 
