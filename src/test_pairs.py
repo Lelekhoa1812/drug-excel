@@ -3,6 +3,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
+from eval import DEMOS
 from pairs import BIGRAMS, forms_for, shared_leader_sentences, symptom_cap, user_prompt
 from symptoms import EXCLUDED, scan_text
 from vocab import NAME_ROOM, Vocab, greedy
@@ -66,6 +67,17 @@ def test_shared_leader_joins_headache_and_fever():
     again = {text for text, _name, _count in shared_leader_sentences(rows)}
     assert not any('chills' in text for text in again)
     assert not any('sulfide' == name for _text, name, _count in shared_leader_sentences(rows))
+
+
+def test_multi_symptom_demos_are_scored():
+    prompts = {prompt for prompt, _phrase in DEMOS}
+    assert 'headache and fever' in prompts
+    assert 'i have a headache and a fever' in prompts
+    assert 'cough and runny nose' in prompts
+    long = 'i have a headache my head hurts i have a bad headache'
+    assert long in prompts
+    assert len(long) > symptom_cap(64)
+    assert len(long) <= symptom_cap(96)
 
 
 def test_excluded_not_empty():

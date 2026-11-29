@@ -41,6 +41,9 @@ DEMOS = (
     ('my throat is sore', 'sore throat'),
     ('i have a headache my head hurts i have a bad headache', 'headache'),
     ('i have a cough i am coughing', 'cough'),
+    ('headache and fever', 'headache'),
+    ('i have a headache and a fever', 'headache'),
+    ('cough and runny nose', 'cough'),
 )
 
 def is_residue(text):
@@ -255,6 +258,9 @@ def eval_pairs(a, model, vocab, meta):
         failures.append(f'hit@1 {report["test_hit_at_1"]:.3f} is below 0.15')
     if report['demo_top3_hit'] < 0.8:
         failures.append(f'demo top-3 hit {report["demo_top3_hit"]:.3f} is below 0.80')
+    for row in demos:
+        if ' and ' in row['prompt'] and not row['ok']:
+            failures.append(f'multi-symptom demo missed: {row["prompt"]} -> {row["text"]}')
     if report['test_empty_rate'] > 0.02:
         failures.append(f'empty rate {report["test_empty_rate"]:.3f} is above 0.02')
     if report['test_invalid_rate'] > 0.01:
