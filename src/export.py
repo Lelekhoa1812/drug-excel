@@ -18,6 +18,7 @@ from openpyxl.worksheet.formula import ArrayFormula
 
 sys.path.insert(0, os.path.dirname(__file__))
 from model import EPS
+from share import compact_workbook
 from vocab import NAME_ROOM
 
 C0 = 3            # first data column (C); column B holds live row labels
@@ -763,6 +764,9 @@ def main():
         b = b2
         b.build(a.prompt)
     b.wb.save(a.out)
+    folded = compact_workbook(a.out, a.out + '.shared')
+    os.replace(a.out + '.shared', a.out)
+    print('shared formulas', folded)
     b.map['chars'] = b.chars
     b.map['param_names'] = b.param_names
     json.dump(b.map, open(os.path.splitext(a.out)[0] + '.cellmap.json', 'w'))
