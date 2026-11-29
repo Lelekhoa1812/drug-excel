@@ -286,9 +286,11 @@ class Book:
                 ws.cell(r, 4, f'=Logits!{A(self.argmax_row(p - 1), self.argmax_col(), absc=True)}')
                 if '|' in self.chars:
                     bar = self.chars.index('|')
+                    # A predicted '|' is the end of the name, same as a predicted '.'.
+                    done = f'OR(E{r}=0,E{r}={bar})'
                     ws.cell(r, 5, f'=IF({p}<=$C$5,C{r},IF({p}=$C$5+1,{bar},D{r}))')
-                    ws.cell(r, 7, f'=OR(G{r - 1},AND({p}>$C$5+1,E{r}=0))')
-                    ws.cell(r, 8, f'=IF(G{r - 1},"",IF({p}<=$C$5,"you",IF({p}=$C$5+1,"mark",IF(E{r}=0,"end","model"))))')
+                    ws.cell(r, 7, f'=OR(G{r - 1},AND({p}>$C$5+1,{done}))')
+                    ws.cell(r, 8, f'=IF(G{r - 1},"",IF({p}<=$C$5,"you",IF({p}=$C$5+1,"mark",IF({done},"end","model"))))')
                 else:
                     ws.cell(r, 5, f'=IF({p}<=$C$5,C{r},D{r})')
                     ws.cell(r, 7, f'=OR(G{r - 1},E{r}=0)')
@@ -338,7 +340,11 @@ class Book:
         D, P = self.D, self.P
         xs, (_, xr, xc, _) = x_ref[0], x_ref[1]
         mc, sc = C0 + D + 1, C0 + D + 2
-        X = lambda p, absc=False: f"{q(xs)}!{rng(xr + p, xc, xr + p, xc + D - 1, absc=True)}"
+        # A sheet name on SUM or AVERAGE makes LibreOffice read the first cell
+        # only, then divide by the width. A same-sheet sum reads the whole row.
+        def X(p):
+            ref = rng(xr + p, xc, xr + p, xc + D - 1, absc=True)
+            return ref if xs == ws.title else f"{q(xs)}!{ref}"
         def fn(p, rr):
             return [f"=({q(xs)}!{A(xr + p, xc + j)}-${L(mc)}{rr})*${L(sc)}{rr}*INDEX({gname},1,{j + 1})"
                     f"+INDEX({bname},1,{j + 1})" for j in range(D)]
@@ -347,7 +353,14 @@ class Book:
         ws.cell(r0 - 1, sc, '1/sd').font = F_HDR
         for p in range(P):
             rr = r0 + p
-            ws.cell(rr, mc, f"=AVERAGE({X(p)})")
+            # A range inside SUM is read early on the first row: LibreOffice
+            # returns the first cell divided by the width. One reference per cell waits.
+            parts = [f"{q(xs)}!{A(xr + p, xc + j, absc=True)}" if xs != ws.title
+                     else A(xr + p, xc + j, absc=True) for j in range(D)]
+            formula = '=(' + '+'.join(parts) + f')/{D}'
+            if len(formula) > 8000:
+                raise RuntimeError(f'layer-norm mean formula is {len(formula)} characters')
+            ws.cell(rr, mc, formula)
             ws.cell(rr, sc, f"=1/SQRT(SUMPRODUCT(({X(p)}-{L(mc)}{rr})^2)/{D}+0.00001)")
             for c in (mc, sc):
                 ws.cell(rr, c).number_format = NUM
