@@ -4,14 +4,14 @@
  "block": 64,
  "n_train": 4089,
  "n_test": 511,
- "test_next_char_accuracy": 0.6174548250672818,
- "test_loss": 2.5246160945793816,
+ "test_next_char_accuracy": 0.6164936562860438,
+ "test_loss": 2.9364065202245655,
  "test_hit_at_1": 1.0,
- "test_majority_match": 0.6790606653620352,
+ "test_majority_match": 0.6223091976516634,
  "test_empty_rate": 0.0,
  "test_invalid_rate": 0.0,
  "test_residue_hits": 0,
- "demo_n": 10,
+ "demo_n": 12,
  "demo_top3_hit": 1.0,
  "demos": [
   {
@@ -123,8 +123,30 @@
     "phenylephrine"
    ],
    "ok": true
+  },
+  {
+   "prompt": "i have a headache my head hurts i have a bad headache",
+   "phrase": "headache",
+   "text": "acetaminophen",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "phenylephrine"
+   ],
+   "ok": true
+  },
+  {
+   "prompt": "i have a cough i am coughing",
+   "phrase": "cough",
+   "text": "dextromethorphan",
+   "top3": [
+    "acetaminophen",
+    "dextromethorphan",
+    "guaifenesin"
+   ],
+   "ok": true
   }
  ],
- "train_loss_recorded": 0.14823571630271085,
- "val_loss_recorded": 0.16243757202844844
+ "train_loss_recorded": 0.11239686761291241,
+ "val_loss_recorded": 0.13942175680967298
 }

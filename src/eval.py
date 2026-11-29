@@ -39,6 +39,8 @@ DEMOS = (
     ('headache', 'headache'),
     ('i have a sore throat', 'sore throat'),
     ('my throat is sore', 'sore throat'),
+    ('i have a headache my head hurts i have a bad headache', 'headache'),
+    ('i have a cough i am coughing', 'cough'),
 )
 
 def is_residue(text):

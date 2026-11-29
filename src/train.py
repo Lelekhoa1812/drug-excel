@@ -116,7 +116,8 @@ def train_pairs(a):
     opt = torch.optim.AdamW(m.parameters(), lr=a.lr, weight_decay=a.wd, betas=(0.9, 0.98))
     t0 = time.time()
     for step in range(a.steps + 1):
-        lr = a.lr * 0.5 * (1 + math.cos(math.pi * step / a.steps)) if step > 200 else a.lr * step / 200
+        warm = max(a.warmup, 1)
+        lr = a.lr * 0.5 * (1 + math.cos(math.pi * step / a.steps)) if step > a.warmup else a.lr * step / warm
         for g in opt.param_groups:
             g['lr'] = lr
         ix = torch.randint(0, len(Xtr), (a.bs,))
@@ -184,6 +185,7 @@ def main():
     ap.add_argument('--maxlen', type=int, default=15)
     ap.add_argument('--dropout', type=float, default=0.0)
     ap.add_argument('--block', type=int, default=0, help='positions the model sees (default maxlen+1)')
+    ap.add_argument('--warmup', type=int, default=500)
     a = ap.parse_args()
     first = ''
     with open(a.corpus) as fh:
@@ -211,7 +213,8 @@ def main():
     opt = torch.optim.AdamW(m.parameters(), lr=a.lr, weight_decay=a.wd, betas=(0.9, 0.98))
     t0 = time.time()
     for step in range(a.steps + 1):
-        lr = a.lr * 0.5 * (1 + math.cos(math.pi * step / a.steps)) if step > 200 else a.lr * step / 200
+        warm = max(a.warmup, 1)
+        lr = a.lr * 0.5 * (1 + math.cos(math.pi * step / a.steps)) if step > a.warmup else a.lr * step / warm
         for g in opt.param_groups: g['lr'] = lr
         ix = torch.randint(0, len(Xtr), (a.bs,))
         loss = F.cross_entropy(m(Xtr[ix]).reshape(-1, c.vocab_size), Ytr[ix].reshape(-1), ignore_index=-100)

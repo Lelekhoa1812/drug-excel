@@ -34,6 +34,10 @@ def test_forms_are_short_templates():
     assert 'headache' in forms
     assert 'i have a headache' in forms
     assert 'my head hurts' in forms
+    follow = 'i have a headache my head hurts i have a bad headache'
+    assert follow in forms
+    assert len(follow) > symptom_cap(64)
+    assert len(follow) <= symptom_cap(128)
     sentence = user_prompt('headache fever')
     assert sentence == 'i have a headache and a fever'
     assert len(sentence) <= symptom_cap(64)

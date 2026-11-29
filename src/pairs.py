@@ -72,6 +72,12 @@ def forms_for(phrase):
         if form not in seen:
             seen.add(form)
             out.append(form)
+    # A second sentence stays in the same cell. The longer block can read it.
+    sentences = [form for form in out if form.startswith(('i ', 'my '))]
+    if len(sentences) >= 2:
+        follow = ' '.join(sentences)
+        if follow not in seen:
+            out.append(follow)
     return out
 
 

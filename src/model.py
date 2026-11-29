@@ -93,6 +93,11 @@ class TinyGPT(nn.Module):
                 nn.init.normal_(m.weight, std=0.02 * 4); nn.init.zeros_(m.bias)
             elif isinstance(m, nn.Embedding):
                 nn.init.normal_(m.weight, std=0.3)
+        # GPT-2 scales the residual projections by 1/sqrt(depth) so a deep stack starts stable.
+        scale = 1.0 / math.sqrt(c.n_layer)
+        for block in self.blocks:
+            block.o.weight.data.mul_(scale)
+            block.fc2.weight.data.mul_(scale)
 
     def forward(self, idx, trace=None):
         B, T = idx.shape
