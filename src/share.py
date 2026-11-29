@@ -16,6 +16,8 @@ REF = re.compile(
     r"(?![A-Za-z0-9_])"
 )
 CELL = re.compile(rb'<c r="([A-Z]+)(\d+)"([^>]*)>(<f>)([^<]*)(</f>)')
+# A constant cell. Formula cells keep their full cached value.
+CONST = re.compile(rb'(<c\b[^>]*>)<v>(-?\d+\.\d+)</v></c>')
 
 
 def shift_formula(formula, delta):
@@ -114,6 +116,22 @@ def share_sheet(xml):
     return b''.join(out), folded
 
 
+def _short_decimal(raw):
+    """Seven significant digits. Spreadsheet math keeps about fifteen, and the check allows 0.0001."""
+    number = float(raw)
+    text = format(number, '.7g')
+    if 'e' in text or 'E' in text:
+        text = format(number, '.7e')
+    return text.encode()
+
+
+def round_constants(xml):
+    """Shorten stored weight digits. A cell that holds a formula is left unchanged."""
+    def repl(m):
+        return m.group(1) + b'<v>' + _short_decimal(m.group(2).decode()) + b'</v></c>'
+    return CONST.sub(repl, xml)
+
+
 def compact_workbook(src, dest):
     """Write a copy of an xlsx whose worksheet formulas are shared down each column."""
     folded = 0
@@ -122,6 +140,7 @@ def compact_workbook(src, dest):
             data = zin.read(info.filename)
             if info.filename.startswith('xl/worksheets/sheet') and info.filename.endswith('.xml'):
                 data, n = share_sheet(data)
+                data = round_constants(data)
                 folded += n
             zout.writestr(info, data)
     return folded
