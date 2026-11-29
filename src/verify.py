@@ -1,7 +1,7 @@
 """Recalculate a copy of llm.xlsx in LibreOffice and compare it to PyTorch.
 
 The source workbook is copied first and is never written. Each prompt is
-typed into Prompt!A1 on that copy. LibreOffice recalculates the formulas.
+typed into Query!A1 on that copy. LibreOffice recalculates the formulas.
 Every activation block is then compared to src/reference.py.
 
     python src/verify.py
@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from reference import load, trace_prompt
 
 ROOT = Path(__file__).resolve().parents[1]
-# Symptom sentences. Each one is typed into Prompt!A1 and recalculated.
+# Symptom sentences. Each one is typed into Query!A1 and recalculated.
 DEFAULT_PROMPTS = [
     'I have a headache',
     'I have a fever',
@@ -38,7 +38,7 @@ def cell_map(run, dest):
 def stage(src, prompt, dest):
     shutil.copy(src, dest)
     wb = load_workbook(dest)
-    wb['Prompt']['A1'] = prompt
+    wb['Query']['A1'] = prompt
     formula = wb['Tokens']['C4'].value
     if not (isinstance(formula, str) and formula.startswith('=')):
         raise SystemExit(f'{dest}: Tokens!C4 lost its formula during copy ({formula!r})')
@@ -91,13 +91,13 @@ def compare(xlsx, tensors, cmap, tol):
                 if err > tol:
                     bad += 1
                     sample = sample or (key, p, j, got, expect)
-    shown = wb['Prompt']['A7'].value
+    shown = wb['Query']['A7'].value
     return {'bad': bad, 'total': total, 'worst': worst, 'sample': sample, 'shown': shown}
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('prompts', nargs='*', help='letters typed into Prompt!A1 (default: the readme names)')
+    ap.add_argument('prompts', nargs='*', help='letters typed into Query!A1 (default: the readme names)')
     ap.add_argument('--xlsx', default=str(ROOT / 'llm.xlsx'))
     ap.add_argument('--run', default=str(ROOT / 'model'))
     ap.add_argument('--tol', type=float, default=1e-4)
