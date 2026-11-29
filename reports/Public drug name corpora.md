@@ -1,5 +1,9 @@
 # Build drug autocomplete on CC0 FDA stacks
 
+## Status on 30 November 2026
+
+`drugs.txt` is still the name list from the sources below. The workbook also maps a symptom sentence to one generic-name spelling. That spelling is not a diagnosis, a dose, or a treatment. Symptom pairs come from openFDA label keywords, not from the name-only files.
+
 A tiny character-level drug-name model that may train only on **redistributable public strings** and must not drift into medical advice should treat **openFDA bulk extracts, FDA native NDC/Orange Book files, and RxNorm Prescribable Content** as the core US stack, add **EMA medicine tables** and **PubChem Drug-Names** only where provenance allows, and **avoid full RxNorm monthly dumps, NHS dm+d, WHO INNHub, DrugBank academic bundles, and verbatim SPL narrative**. Those shards carry **CC0, FDA public domain, or no-license prescribe terms** that support committing derived name lists to a public repo with a `SOURCES.md`, whereas UMLS full releases forbid vocabulary redistribution and DailyMed label prose sits in unclear third-party copyright. Orthographically, the model should train on **RxNorm term types IN, PIN, and BN** with explicit salt and moiety lanes—not openFDA `generic_name` alone—and normalise with WHO/USAN spacing rules while filtering chemical synonyms. Evaluation should mirror **autocomplete literature** (exact match, Success@k, MRR@k, suffix accuracy) against a **train-only frequency trie**, plus failure-mode rates and ambiguity buckets, and the product boundary should limit inputs to **name fields** so indication, class, and symptom retrieval never enter scope.
 
 ## CC0 FDA bulk data and prescribe RxNorm carry the vocabulary
