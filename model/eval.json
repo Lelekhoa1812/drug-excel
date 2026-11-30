@@ -4,15 +4,15 @@
  "block": 96,
  "n_train": 4089,
  "n_test": 511,
- "test_next_char_accuracy": 0.6284121491733948,
- "test_loss": 2.8487020479053937,
+ "test_next_char_accuracy": 0.6291810841983853,
+ "test_loss": 2.842694098178038,
  "test_hit_at_1": 1.0,
- "test_majority_match": 0.6908023483365949,
+ "test_majority_match": 0.700587084148728,
  "test_empty_rate": 0.0,
  "test_invalid_rate": 0.0,
  "test_residue_hits": 0,
  "demo_n": 15,
- "demo_top3_hit": 1.0,
+ "demo_top3_hit": 0.9333333333333333,
  "demos": [
   {
    "prompt": "i have a headache",
@@ -72,13 +72,13 @@
   {
    "prompt": "i have nausea",
    "phrase": "nausea",
-   "text": "promethazine",
+   "text": "prochlorperazine",
    "top3": [
     "meclizine",
     "ondansetron",
     "promethazine"
    ],
-   "ok": true
+   "ok": false
   },
   {
    "prompt": "i have heartburn",
@@ -116,7 +116,7 @@
   {
    "prompt": "my throat is sore",
    "phrase": "sore throat",
-   "text": "acetaminophen",
+   "text": "dextromethorphan",
    "top3": [
     "acetaminophen",
     "dextromethorphan",
@@ -180,6 +180,6 @@
    "ok": true
   }
  ],
- "train_loss_recorded": 0.10930297997367838,
- "val_loss_recorded": 0.13951709501706397
+ "train_loss_recorded": 0.10870815667975083,
+ "val_loss_recorded": 0.1381643629501579
 }

@@ -4,7 +4,7 @@
 
 The sheet on origin/main is not the three-layer book described below.
 
-The shipped workbook has 8 layers, 4 heads, 256 numbers per letter, and a 96-letter context. It has 6,358,045 parameters. LibreOffice matched PyTorch on six prompts. The largest gap was about 10⁻¹⁴. Next-letter accuracy on the held-out names was 62.8%. The spelling matched an associated name on 511 of 511 pairs. The workbook is 100,525,263 bytes.
+The shipped workbook has 12 layers, 4 heads, 256 numbers per letter, and a 96-letter context. It has 9,517,085 parameters. LibreOffice matched PyTorch on six prompts. The largest gap was about 10⁻⁵. Next-letter accuracy on the held-out names was 62.9%. The spelling matched an associated name on 511 of 511 pairs. The workbook is 102,789,140 bytes.
 
 An 8-layer file at this width was 101 MiB before formula sharing. GitHub rejects a file over 100 MiB. Sharing one formula per column cut a random 8-layer probe to 95.6 MiB. LibreOffice still matched PyTorch. The trained 8-layer run is in progress and is not on origin/main.
 
