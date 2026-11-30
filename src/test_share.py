@@ -3,7 +3,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from share import round_constants, share_sheet, shift_formula
+from share import round_constants, share_sheet, shift_formula, strip_value_styles
 
 
 def test_relative_row_moves_and_absolute_row_stays():
@@ -55,6 +55,13 @@ def test_weight_digits_shrink_and_formulas_stay():
     assert b'<f>C8+1</f><v>0.01628217101097107</v>' in out
 
 
+def test_number_cells_lose_style_and_formulas_keep_it():
+    xml = b'<c r="C8" s="29"><v>0.1</v></c><c r="D8" s="29"><f>C8+1</f><v /></c>'
+    out = strip_value_styles(xml)
+    assert b'<c r="C8"><v>0.1</v></c>' in out
+    assert b'<c r="D8" s="29"><f>C8+1</f><v /></c>' in out
+
+
 if __name__ == '__main__':
     test_relative_row_moves_and_absolute_row_stays()
     test_defined_name_is_not_a_cell()
@@ -63,4 +70,5 @@ if __name__ == '__main__':
     test_absolute_row_that_changes_is_not_shared()
     test_same_shift_becomes_one_master()
     test_weight_digits_shrink_and_formulas_stay()
+    test_number_cells_lose_style_and_formulas_keep_it()
     print('share ok')

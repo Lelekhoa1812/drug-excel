@@ -132,6 +132,15 @@ def round_constants(xml):
     return CONST.sub(repl, xml)
 
 
+# A style on a weight cell repeats on every number. The search screen has no bare values.
+VALUE_CELL = re.compile(rb'<c r="[A-Z]+\d+"( s="\d+")(?![^>]*><f)')
+
+
+def strip_value_styles(xml):
+    """Drop the style attribute from number cells. Formula cells keep their style."""
+    return VALUE_CELL.sub(lambda m: m.group(0).replace(m.group(1), b'', 1), xml)
+
+
 def compact_workbook(src, dest):
     """Write a copy of an xlsx whose worksheet formulas are shared down each column."""
     folded = 0
@@ -141,6 +150,7 @@ def compact_workbook(src, dest):
             if info.filename.startswith('xl/worksheets/sheet') and info.filename.endswith('.xml'):
                 data, n = share_sheet(data)
                 data = round_constants(data)
+                data = strip_value_styles(data)
                 folded += n
             zout.writestr(info, data)
     return folded
