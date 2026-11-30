@@ -128,7 +128,9 @@ def main():
             traced = trace_prompt(model, vocab, prompt)
             result = compare(calculated, traced['tensors'], cmap, a.tol)
             shown = result['shown']
-            name_ok = isinstance(shown, str) and shown.casefold() == traced['text'].casefold()
+            # LibreOffice stores a blank name as an empty cell, which openpyxl reads as None.
+            shown_text = shown if isinstance(shown, str) else ''
+            name_ok = shown_text.casefold() == traced['text'].casefold()
             ok = result['bad'] == 0 and name_ok
             failed = failed or not ok
             status = 'ok' if ok else 'FAIL'
