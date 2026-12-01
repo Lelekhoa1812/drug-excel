@@ -45,14 +45,14 @@ def stage(src, prompt, dest):
     wb.save(dest)
 
 
-def recalculate(src, outdir):
+def recalculate(src, outdir, timeout):
     profile = outdir.parent / 'lo-profile'
     proc = subprocess.run(
         ['soffice',
          f'-env:UserInstallation={profile.resolve().as_uri()}',
          '--headless', '--norestore', '--nofirststartwizard',
          '--convert-to', 'xlsx', '--outdir', str(outdir), str(src)],
-        capture_output=True, text=True, timeout=600)
+        capture_output=True, text=True, timeout=timeout)
     if proc.returncode != 0:
         raise SystemExit(
             'LibreOffice could not recalculate the workbook.\n'
@@ -101,6 +101,8 @@ def main():
     ap.add_argument('--xlsx', default=str(ROOT / 'llm.xlsx'))
     ap.add_argument('--run', default=str(ROOT / 'model'))
     ap.add_argument('--tol', type=float, default=1e-4)
+    ap.add_argument('--timeout', type=int, default=2700,
+                    help='seconds LibreOffice may spend on one prompt')
     ap.add_argument('--keep', help='copy the last recalculated workbook here')
     a = ap.parse_args()
     prompts = a.prompts or DEFAULT_PROMPTS
@@ -124,7 +126,7 @@ def main():
                 shutil.rmtree(work)
             (work / 'out').mkdir(parents=True)
             stage(src, prompt, work / 'in.xlsx')
-            calculated = recalculate(work / 'in.xlsx', work / 'out')
+            calculated = recalculate(work / 'in.xlsx', work / 'out', a.timeout)
             traced = trace_prompt(model, vocab, prompt)
             result = compare(calculated, traced['tensors'], cmap, a.tol)
             shown = result['shown']

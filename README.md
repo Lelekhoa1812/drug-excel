@@ -13,7 +13,7 @@ It is not a diagnosis, a dose, or a treatment.
     I have a headache       -> Acetaminophen
     headache and fever     -> Acetaminophen
     I have a cough          -> Dextromethorphan
-    I have nausea           -> Prochlorperazine
+    I have nausea           -> Ondansetron
     I have heartburn        -> Omeprazole
 
 If Excel opens it in Protected View, click **Enable Editing** so it recalculates.
@@ -22,8 +22,8 @@ If Excel opens it in Protected View, click **Enable Editing** so it recalculates
 
 | | |
 |---|---|
-| Model | character-level transformer: 12 layers, 4 attention heads, 256 numbers per letter, 96-letter context |
-| Parameters | 9,517,085, every one of them a cell in the workbook |
+| Model | character-level transformer: 12 layers, 4 attention heads, 256 numbers per letter, 108-letter context |
+| Parameters | 9,520,157, every one of them a cell in the workbook |
 | Training data | 5,111 keyword-and-name pairs from 265,130 public label records. Each phrase trains its five most common names. |
 | Workbook | 28 tabs. Symptom letters are embedded. The same stack then writes the drug-name letters. |
 
@@ -57,20 +57,20 @@ Build the name list, the symptom pairs, and the spreadsheet:
 ```bash
 python src/corpus.py
 python src/symptoms.py
-python src/train.py --corpus data/pairs.tsv --out runs/wide12 --layers 12 --heads 4 --d 256 --mlp 1024 --steps 8000 --lr 1e-3 --dropout 0.15 --wd 0.1 --seed 2 --block 96 --warmup 500
-python src/export.py --run runs/wide12 --out llm.xlsx --prompt "I have a headache"
-python src/eval.py --run runs/wide12 --corpus data/pairs.tsv
+python src/train.py --corpus data/pairs.tsv --out runs/wide12c108 --layers 12 --heads 4 --d 256 --mlp 1024 --steps 8000 --lr 1e-3 --dropout 0.15 --wd 0.1 --seed 2 --block 108 --warmup 500
+python src/export.py --run runs/wide12c108 --out llm.xlsx --prompt "I have a headache"
+python src/eval.py --run runs/wide12c108 --corpus data/pairs.tsv
 ```
 
-Training this model takes about 107 minutes on a CPU.
+Training this model takes about 140 minutes on a CPU.
 `data/pairs.tsv` stores a keyword phrase, a generic name, and a count.
 Label sentences are not stored.
 Two listed symptoms that already share a leading name also train a short conjunction, such as "headache and fever".
 `src/eval.py` checks name-letter accuracy, whether the spelling is a name paired with those words,
 empty output, invalid letters, and dinosaur residue.
 On the held-out pairs the spelling matched an associated name on every pair (511 of 511).
-Next-letter accuracy on the name was 62.9%.
-14 of 15 demo sentences landed in the three most common names for that phrase.
+Next-letter accuracy on the name was 62.8%.
+15 of 15 demo sentences landed in the three most common names for that phrase.
 
 ## Files
 

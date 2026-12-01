@@ -1,18 +1,18 @@
 {
  "task": "symptom text to a drug-name spelling. Not a diagnosis, a dose, or a treatment.",
  "seed": 2,
- "block": 96,
+ "block": 108,
  "n_train": 4089,
  "n_test": 511,
- "test_next_char_accuracy": 0.6291810841983853,
- "test_loss": 2.842694098178038,
+ "test_next_char_accuracy": 0.6278354479046521,
+ "test_loss": 2.7782257210685266,
  "test_hit_at_1": 1.0,
- "test_majority_match": 0.700587084148728,
+ "test_majority_match": 0.7201565557729941,
  "test_empty_rate": 0.0,
  "test_invalid_rate": 0.0,
  "test_residue_hits": 0,
  "demo_n": 15,
- "demo_top3_hit": 0.9333333333333333,
+ "demo_top3_hit": 1.0,
  "demos": [
   {
    "prompt": "i have a headache",
@@ -72,13 +72,13 @@
   {
    "prompt": "i have nausea",
    "phrase": "nausea",
-   "text": "prochlorperazine",
+   "text": "ondansetron",
    "top3": [
     "meclizine",
     "ondansetron",
     "promethazine"
    ],
-   "ok": false
+   "ok": true
   },
   {
    "prompt": "i have heartburn",
@@ -105,7 +105,7 @@
   {
    "prompt": "i have a sore throat",
    "phrase": "sore throat",
-   "text": "dextromethorphan",
+   "text": "acetaminophen",
    "top3": [
     "acetaminophen",
     "dextromethorphan",
@@ -116,7 +116,7 @@
   {
    "prompt": "my throat is sore",
    "phrase": "sore throat",
-   "text": "dextromethorphan",
+   "text": "acetaminophen",
    "top3": [
     "acetaminophen",
     "dextromethorphan",
@@ -180,6 +180,6 @@
    "ok": true
   }
  ],
- "train_loss_recorded": 0.10870815667975083,
- "val_loss_recorded": 0.1381643629501579
+ "train_loss_recorded": 0.10872225683710394,
+ "val_loss_recorded": 0.13926141392242258
 }

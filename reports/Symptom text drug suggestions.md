@@ -1,8 +1,8 @@
 # Map symptom text to generic names safely
 
-## Status on 30 November 2026
+## Status on 1 December 2026
 
-The sheet reads up to 74 symptom letters inside a 96-letter context, then writes a name spelling. It does not use a 21-character window. The RxNorm prescribe subset that was counted has no `may_be_treated_by` rows. MEDI and SIDER pairs are not training data. The notes below are the earlier source survey.
+The sheet reads up to 86 symptom letters inside a 108-letter context, then writes a name spelling. It does not use a 21-character window. The RxNorm prescribe subset that was counted has no `may_be_treated_by` rows. MEDI and SIDER pairs are not training data. The notes below are the earlier source survey.
 
 A spreadsheet **character model** can suggest a **generic drug name string** from a **short free-text symptom description** by treating the task as **lexical association recall over public (phrase, generic name) qrels**, not clinical decision support: ingest **pair tables** built from **openFDA CC0 label JSON**, **RxNorm prescribe `may_be_treated_by` edges**, or **MEDI/SIDER indication extracts**, **normalize user text to keyword spans** that fit a **~21-character context**, decode with a **tiny transformer** against a **closed RxNorm/openFDA name list**, and enforce **hard output gates** that reject **dose-like strings**. **Do not commit verbatim SPL indication prose**—openFDA’s **CC0** dedication coexists with a **third-party copyright carve-out** for manufacturer narrative—prefer **redistributable `(symptom_keyword, generic_name)` shards** plus **provenance IDs**. Product copy must state that scores and suggestions recover **names linked to symptom phrases in public association files**, **not** diagnosis, dosing, or treatment instructions, echoing **FDA and NLM** disclaimers that label-derived data is **not medical advice** and **not verified** as current prescribing information.
 

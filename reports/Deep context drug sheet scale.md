@@ -1,10 +1,10 @@
 # Push the drug sheet to five million parameters
 
-## Status on 30 November 2026
+## Status on 1 December 2026
 
 The sheet on origin/main is not the three-layer book described below.
 
-The shipped workbook has 12 layers, 4 heads, 256 numbers per letter, and a 96-letter context. It has 9,517,085 parameters. LibreOffice matched PyTorch on six prompts. The largest gap was about 10⁻⁵. Next-letter accuracy on the held-out names was 62.9%. The spelling matched an associated name on 511 of 511 pairs. The workbook is 102,789,140 bytes.
+The shipped workbook has 12 layers, 4 heads, 256 numbers per letter, and a 108-letter context. It has 9,520,157 parameters. LibreOffice matched PyTorch on six prompts. The largest gap was about 10⁻⁵. Next-letter accuracy on the held-out names was 62.8%. The spelling matched an associated name on 511 of 511 pairs. The workbook is 103,506,958 bytes.
 
 GitHub rejects a file over 100 MiB. The 12-layer workbook uses seven-digit weights. Six digits failed the formula check: the largest gap was 1.78×10⁻⁴, above the 0.0001 limit. A 13th layer at this width does not fit. A 112-character probe is 107,376,124 bytes. A 108-character probe, with plain weight cells, is 103,271,777 bytes.
 
